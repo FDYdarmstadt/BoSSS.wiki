@@ -31,10 +31,10 @@ git commit -m "short descriptive message"
 git push ArbitraryBranchName
 ``` 
 
-6. Create a Merge Request: Navigate to MergeRequests in the GitLab Project menu to create a request to merge `ArbitraryBranchName` into master branch. Select After your code has been successfully tested select `Add to Merge Train` to finalize your merge. 
+6. Create a Merge Request: Navigate to MergeRequests in the GitLab Project menu to create a request to merge `ArbitraryBranchName` into master branch. After your code has been successfully tested select `Add to Merge Train` to finalize your merge. 
  
 That's it. 
 
-7. The Merge Request fails: Remove Merge Conflicts and/or fix faulty code. Mov to step 3.
+7. If the Merge Request fails: Remove Merge Conflicts and/or fix faulty code. Move to step 3.
 
 For detailed information visit [GitLab Documentation](https://docs.gitlab.com/ee/user/index.html). 
