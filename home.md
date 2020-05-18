@@ -7,7 +7,7 @@ View the [CI/CD Documentation](https://docs.gitlab.com/ee/ci/introduction/index.
 for more detail.
 
 ### How to work with Gitlab
-Before all, clone the repository. 
+Before all, [clone the repository](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository). 
 Working with GitLab is straight forward:
 1. Get the newest code: 
 ```console 
