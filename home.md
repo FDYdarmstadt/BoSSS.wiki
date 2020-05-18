@@ -5,6 +5,12 @@ BoSSS (Bounded Support Spectral Solver) is a flexible framework for the developm
 ## Aim and focus of the BoSSS code
 Its development has been initiated at the Chair of Fluid Dynamics in 2008 in order to establish a general foundation for the development of higher order discretizations for challenging physical problems. Over the years, BoSSS developed into a fully-featured library for discontinuous Galerkin methods, including facilities for workflow management and the rapid prototyping discretization of partial differential equations.
 
+## Getting Started
+See our installation instructions for Windows, Linux and Mac in the [BoSSS handbook](https://github.com/FDYdarmstadt/BoSSS/releases/latest).
+
+## Quickstart guides and Tutorials
+See in our [BoSSS handbook](https://github.com/FDYdarmstadt/BoSSS/releases/latest).
+
 ## Workflow
 The workflow of this repository is build arround one core principle: the master branch must be healthy. To achieve this, [merge trains](https://docs.gitlab.com/ee/ci/merge_request_pipelines/pipelines_for_merged_results/merge_trains/) 
 and continuous testing are combined, utilizing a protected master branch. From the user's perspective this boils down to: Instead of pushing your code into the repository you share your work by submitting a Merge Request.
@@ -53,3 +59,15 @@ That's it.
 8. If the Merge Request fails: Remove Merge Conflicts and/or fix faulty code. Move to step 3.
 
 For detailed information visit [GitLab Documentation](https://docs.gitlab.com/ee/user/index.html). 
+
+
+
+## Note for publication
+If you are using BoSSS for one of your publications, we kindly ask you to cite one of our own publications, which corresponds most to your work. See in the appendix of the BoSSS handbook a list of our publications.
+
+## License
+This project is licensed under the [Apache License](http://www.apache.org/licenses/LICENSE-2.0).
+
+For more information, see [license](https://github.com/FDYdarmstadt/BoSSS/blob/master/LICENSE.md).
+
+BoSSS greatfully relies on multiple [Third-Party Software packages](https://github.com/FDYdarmstadt/BoSSS/blob/master/doc/licenses/Overview.md), with different licenses.
