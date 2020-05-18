@@ -18,7 +18,12 @@ View the [CI/CD Documentation](https://docs.gitlab.com/ee/ci/introduction/index.
 for more detail.
 
 ### How to work with Gitlab
-Before all, [clone the repository](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository). 
+Before all, [clone the repository](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository). Alternatively, to change the remote of an already existing repo:
+```bash
+git remote rename origin old-origin
+git remote add origin https://git.rwth-aachen.de/bosss1/experimental
+```
+
 Working with GitLab is straight forward:
 1. Get the newest code: 
 ```bash
