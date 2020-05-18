@@ -12,7 +12,7 @@ See our installation instructions for Windows, Linux and Mac in the [BoSSS handb
 See in our [BoSSS handbook](https://github.com/FDYdarmstadt/BoSSS/releases/latest).
 
 ## Workflow
-The workflow of this repository is build arround one core principle: the master branch must be healthy. To achieve this, [merge trains](https://docs.gitlab.com/ee/ci/merge_request_pipelines/pipelines_for_merged_results/merge_trains/) 
+The workflow of this repository is built arround one core principle: the master branch must be healthy. To achieve this, [merge trains](https://docs.gitlab.com/ee/ci/merge_request_pipelines/pipelines_for_merged_results/merge_trains/) 
 and continuous testing are combined, utilizing a protected master branch. From the user's perspective this boils down to: Instead of pushing your code into the repository you share your work by submitting a Merge Request.
 View the [CI/CD Documentation](https://docs.gitlab.com/ee/ci/introduction/index.html#how-gitlab-cicd-works)
 for more detail.
