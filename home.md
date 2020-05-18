@@ -23,7 +23,7 @@ git add -A
 
 4. Commit your work and choose a commit message that shortly describes your work: 
 ```console 
-git commit 
+git commit -m "short descriptive message"
 ```
 
 5. Share your work: 
