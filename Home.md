@@ -30,7 +30,7 @@ git pull origin master
 git branch WorkBranch
 git checkout WorkBranch
 ```
-oder 
+   or 
 ```bash
 git checkout -b WorkBranch
 ```
