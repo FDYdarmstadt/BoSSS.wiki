@@ -34,7 +34,8 @@ git commit -m "short descriptive message"
 5. Share your work: 
 ```console 
 git push ArbitraryBranchName
-``` 
+```
+Since the master branch is proteced, you have to push into a different branch. You can choose any name you deem suitable.
 
 6. Create a Merge Request: Navigate to MergeRequests in the GitLab Project menu to create a request to merge `ArbitraryBranchName` into master branch. After your code has been successfully tested select `Add to Merge Train` to finalize your merge. 
  
