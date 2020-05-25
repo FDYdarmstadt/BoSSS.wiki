@@ -17,6 +17,9 @@ and continuous testing are combined, utilizing a protected master branch. From t
 View the [CI/CD Documentation](https://docs.gitlab.com/ee/ci/introduction/index.html#how-gitlab-cicd-works)
 for more detail.
 
+### Accessing Gitlab via SSH key
+See the [GitLab help page](https://git.rwth-aachen.de/help/ssh/README)
+
 ### How to work with Gitlab
 Before all, [clone the repository](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository). Alternatively, to change the remote of an already existing repo:
 ```bash
