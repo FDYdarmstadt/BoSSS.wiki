@@ -3,7 +3,7 @@
 ## Add a Test
 
 After you have coded a test, you need to take care of 2 things to get it running on gitlab.
-1. Add the project that includes the tests to the InternalTestRunner project. This step enables the InternalTestRunner to run your test. 
+1. Add the project that includes the tests either to the InternalTestRunner project or the PublicTestRunner project. This step enables the InternalTestRunner to run your test. 
 2. Specify your test as a job in the .yml files in the root directory of this repository. This step adds your Job to the CI/CD Pipeline and enables the GitLab Runner to run your test. 
 
 ## What is beeing tested?
