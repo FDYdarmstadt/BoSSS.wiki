@@ -66,7 +66,7 @@ To avoid using the web interface, you can also do
 ```bash
 git push -o merge_request.create origin ArbitraryBranchName
 ```
-instead of 6. and 7. Please note, that `origin` is only a name that can be different in your setting. Type `git remote -v` to check the names of your repositories.
+instead of 6. and 7. Please note, that `origin` is only a name that can be different in your setting. Type `git remote -v` to check the names of your repositories. For options, have a look at the [GitLab documentation](https://gitlab.com/gitlab-org/gitlab-foss/-/merge_requests/26752)
 
 That's it. 
 
