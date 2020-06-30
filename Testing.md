@@ -19,6 +19,9 @@ After you have coded a test, you need to take care of 2 things to get it running
 
 ## Add a GitLab Runner
 
+###Requirements
+
+
 A GitLab Runner is used to execute the tests/jobs defined in the .yml files in the root directory of this project. Adding a runner is a simple task, [just follow these steps](https://docs.gitlab.com/runner/install/). In a nutshell: 
 1. Install a runner on the targeted computer
 2. Register the runner with GitLab. You can register the runner directly to this project or to the enclosing group. If your register the runner to the group, it runs pipelines of every contained project. The respective  **registration token and coordinator URL** are viewable in *Settings/CI/CD/Runners* of the project/group. When prompted, select a **shell executor**. Select appropriate tags for your runner in the next step. 
@@ -27,7 +30,7 @@ A GitLab Runner is used to execute the tests/jobs defined in the .yml files in t
 | ------------- |:-------------:| 
 | 2cores        | Your runner can execute jobs on two cores. Needed for parallel tests.|
 | 4cores     | Your runner can execute jobs on four cores. Needed for parallel tests.|
-| C#7.0| C#7.0 is installed on your runner. Only needed for build jobs|
+| C#7.0| C#7.0 is installed on your runner. Only needed for build jobs. Your shell must be able to use the command msbuild. (Add the directory of msbuild.exe to your system path in Visual Studio directory)|
 | windows| System of runner.|
 | linux| System of runner. |
 
