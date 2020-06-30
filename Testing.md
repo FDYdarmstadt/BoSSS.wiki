@@ -29,7 +29,7 @@ A GitLab Runner is used to execute the tests/jobs defined in the .yml files in t
 | ------------- |:-------------:| 
 | 2cores        | Your runner can execute jobs on two cores. Needed for parallel tests.|
 | 4cores     | Your runner can execute jobs on four cores. Needed for parallel tests.|
-| C#7.0| C#7.0 is installed on your runner. Only needed for build jobs. Your shell must be able to use the command msbuild. (Add the directory of msbuild.exe to your system path in Visual Studio directory)|
+| C#7.0| C#7.0 is installed on your runner. Only needed for build jobs. Your shell must be able to use the command `msbuild`. (Add the directory of msbuild.exe to your system path in Visual Studio directory)|
 | windows| System of runner.|
 | linux| System of runner. |
 
