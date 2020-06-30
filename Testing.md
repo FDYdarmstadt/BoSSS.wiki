@@ -4,6 +4,11 @@
 
 If there is only a change in the internal/src folder of the repository, the internal Tests are triggered. Else, all tests are triggered.
 
+## Write a test
+Utility to compare serial and mpi parallel runs.
+![mpi-serial](uploads/d99231ed9ffe1ab8a31d650017afb365/mpi-serial.png)
+Documentation of the internal test architecture: 
+[TestArchitecture.pdf](uploads/f5ff907f64c442d7f15a9b0dea0f5acb/TestArchitecture.pdf)
 
 ## Add a Test
 
@@ -27,3 +32,5 @@ A GitLab Runner is used to execute the tests/jobs defined in the .yml files in t
 | linux| System of runner. |
 
 4. Go to Settings/CI/CD of this project or of the enclosing group to further edit the runner under the menu item runners. Make sure that *indicates whether this runner can pick jobs without tags* is checked.
+
+
