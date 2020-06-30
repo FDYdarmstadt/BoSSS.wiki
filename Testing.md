@@ -7,6 +7,7 @@ If there is only a change in the internal/src folder of the repository, the inte
 ## Write a test
 Utility to compare serial and mpi parallel runs.
 ![mpi-serial](uploads/d99231ed9ffe1ab8a31d650017afb365/mpi-serial.png)
+
 Documentation of the internal test architecture: 
 [TestArchitecture.pdf](uploads/f5ff907f64c442d7f15a9b0dea0f5acb/TestArchitecture.pdf)
 
