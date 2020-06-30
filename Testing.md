@@ -21,7 +21,7 @@ After you have coded a test, you need to take care of 2 things to get it running
 
 A GitLab Runner is used to execute the tests/jobs defined in the .yml files in the root directory of this project. Adding a runner is a simple task, [just follow these steps](https://docs.gitlab.com/runner/install/). In a nutshell: 
 1. Install a runner on the targeted computer
-2. Register the runner with GitLab. You can register the runner directly to this project or to the enclosing group. The respective  registration token and coordinator URL are viewable in *Settings/CI/CD*.  When prompted, select a shell executor. Select appropriate tags for your runner in the next step. 
+2. Register the runner with GitLab. You can register the runner directly to this project or to the enclosing group. The respective  registration token and coordinator URL are viewable in *Settings/CI/CD/Runners*.  When prompted, select a shell executor. Select appropriate tags for your runner in the next step. 
 
 | Tag           | Description   |
 | ------------- |:-------------:| 
@@ -31,7 +31,7 @@ A GitLab Runner is used to execute the tests/jobs defined in the .yml files in t
 | windows| System of runner.|
 | linux| System of runner. |
 
-3. Go to *Settings/CI/CD* of this project or of the enclosing group to further edit the runner under the menu item *Runners*. Make sure that *indicates whether this runner can pick jobs without tags* is checked.
+3. Go to *Settings/CI/CD/Runners* of this project or of the enclosing group to further edit the runner. Make sure that *indicates whether this runner can pick jobs without tags* is checked.
 4. [Further configure your runner](https://docs.gitlab.com/runner/configuration/). In this step you can choose how many jobs/tests may be executed concurrently.
 
 
