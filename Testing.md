@@ -32,6 +32,6 @@ A GitLab Runner is used to execute the tests/jobs defined in the .yml files in t
 | windows| System of runner.|
 | linux| System of runner. |
 
-4. Go to Settings/CI/CD of this project or of the enclosing group to further edit the runner under the menu item runners. Make sure that *indicates whether this runner can pick jobs without tags* is checked.
+4. Go to *Settings/CI/CD* of this project or of the enclosing group to further edit the runner under the menu item *Runners*. Make sure that *indicates whether this runner can pick jobs without tags* is checked.
 
 
