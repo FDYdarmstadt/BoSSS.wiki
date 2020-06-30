@@ -19,11 +19,9 @@ After you have coded a test, you need to take care of 2 things to get it running
 
 ## Add a GitLab Runner
 
-A GitLab Runner is used to execute the tests/jobs defined in the .yml files in the root directory of this project. Adding a runner is a simple task: 
-1. [Install a runner on the targeted computer](https://docs.gitlab.com/runner/install/)
-2. [Configure your runner](https://docs.gitlab.com/runner/configuration/). In this step you can choose how many jobs/tests may be executed concurrently.
-3. [Register the runner with GitLab](https://docs.gitlab.com/runner/register/). You can register the runner directly to this project or to the enclosing group by selecting the respective  registration token. When prompted, select a shell executor. Select appropriate tags for your runner in the next step. 
-
+A GitLab Runner is used to execute the tests/jobs defined in the .yml files in the root directory of this project. Adding a runner is a simple task, [just follow these steps](https://docs.gitlab.com/runner/install/). In a nutshell: 
+1. Install a runner on the targeted computer
+2. Register the runner with GitLab. You can register the runner directly to this project or to the enclosing group. The respective  registration token and coordinator URL are viewable in *Settings/CI/CD*.  When prompted, select a shell executor. Select appropriate tags for your runner in the next step. 
 | Tag           | Description   |
 | ------------- |:-------------:| 
 | 2cores        | Your runner can execute jobs on two cores. Needed for parallel tests.|
@@ -31,7 +29,7 @@ A GitLab Runner is used to execute the tests/jobs defined in the .yml files in t
 | C#7.0| C#7.0 is installed on your runner. Only needed for build jobs|
 | windows| System of runner.|
 | linux| System of runner. |
-
-4. Go to *Settings/CI/CD* of this project or of the enclosing group to further edit the runner under the menu item *Runners*. Make sure that *indicates whether this runner can pick jobs without tags* is checked.
+3. Go to *Settings/CI/CD* of this project or of the enclosing group to further edit the runner under the menu item *Runners*. Make sure that *indicates whether this runner can pick jobs without tags* is checked.
+4. [Further configure your runner](https://docs.gitlab.com/runner/configuration/). In this step you can choose how many jobs/tests may be executed concurrently.
 
 
