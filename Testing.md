@@ -19,7 +19,7 @@ After you have coded a test, you need to take care of 2 things to get it running
 
 ## Add a GitLab Runner
 
-**Requirements**: If you use windows, enable the command `bash` by adding your gitbash/bin directory to your path for example. This command enables execution of jobs on linux and windows.
+**Requirements**: If you use windows, enable the command `bash` by adding your *gitbash/bin directory* to your path for example. This command enables execution of jobs on linux and windows.
 
 A GitLab Runner is used to execute the tests/jobs defined in the .yml files in the root directory of this project. Adding a runner is a simple task, [just follow these steps](https://docs.gitlab.com/runner/install/). In a nutshell: 
 1. Install a runner on the targeted computer
