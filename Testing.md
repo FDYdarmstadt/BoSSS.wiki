@@ -22,8 +22,8 @@ After you have coded a test, you need to take care of 2 things to get it running
 **Requirements**: If you use windows, include the command `bash` with your shell, by adding your *gitbash/bin* directory to your path for example. This command enables execution of jobs on linux and windows.
 
 A GitLab Runner is used to execute the tests/jobs defined in the .yml files in the root directory of this project. Adding a runner is a simple task, [just follow these steps](https://docs.gitlab.com/runner/install/). In a nutshell: 
-1. Install a runner on the targeted computer
-2. Register the runner with GitLab. You can register the runner directly to this project or to the enclosing group. If your register the runner to the group, it runs pipelines of every contained project. The respective  **registration token and coordinator URL** are viewable in *Settings/CI/CD/Runners* of the project/group. When prompted, select a **shell executor**. Select appropriate tags for your runner in the next step. 
+1. Install a runner on the targeted computer using the user account **JenkinsCI**. Please ask Lauritz or Florian for the password.
+2. Register the runner with GitLab. You can register the runner directly to this project or to the enclosing group. If your register the runner to the group, it runs pipelines of every contained project. The respective  **registration token and coordinator URL** are viewable in *Settings/CI/CD/Runners* of the project/group. When prompted, select a **shell executor**. Select appropriate tags for your runner in the next step.
 
 | Tag           | Description   |
 | ------------- |:-------------:| 
@@ -33,7 +33,8 @@ A GitLab Runner is used to execute the tests/jobs defined in the .yml files in t
 | windows| System of runner.|
 | linux| System of runner. |
 
-3. Go to [Settings/CI/CD/Runners](https://git.rwth-aachen.de/bosss1/experimental/-/settings/ci_cd) of this project or of the enclosing group to further edit the runner. Make sure that *indicates whether this runner can pick jobs without tags* is checked.
-4. [Further configure your runner](https://docs.gitlab.com/runner/configuration/), if required. In this step you can choose how many jobs/tests may be executed concurrently by modifying the .toml file in your gitlab-runner directory, for example.
+3. Run the runner 
+4. Go to [Settings/CI/CD/Runners](https://git.rwth-aachen.de/bosss1/experimental/-/settings/ci_cd) of this project or of the enclosing group to further edit the runner. Make sure that *indicates whether this runner can pick jobs without tags* is checked.
+5. [Further configure your runner](https://docs.gitlab.com/runner/configuration/), if required. In this step you can choose how many jobs/tests may be executed concurrently by modifying the .toml file in your gitlab-runner directory, for example.
 
 
