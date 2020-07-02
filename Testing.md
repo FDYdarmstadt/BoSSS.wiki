@@ -40,6 +40,7 @@ A GitLab Runner is used to execute the tests/jobs defined in the .yml files in t
 | C#7.0| C#7.0 is installed on your runner. Only needed for build jobs. Your shell must be able to use the command `msbuild`. (Add the directory of msbuild.exe in Visual Studio directory to your system path)|
 | windows| System of runner.|
 | linux| System of runner. |
+| JenkinsCI| The runner is executed by user JenkinsCI|
 
 3. Run the runner 
 4. Go to [Settings/CI/CD/Runners](https://git.rwth-aachen.de/bosss1/experimental/-/settings/ci_cd) of this project or of the enclosing group to further edit the runner. Make sure that *indicates whether this runner can pick jobs without tags* is checked.
