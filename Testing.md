@@ -22,7 +22,10 @@ After you have coded a test, you need to take care of 2 things to get it running
 **Requirements**: 
 * If you use windows, include the command `bash` with your shell, by adding your *gitbash/bin* directory to your 
 path for example. This command enables execution of jobs on linux and windows. 
-* Make sure that there is a user JenkinsCI with the setting files */Users/JenkinsCI/.BoSSS/etc* 
+* Make sure that there is a user JenkinsCI with the setting files, [MiniBatchProcessor.ServerConfig.json](uploads/cc53a499e3512002ff21a82b8288a8a3/MiniBatchProcessor.ServerConfig.json),
+[MatlabConnectorConfig.json](uploads/7410c9634fb5fd5aa71a8b962dcada4b/MatlabConnectorConfig.json),
+[BatchProcessorConfig.json](uploads/debbcc17e4ac7996f289d68685be7b8a/BatchProcessorConfig.json) 
+in JenkinsCI .BoSSS folder, e.g. *C:/Users/JenkinsCI/.BoSSS/etc*.
 
 A GitLab Runner is used to execute the tests/jobs defined in the .yml files in the root directory of this project. Adding a runner is a simple task, [just follow these steps](https://docs.gitlab.com/runner/install/). In a nutshell: 
 1. Install a runner on the targeted computer using the user account **JenkinsCI**. Please ask Lauritz or Florian for the password.
