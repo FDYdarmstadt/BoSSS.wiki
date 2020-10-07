@@ -1,4 +1,3 @@
-# Pipelines
 ## Environment Pipeline
 Pipeline to distribute new libraries to Runners.
 1. Build Environment
