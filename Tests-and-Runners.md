@@ -1,5 +1,3 @@
-# Testing
-
 ## What is beeing tested?
 
 If there is only a change in the internal/src folder of the repository, the internal Tests are triggered. Else, all tests are triggered.
