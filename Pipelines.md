@@ -23,7 +23,7 @@ Scheduled Pipeline that releases code and setup file on GitHub every two weeks/o
    - Publish setup file on GitHub
    - Publish HandBook ob GitHub
 
-## Code Pipeline
+## Integration Pipeline
 Tests day to day code changes and merges the changes into master. Triggered by Merge Requests.
 
 1. Build
