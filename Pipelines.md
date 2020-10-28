@@ -11,7 +11,7 @@ Pipeline to distribute new libraries to Runners.
    - Distribute Environment: Update Runner Libraries
 
 ## Deploy Pipeline
-Scheduled Pipeline that releases code and setup file on GitHub every two weeks/on demand. 
+Scheduled Pipeline that releases code and setup file on GitHub every week/on demand. 
 1. Build
 2. Build Tests
    - Build validation tests with ValidationTestRunner
