@@ -12,7 +12,7 @@ Documentation of the internal test architecture:
 ## Add a Test
 
 After you have coded a test, you need to take care of one thing to get it running on gitlab.
-1. Add the project that includes the tests either to the InternalTestRunner project, the PublicTestRunner project or the ValidationTestRunner. This step enables the respective TestRunner to run your test. Every merge request creates the test jobs in its pipeline automatically by executing its TestRunner. If you want to generate the test manually, execute the respective TestRunner with the command `yaml`. For example, to generate an yml file for the tests of the InternalTestRunner, call `.\InternalTestRunner.exe yaml`.
+1. Add the project that includes the tests either to the InternalTestRunner project, the PublicTestRunner project or the ValidationTestRunner. This step enables the respective TestRunner to run your test. Every merge request creates the test jobs in its pipeline automatically by executing the TestRunners. If you want to generate the test manually, execute the respective TestRunner with the command `yaml`. For example, to generate an .yml file for the tests of the InternalTestRunner, call `.\InternalTestRunner.exe yaml`.
 2. Optional: Specify your test as a job in the .yml files in the root directory of your repository, if you want to test special cases, e.g. serial vs. parallel. The jobs are split into two files "release.yml" and "debug.yml", seperating release and debug jobs. When you push your changes to GitLab, this step adds your Job to the CI/CD Pipeline and enables the GitLab Runner to run your test. 
 
 ## Add a GitLab Runner
