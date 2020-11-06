@@ -25,6 +25,7 @@ A GitLab Runner is used to execute the tests/jobs defined in the .yml files in t
 [MatlabConnectorConfig.json](uploads/7410c9634fb5fd5aa71a8b962dcada4b/MatlabConnectorConfig.json),
 [BatchProcessorConfig.json](uploads/debbcc17e4ac7996f289d68685be7b8a/BatchProcessorConfig.json) 
 in JenkinsCI's *.BoSSS* folder, e.g. *C:/Users/JenkinsCI/.BoSSS/etc*.
+* The user FDY\JenkinsCI needs permission for `C:\Users\user\AppData\Local\FDY\BoSSS`.
 * The runtime libraries, e.g. from a recent BoSSS installation. See our [handbook](https://github.com/FDYdarmstadt/BoSSS/releases/latest).
 * Matlab or Octave.
 
@@ -37,17 +38,17 @@ Installing a runner see [the GitLab documentation](https://docs.gitlab.com/runne
 1. Create a folder somewhere in your system, e.g.: `C:\GitLab-Runner`.
 2. Download the suitable binary [here](https://docs.gitlab.com/runner/install/bleeding-edge.html) and put it into the folder you created. Rename the binary to `gitlab-runner.exe`. 
 3. Run an elevated command prompt, e.g. *PowerShell*.
-4. Run service using user account (under directory created in step 1. from above, ex.: C:\GitLab-Runner)
+4. Run service using user account (under directory created in step 1. from above, ex.: `C:\GitLab-Runner`)
 ```shell section
 $ cd C:\GitLab-Runner
 $ .\gitlab-runner.exe install --user FDY\JenkinsCI --password ENTER-PASSWORD
 ```
- See the troubleshooting sections in our Wiki and on [GitLab Docs](https://docs.gitlab.com/runner/install/windows.html#troubleshooting) if you encounter any errors during the Runner installation.
+ See the troubleshooting sections in our [wiki](https://git.rwth-aachen.de/bosss1/experimental/-/wikis/Troubleshooting) and on [GitLab Docs](https://docs.gitlab.com/runner/install/windows.html#troubleshooting) if you encounter any errors during the Runner installation.
 
 
 **Registration to GitLab and further configuration**
 
-1. You can register the runner directly to this project or to the enclosing group. If you register the runner to the group, it runs pipelines of every contained project. The respective  **registration token and coordinator URL** are viewable in *Settings/CI/CD/Runners* of the project/group. When prompted, select a **shell executor**. Select appropriate tags for your runner in the next step.
+1. You can register the runner directly to this project or to the enclosing group (`gitlab-runner register`). If you register the runner to the group, it runs pipelines of every contained project. The respective  **registration token and coordinator URL** are viewable in *Settings/CI/CD/Runners* of the project/group. When prompted, select a **shell executor**. Select appropriate tags for your runner in the next step.
 
 | Tag           | Description   |
 | ------------- |:-------------:| 
@@ -58,7 +59,7 @@ $ .\gitlab-runner.exe install --user FDY\JenkinsCI --password ENTER-PASSWORD
 | linux| System of runner. |
 | JenkinsCI| The runner is executed by user JenkinsCI|
 
-2. Run the runner 
+2. Start the runner (`gitlab-runner start`).
 3. Go to [Settings/CI/CD/Runners](https://git.rwth-aachen.de/bosss1/experimental/-/settings/ci_cd) of this project or of the enclosing group to further edit the runner. Make sure that *indicates whether this runner can pick jobs without tags* is checked.
 4. [Further configure your runner](https://docs.gitlab.com/runner/configuration/), if required. In this step you can choose how many jobs/tests may be executed concurrently by modifying the .toml file in your gitlab-runner directory, for example.
 
