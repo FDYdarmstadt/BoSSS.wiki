@@ -18,8 +18,7 @@ After you have coded a test, you need to take care of one thing to get it runnin
 ## Add a GitLab Runner
 
 **Requirements for targeted computer**: 
-* If you use windows, include the command `bash` with your shell, by adding your *Git/bin* directory to your 
-path for example. This command enables execution of jobs on linux and windows. 
+* If you use windows, include the command `bash` with your shell, by adding your *Git/bin* directory to your system path for example. This command enables execution of jobs on linux and windows. 
 * A registered user FDY/JenkinsCI with the setting files, [MiniBatchProcessor.ServerConfig.json](uploads/cc53a499e3512002ff21a82b8288a8a3/MiniBatchProcessor.ServerConfig.json),
 [MatlabConnectorConfig.json](uploads/7410c9634fb5fd5aa71a8b962dcada4b/MatlabConnectorConfig.json),
 [BatchProcessorConfig.json](uploads/debbcc17e4ac7996f289d68685be7b8a/BatchProcessorConfig.json) 
