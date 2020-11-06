@@ -16,7 +16,7 @@ This error can occur when the user (**FDY\JenkinsCI**) used to execute the servi
 5. click on the *Add User or Group…* button,
 6. add the user (**FDY\JenkinsCI**) and apply the settings.
 
-The command `gitlab-runner start` should finish without failures and the service should be started properly. For further information see [the troubleshoot section on GitLab Docs] (https://docs.gitlab.com/runner/faq/README.html#the-service-did-not-start-due-to-a-logon-failure-error-when-starting-service)
+The command `gitlab-runner start` should finish without failures and the service should be started properly. For further information see [the troubleshoot section on GitLab Docs](https://docs.gitlab.com/runner/faq/README.html#the-service-did-not-start-due-to-a-logon-failure-error-when-starting-service)
 
 
 ## FAQ
