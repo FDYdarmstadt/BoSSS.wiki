@@ -29,7 +29,7 @@ in JenkinsCI's *.BoSSS* folder, e.g. *C:/Users/JenkinsCI/.BoSSS/etc*.
 * The runtime libraries, e.g. from a recent BoSSS installation. See our [handbook](https://github.com/FDYdarmstadt/BoSSS/releases/latest).
 * Matlab or Octave.
 
-**Installation**
+**Local Installation**
 
 For thorough information on installing a runner see [the GitLab documentation](https://docs.gitlab.com/runner/install/) and follow the steps. The runner should be installed using the user account **FDY\JenkinsCI**. Please ask Lauritz or Florian for the password. 
 
@@ -48,7 +48,7 @@ $ .\gitlab-runner.exe install --user FDY\JenkinsCI --password ENTER-PASSWORD
 
 **Registration to GitLab and further configuration**
 
-1. You can register the runner directly to this project or to the enclosing group (`gitlab-runner register`). If you register the runner to the group, it runs pipelines of every contained project. The respective  **registration token and coordinator URL** are viewable in *Settings/CI/CD/Runners* of the project/group. When prompted, select a **shell executor**. Select appropriate tags for your runner in the next step.
+1. Register your Runner (`gitlab-runner register`). You can register the runner directly to this project or to the enclosing group. If you register the runner to the group, it runs pipelines of every contained project. The respective  **registration token and coordinator URL** are viewable in *Settings/CI/CD/Runners* of the project/group. When prompted, select a **shell executor**. Select appropriate tags for your runner in the next step.
 
 | Tag           | Description   |
 | ------------- |:-------------:| 
