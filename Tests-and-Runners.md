@@ -59,7 +59,7 @@ $ .\gitlab-runner.exe install --user FDY\JenkinsCI --password ENTER-PASSWORD
 | linux| System of runner. |
 | JenkinsCI| The runner is executed by user JenkinsCI|
 
-2. Start the runner: `gitlab-runner start`.
+2. Start the runner: `gitlab-runner start`. [Common Problems](https://git.rwth-aachen.de/bosss1/experimental/-/wikis/Troubleshooting).
 3. Go to [Settings/CI/CD/Runners](https://git.rwth-aachen.de/bosss1/experimental/-/settings/ci_cd) of this project or of the enclosing group to further edit the runner. Make sure that *indicates whether this runner can pick jobs without tags* is checked.
 4. [Further configure your runner](https://docs.gitlab.com/runner/configuration/), if required. In this step you can choose how many jobs/tests may be executed concurrently by modifying the .toml file in your gitlab-runner directory, for example.
 
