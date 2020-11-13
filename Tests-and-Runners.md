@@ -31,7 +31,7 @@ in JenkinsCI's *.BoSSS* folder, e.g. *C:/Users/JenkinsCI/.BoSSS/etc*.
 
 **Installation**
 
-Installing a runner see [the GitLab documentation](https://docs.gitlab.com/runner/install/) and follow the steps. The runner should be installed using the user account **FDY\JenkinsCI**. Please ask Lauritz or Florian for the password. 
+For thorough information on installing a runner see [the GitLab documentation](https://docs.gitlab.com/runner/install/) and follow the steps. The runner should be installed using the user account **FDY\JenkinsCI**. Please ask Lauritz or Florian for the password. 
 
 *Installation under Windows*
 
