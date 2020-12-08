@@ -144,14 +144,31 @@ The BoSSS group maintains basic packages of the native libraries listed in [Sect
     *   Pre-compiled versions of these shared libraries for Linux can be found in the Windows installation, in the directory `$BOSSS_INSTALL/bin/native/linux/amd64-openmpi`.  (There should also be a `zip`\-File that you can unpack on any system.)
     *   If these pre-build libraries are not compatible with your system (we do our best, but binary compatibility across distributions is quite difficult on Linux), you&#39;ll need to compile them yourself, the source code can be found at `https://github.com/FDYdarmstadt/BoSSS-native`resp. `git@github.com:FDYdarmstadt/BoSSS-native.git`.
 
-
 ### 3.1.3 Mac OS X
+
+Support for Mac OS X will follow soon.
 
 ## 3.2 Testing the installation
 
+```code
+BoSSSpad.exe ---check
+```
+
 ### 3.2.1 Third-party libraries
 
+BoSSS tries to load these libraries dynamically
+
+*   MPI: Parallelization
+*   BLAS
+*   LAPACK
+*   Optional: ParMETIS
+*   Optional: Tecplot
+*   Optional: CGNS
+*   Optional: MUMPS
+
 ## 3.3 Using BoSSS
+
+Having familiarized with the core concepts of BoSSS [Chapter 2](https://git.rwth-aachen.de/bosss1/experimental/-/wikis/The-BoSSS-Handbook/Part-I-:-Introduction#2-core-concepts) and verified that the installation was successful [Section 3.2](https://git.rwth-aachen.de/bosss1/experimental/-/wikis/The-BoSSS-Handbook/Part-I-:-Introduction#32-testing-the-installation), the pre-compiled solvers shipped with BoSSS can be used to solve compressible as well as  incompressible flow problems. The most simple way to get a feeling for the usage of the different solvers is to follow the corresponding quick start guides given in [Part II](https://git.rwth-aachen.de/bosss1/experimental/-/wikis/The-BoSSS-Handbook/Part-II-:-End-user-Tutorials). These guides have been structured such that they allow new users to get first results immediately, which is why details about certain concepts are left out. These will then be discussed in depth in the tutorials given in [Part III](https://git.rwth-aachen.de/bosss1/experimental/-/wikis/The-BoSSS-Handbook/Part-III-:-Developer-Tutorials).
 
 ### 3.3.1 BoSSSpad
 
@@ -159,4 +176,32 @@ The BoSSS group maintains basic packages of the native libraries listed in [Sect
 
 ## 3.4 As a developer
 
+Even if you want to compile BoSSS yourself, we _strictly recommend_ that you _install the binary distribution first_.
+
 ### 3.4.1 Development Tools
+
+As every software developer knows, programming is either done by using a command line tool-chain or with an IDE. We strongly recommend the latter approach.
+
+**Development Environments** The major IDEs available for C# are [Microsoft Visual Studio](https://www.visualstudio.com/downloads/), Xamarin Studio (also known under its former name \`[Monodevelop](http://www.monodevelop.com/)&#39; or as \`Visual Studio for Mac&#39;) and [SharpDevelop](http://www.icsharpcode.net/OpenSource/SD/Default.aspx). Note: \`Visual Studio&#39; should not be confused with \`Visual Studio Code&#39;. The latter is more an editor than an IDE.
+
+On Windows, we strongly recommend to use the latest version of Visual Studio. The Community Edition can be downloaded for free. Alternatively, one could also use either Xamarin Studio or SharpDevelop. In those environments, the integrated debugger cannot be used for BoSSS : The native libraries for BoSSS on Windows are only provided for  64 bit (AMD64 resp. X86\\\_64 architecture), therefore BoSSS has to be debugged in 64 bit mode. Xamarin Studio and SharpDevelop do not support 64 bit debugging, so they cannot be used to debug BoSSS. This issue renders them significantly inferior to Visual Studio.
+
+On Linux, however, Xamarin Studio supports 64 bit and can therefore be used without any restriction. If possible, we recommend to use the latest version of Xamarin Studio from the official website and not the version from the Linux distributions package management system, since these are very often out-dated (still called Monodevelop).   
+On Mac OS, one certainly should use Xamarin Studio, resp. Visual Studio for Mac.
+
+**Command line toolchain**  Of course, BoSSS can also be developed in the traditional way, by using a text editor of choice and a command-line build tool.
+
+If .NET is used, the build tool is `msbuild`. The main solution file of BoSSS could be compiled e.g. by
+
+```code
+msbuild Public.sln /p:Configuration=Debug /p:Platform="Any CPU"
+```
+
+in Debug mode (runs slower, more tests, for development and debugging) and by
+
+```code
+msbuild Public.sln /p:Configuration=Release /p:Platform="Any CPU"
+```
+
+in Release mode (runs faster, less tests, designated for production runs).   
+When Mono is used, the equivalent to `msbuild` is `xbuild`. Both tools have the same syntax.
