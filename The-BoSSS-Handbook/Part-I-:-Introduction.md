@@ -115,12 +115,24 @@ One can start in one of the following ways:
 *   _Scripting:_ Also if one wants to obtain deeper insights into the methodology of DG , the `BoSSSpad` may be a good starting point. Since it can be utilized to access almost every subroutine of the BoSSS software libraries, it is not only usable as a workflow management tool, but can also be used to develop new solvers. This requires basic knowlege of C#-programming. The tutorials in this handbook, for instance, were exclusively created using the BoSSSpad.
 *   _Working with source code_: The most advanced way of working with the BoSSS code is obviously working with source code itself. For instance, if one wants to implement a turbulence model or a completely new solver for an equation that is not covered by the existing solvers. This is a _developer scenario_. This requires profound knowledge of C#-programming and the associated development environments (e.g. Visual Studio or equivalents).
 
-
 # 3. Getting started
+
+Within this chapter, we will briefly outline the steps required to get started with using and/or developing BoSSS applications. In any case, the installation of the pre-compiled version of BoSSS [Section 3.1](https://git.rwth-aachen.de/bosss1/experimental/-/wikis/The-BoSSS-Handbook/Part-I-:-Introduction#31-installation) should be the first step. Upon finishing this step, you will be able to use the pre-compiled BoSSS applications [Section 3.3](https://git.rwth-aachen.de/bosss1/experimental/-/wikis/The-BoSSS-Handbook/Part-I-:-Introduction#33-using-bosss), but also to start  exploring the code using the scripting API. Finally, working with the source code will be discussed in [Section 3.4](https://git.rwth-aachen.de/bosss1/experimental/-/wikis/The-BoSSS-Handbook/Part-I-:-Introduction#34-as-a-developer).
 
 ## 3.1 Installation
 
+The advantage of C#, resp. .NET is that _the executable is platform-independent_. This implies that an executable compiled on a Windows/Mac laptop can be copied to a Linux/Unix HPC system and executed there without re-compilation. As discussed in [Section 2.2](https://git.rwth-aachen.de/bosss1/experimental/-/wikis/The-BoSSS-Handbook/Part-I-:-Introduction#22-c-net-and-mono), this obviously requires some _middleware_ and some libraries to be present on the target computer. In the following, we will thus summarize some best practices for the installation of the [pre-compiled BoSSS binaries](https://github.com/FDYdarmstadt/BoSSS/releases) on different operating systems.
+
 ### 3.1.1 Windows
+
+Installation on Windows is quite straightforward because the BoSSS installer already includes all required native libraries: 
+
+1.   Ensure that the [.NET framework](https://www.microsoft.com/net/download/framework) (version .NET 4.5.2 or higher) is installed
+2.   Download and install [Microsoft MPI](https://msdn.microsoft.com/en-us/library/bb524831(v=vs.85).aspx). Check the MPI installation by executing the command `mpiexec` in a console window
+3.   Obtain and execute the BoSSS Windows installer
+4.  Test your installation [Section 3.2](https://git.rwth-aachen.de/bosss1/experimental/-/wikis/The-BoSSS-Handbook/Part-I-:-Introduction#32-testing-the-installation) 
+
+**Known issues:** The .NET framework is shipped with two JIT compilers that compile the CIL to machine code at runtime [Section 2.2](https://git.rwth-aachen.de/bosss1/experimental/-/wikis/The-BoSSS-Handbook/Part-I-:-Introduction#22-c-net-and-mono). One of these, _RyuJIT_, contains a bug that causes BoSSS applications to crash with misleading error messages, typically related to grid handling. [RyuJIT should thus be deactivated](https://github.com/Microsoft/dotnet/blob/master/Documentation/testing-with-ryujit.md) when using BoSSS on Windows.   
 
 ### 3.1.2 Linux
 
