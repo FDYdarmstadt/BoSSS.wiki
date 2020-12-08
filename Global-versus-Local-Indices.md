@@ -11,6 +11,9 @@ Obviously, on MPI rank 0, ne has `IPartitioning.i0` = 0 and `IPartitioning.iE` =
 
 Thus, one can transform from local to global indices (in the local range) by adding `IPartitioning.i0` to the local index.
 
+
+## Local External/Ghost Indices
+
 For indices outside of the local range, there is, in general, no conversion to local indices available.
 However, for certain data structures, some external data is mapped to local indices, starting at `IPartitioning.LocalLength`. 
 One example for such a data structure are the cells of the mesh (`ILogicalCellData`) where a layer of _ghost cells_/_external cells_ around the part of the mesh which is owned by the respective MPI processor is stored for computing numerical fluxes at boundaries between processors. Here, these ghost cells are mapped into the local index range from
