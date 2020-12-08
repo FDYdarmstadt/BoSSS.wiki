@@ -25,20 +25,16 @@ The choice of C#, on the other hand, is a key enabler for a series of interestin
 ![BoSSS-philosophy-1](uploads/741e7dcaf8f2845a004500c750c536b8/BoSSS-philosophy-1.png)
 <figcaption><strong>Figure 1.2</strong> BoSSS allows users to develop sophisticated solvers, using e.g. eXtended discontinuous Galerkin (XDG) or immersed boundary methods (IBM), at a very low coding effort; their benefit is threefold: firstly, users can take advantage of the MPI-parallel, performance-optimized operations for the evaluation of the DG operator, etc.; secondly, users get access to highly customizable, yet proven workflow-management tools, i.e. to BoSSSpad; thirdly, users also profit from the existing utility codebase for file I/O, data import and export (meshing and visualization) and a huge collection of post-processing routines. In addition to that, the user can rely that the operations he employs work correctly, due to the sophisticated testing and verification environment.</figcaption></figure>
 
-**Figure 1.2** BoSSS allows users to develop sophisticated solvers, using e.g. eXtended discontinuous Galerkin (XDG) or immersed boundary methods (IBM), at a very low coding effort; their benefit is threefold: firstly, users can take advantage of the MPI-parallel, performance-optimized operations for the evaluation of the DG operator, etc.; secondly, users get access to highly customizable, yet proven workflow-management tools, i.e. to BoSSSpad; thirdly, users also profit from the existing utility codebase for file I/O, data import and export (meshing and visualization) and a huge collection of post-processing routines. In addition to that, the user can rely that the operations he employs work correctly, due to the sophisticated testing and verification environment.
-
 **Dynamic Interfaces :** A special feature of the BoSSS code is its ability to treat dynamic (fluid) interfaces. This is mainly used for two kinds of applications:
 
 *   Immersed boundary methods: instead of creating a specialized mesh for a particular geometry, the geometry is embedded in a simple background mesh. An advantage of immersed boundary method (IBM) is that it is easy to implement moving geometries (e.g. particle flows, fluid-structure interaction) since no mesh has to be moved. See Figure 1.3 for a simple example.
 *   Multiphase flows: these are mixtures of at least two immiscible fluids, e.g. oil in water or water in air. An example is the rising bubble simulation, shown in Figure 1.4.
 
-<figure class="image image_resized" style="width:50%;"><img src="/api/v3/attachments/52/content"><figcaption><strong>Figure 1.3</strong> Compressible flow simulation over a Gaussian bump, computed with IBM. A Cartesian background mesh is used, and for the bum a so-called level-set representation is used.</figcaption></figure>
+![Bild_3](uploads/7434e561a3a778450fc8e2415e7bd829/Bild_3.png)
+<figcaption><strong>Figure 1.3</strong> Compressible flow simulation over a Gaussian bump, computed with IBM. A Cartesian background mesh is used, and for the bum a so-called level-set representation is used.</figcaption></figure>
 
-**Figure 1.3** Compressible flow simulation over a Gaussian bump, computed with IBM. A Cartesian background mesh is used, and for the bum a so-called level-set representation is used.
-
-<figure class="image image_resized" style="width:50%;"><img src="/api/v3/attachments/54/content"><figcaption><strong>Figure 1.4</strong> The second important application in BoSSS using dynamic interfaces: Incompressible multiphase simulation of a rising bubble.</figcaption></figure>
-
-**Figure 1.4** The second important application in BoSSS using dynamic interfaces: Incompressible multiphase simulation of a rising bubble.
+![bubble_bild_4](uploads/7fa5466361abafb4258e5a6fc4f1269e/bubble_bild_4.png)
+<figcaption><strong>Figure 1.4</strong> The second important application in BoSSS using dynamic interfaces: Incompressible multiphase simulation of a rising bubble.</figcaption></figure>
 
 # 2. Core concepts
 
