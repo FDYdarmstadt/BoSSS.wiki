@@ -123,3 +123,5 @@ _Warning: do not try to manipulate the files in the database manually!_ .One sho
 ## 3.4 As a developer
 
 ### 3.4.1 Development Tools
+
+[Introduction](The BoSSS Handbook)
