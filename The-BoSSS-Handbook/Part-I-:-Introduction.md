@@ -13,14 +13,14 @@ BoSSS (Bounded Support Spectral Solver) is a flexible framework for the developm
 
 The development of BoSSS has thus been initiated to overcome these issues and to bridge the gap between MATLAB prototypes with very limited performance and generality on the one hand, and highly-optimized single-purpose research codes on the other hand.
 
-Therefore, we consider BoSSS a _rapid prototyping_ framework: it allows users to create fully parallel, flexible prototypes for new discretization schemes within hours, which can gradually be scaled up to mature high performance solvers, see also [Figures 1.1](Bild_3) and 1.2.
+Therefore, we consider BoSSS a _rapid prototyping_ framework: it allows users to create fully parallel, flexible prototypes for new discretization schemes within hours, which can gradually be scaled up to mature high performance solvers, see also [Figures 1.1](hola) and 1.2.
 
 **Why C# ?:** While comparable software packages usually employ languages like FORTRAN, C or C++, which are either very limited in terms of programming paradigms or very hard to master for PhD students outside of computer science (e.g. mechanical engineering), BoSSS uses the C#-language, which combines the ease-of-use of Python with the execution speed of C or C++. For a University-based research code, this is a quite unique feature. The reason for the usage of FORTRAN, C or C++, sometimes in combination with Python scripts in comparable software packages are, in our humble option, most of the time purely traditional.
 
 The choice of C#, on the other hand, is a key enabler for a series of interesting features: For instance, a C# program can be compiled once and executed everywhere. this means that a user can develop and compile a code on her or his Mac or Windows laptop, and then execute the code on a Linux-based supercomputer. This is obviously a great improvement in comparison to a traditional High Performance Computing (HPC) workflow, where the code has to be compiled and configured for every computer separately. In addition, the compilation of C# is also much faster than C++ compilation - on a recent machine, the whole BoSSS code (more than 1000 files, 300’000 lines of code and 100’000 lines of comment) can be compiled in less than half a minute.
 
 
-![BoSSS-philosophy-2](uploads/7ab3e7c67ddb2d4aa8348ab675358a6a/BoSSS-philosophy-2.png)
+![BoSSS-philosophy-2](uploads/7ab3e7c67ddb2d4aa8348ab675358a6a/BoSSS-philosophy-2.png)[hola]
 <figcaption><strong>Figure 1.1</strong> While MATLAB prototypes are usually implemented quickly (at least for simple numerical methods) they usually offer limited performance.On the other side of the spectrum, there are application-specific high-performance codes, tuned towards a specific physical problem. The intention of BoSSS is to bridge this gap: although it is slightly more difficult than MATLAB, it offers higher performance and complete MPI parallelism.</figcaption></figure>
 
 
