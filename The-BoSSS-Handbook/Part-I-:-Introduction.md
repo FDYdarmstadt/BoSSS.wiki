@@ -1,5 +1,5 @@
-<macro class="toc">
-</macro>
+
+[[_TOC_]]
 
 # 1 Aim and focus of the BoSSS code
 
