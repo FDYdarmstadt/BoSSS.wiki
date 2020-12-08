@@ -136,6 +136,15 @@ Installation on Windows is quite straightforward because the BoSSS installer alr
 
 ### 3.1.2 Linux
 
+The BoSSS group maintains basic packages of the native libraries listed in [Section 3.2.1](https://git.rwth-aachen.de/bosss1/experimental/-/wikis/The-BoSSS-Handbook/Part-I-:-Introduction#321-third-party-libraries) for Linux. These are compiled against recent versions of the Open MPI and the Intel MKL library and should provide compatibility and decent performance on a variety of systems. However, compatibility this can not guaranteed for any Linux distribution -- binary platform independence in Linux not possible in general; since we use Ubuntu, all Debian derivatives might most likely work. Note further, high-performance computers typically provide specifically optimized versions of BLAS and LAPACK, so for the ultimate performance on a certain system, you&#39;ll need to build your own version of the BoSSS native libraries.
+
+*   Obtain [Mono](https://fdy-tuda.openproject.com/www.mono-project.com) (version 6.0 or higher), either by installing a [pre-built package](https://fdy-tuda.openproject.com/www.mono-project.com/download/) or by [compiling](https://fdy-tuda.openproject.com/www.mono-project.com/docs/compiling-mono/linux/) it from a [tarball](https://download.mono-project.com/sources/mono/).
+*   Obtain/install/load OpenMPI (tested with version 1.6.5 and higher)
+*   Obtain/install/load native libraries `libBoSSSnative_seq.so`, `libBoSSSnative_omp.so` and `libBoSSSnative_mpi.so`
+    *   Pre-compiled versions of these shared libraries for Linux can be found in the Windows installation, in the directory `$BOSSS_INSTALL/bin/native/linux/amd64-openmpi`.  (There should also be a `zip`\-File that you can unpack on any system.)
+    *   If these pre-build libraries are not compatible with your system (we do our best, but binary compatibility across distributions is quite difficult on Linux), you&#39;ll need to compile them yourself, the source code can be found at `https://github.com/FDYdarmstadt/BoSSS-native`resp. `git@github.com:FDYdarmstadt/BoSSS-native.git`.
+
+
 ### 3.1.3 Mac OS X
 
 ## 3.2 Testing the installation
