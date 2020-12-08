@@ -1,0 +1,125 @@
+<macro class="toc">
+</macro>
+
+# 1 Aim and focus of the BoSSS code
+
+BoSSS (Bounded Support Spectral Solver) is a flexible framework for the development, evaluation and application of numerical discretization schemes based on the Discontinuous Galerkin (DG) method (see also [section 2.1](https://fdy-tuda.openproject.com/projects/bosss-dokumentation/wiki/1-introduction#21-discontinuous-galerkin-methods)). Its development has been initiated in 2008 at the Chair of Fluid Dynamics, TU Darmstadt, in order to establish a general foundation for the development of higher order discretizations for challenging physical problems. Over the years, BoSSS developed into a fully-featured library for discontinuous Galerkin methods, including facilities for workflow management and the rapid prototyping discretization of partial differential equations.
+
+**Research codes :** One aim for BoSSS is to serve as a research code: Obviously, it is not the main goal of e.g. a PhD study in mechanical engineering to become a master-class C++ or FORTRAN hacker. The reality, however, is that PhD students with a research topic in the domain of applied numerical methods spend a significant amount of their PhD time on the solution of software issues for which they never got trained. Similar problems persist – in a milder form –on advanced researcher level. Especially the complexity of DG methods is :
+
+1.  a barrier for _new researches_ in the field,
+2.  a hindrance for experienced researches _exploring new ideas_, and
+3.  a formidable obstacle for reviewers trying to _reproduce results_.
+
+The development of BoSSS has thus been initiated to overcome these issues and to bridge the gap between MATLAB prototypes with very limited performance and generality on the one hand, and highly-optimized single-purpose research codes on the other hand.
+
+Therefore, we consider BoSSS a _rapid prototyping_ framework: it allows users to create fully parallel, flexible prototypes for new discretization schemes within hours, which can gradually be scaled up to mature high performance solvers, see also figures 1.1 and 1.2.
+
+**Why C# ?:** While comparable software packages usually employ languages like FORTRAN, C or C++, which are either very limited in terms of programming paradigms or very hard to master for PhD students outside of computer science (e.g. mechanical engineering), BoSSS uses the C#-language, which combines the ease-of-use of Python with the execution speed of C or C++. For a University-based research code, this is a quite unique feature. The reason for the usage of FORTRAN, C or C++, sometimes in combination with Python scripts in comparable software packages are, in our humble option, most of the time purely traditional.
+
+The choice of C#, on the other hand, is a key enabler for a series of interesting features: For instance, a C# program can be compiled once and executed everywhere. this means that a user can develop and compile a code on her or his Mac or Windows laptop, and then execute the code on a Linux-based supercomputer. This is obviously a great improvement in comparison to a traditional High Performance Computing (HPC) workflow, where the code has to be compiled and configured for every computer separately. In addition, the compilation of C# is also much faster than C++ compilation - on a recent machine, the whole BoSSS code (more than 1000 files, 300’000 lines of code and 100’000 lines of comment) can be compiled in less than half a minute.
+
+<figure class="image image_resized" style="width:50%;"><img src="/attachments/46/BoSSS-philosophy-2.png"></figure>
+
+<figure class="image image_resized" style="width:48.69%;"><img src="/api/v3/attachments/49/content"><figcaption><strong>Figure 1.2</strong> BoSSS allows users to develop sophisticated solvers, using e.g. eXtended discontinuous Galerkin (XDG) or immersed boundary methods (IBM), at a very low coding effort; their benefit is threefold: firstly, users can take advantage of the MPI-parallel, performance-optimized operations for the evaluation of the DG operator, etc.; secondly, users get access to highly customizable, yet proven workflow-management tools, i.e. to BoSSSpad; thirdly, users also profit from the existing utility codebase for file I/O, data import and export (meshing and visualization) and a huge collection of post-processing routines. In addition to that, the user can rely that the operations he employs work correctly, due to the sophisticated testing and verification environment.</figcaption></figure>
+
+**Figure 1.2** BoSSS allows users to develop sophisticated solvers, using e.g. eXtended discontinuous Galerkin (XDG) or immersed boundary methods (IBM), at a very low coding effort; their benefit is threefold: firstly, users can take advantage of the MPI-parallel, performance-optimized operations for the evaluation of the DG operator, etc.; secondly, users get access to highly customizable, yet proven workflow-management tools, i.e. to BoSSSpad; thirdly, users also profit from the existing utility codebase for file I/O, data import and export (meshing and visualization) and a huge collection of post-processing routines. In addition to that, the user can rely that the operations he employs work correctly, due to the sophisticated testing and verification environment.
+
+**Dynamic Interfaces :** A special feature of the BoSSS code is its ability to treat dynamic (fluid) interfaces. This is mainly used for two kinds of applications:
+
+*   Immersed boundary methods: instead of creating a specialized mesh for a particular geometry, the geometry is embedded in a simple background mesh. An advantage of immersed boundary method (IBM) is that it is easy to implement moving geometries (e.g. particle flows, fluid-structure interaction) since no mesh has to be moved. See Figure 1.3 for a simple example.
+*   Multiphase flows: these are mixtures of at least two immiscible fluids, e.g. oil in water or water in air. An example is the rising bubble simulation, shown in Figure 1.4.
+
+<figure class="image image_resized" style="width:50%;"><img src="/api/v3/attachments/52/content"><figcaption><strong>Figure 1.3</strong> Compressible flow simulation over a Gaussian bump, computed with IBM. A Cartesian background mesh is used, and for the bum a so-called level-set representation is used.</figcaption></figure>
+
+**Figure 1.3** Compressible flow simulation over a Gaussian bump, computed with IBM. A Cartesian background mesh is used, and for the bum a so-called level-set representation is used.
+
+<figure class="image image_resized" style="width:50%;"><img src="/api/v3/attachments/54/content"><figcaption><strong>Figure 1.4</strong> The second important application in BoSSS using dynamic interfaces: Incompressible multiphase simulation of a rising bubble.</figcaption></figure>
+
+**Figure 1.4** The second important application in BoSSS using dynamic interfaces: Incompressible multiphase simulation of a rising bubble.
+
+# 2 Core concepts
+
+This chapter covers certain issues in the design philosophy of the code, that are essential for its use. These are important to understand for both users and developers.
+
+## 2.1 Discontinuous Galerkin methods
+
+Obviously, in order to work with BoSSS -- especially for the tutorial in [Part III of this Documentation](https://fdy-tuda.openproject.com/projects/bosss-dokumentation/wiki/3-developer-tutorials) -- one should have a basic understanding of DG methods. The purpose of this document is not to be (yet another) textbook on the DG method. As a reference, we recommend the textbook of [Di Pietro and Ern (2011)](https://books.google.de/books?id=ak-qQvWGA5oC&hl=es), as well as the lecture notes of [Cockburn](http://www-users.math.umn.edu/~bcockbur//LectureNotes.html) and [Hartmann](http://numerik.iwr.uni-heidelberg.de/~hartmann/publications/publications.html/#lectures).   
+(Remark: at some point, this document might be extended with a mathematical reference on the specific version of the DG method in BoSSS; this may cover e.g. details on the specific, modal DG basis, indexing conventions, etc.)
+
+## 2.2 C#, .NET and Mono
+
+BoSSS is written in the _programming language C_#, which is compiled into the so-called _Common Intermediate Language_ (CIL). CIL-code is platform independent and can be executed (without recompilation) on any platform where an implementation of the standardized _Common Language Infrastructure_ (CLI) is available. Examples include Windows (using the .NET framework), Linux and Mac OS X (both using the mono framework). Almost all parts of BoSSS are thus platform-independent and directly usable after obtaining the BoSSS binaries and a platform-specific CLI implementation (cf. [Section 3.1](https://fdy-tuda.openproject.com/projects/bosss-dokumentation/wiki/1-introduction#31-installation)).
+
+Like for any other language, a C# program needs to be compiled. Any C# compiler produces executable files (ending with `.exe`) that typically rely on library files (ending with `.dll`). In contrast to languages like C, the executables cannot be executed directly -- they need to be executed  through the CLI which compiles the CIL to machine code _at runtime_. Due to this _just in time_ (JIT) compilation, C# is able to compete with compiled languages in terms of performance.
+
+This two-step compile approach makes C# a fast language -- cooperatively fast to languages like C or FORTRAN. C# is significantly faster than an interpreted language like Matlab or Python.
+
+The .NET framework is very tightly integrated with Windows, so that it is almost transparent to the user. While a .NET-executable is internally fundamentally different from a standard executable, it behaves very similar and can be executed by the user via a simple double-click. Windows detects which kind of `.exe` file is at hand and uses .NET if necessary. .NET is also omnipresent on Windows -- it is almost impossible to find a Windows computer without, since it is used for many applications.
+
+On Linux or macOS, however, there is no such shortcut, which is why the user has to execute `.exe` files via mono by hand. For example, the BoSSSpad application `BoSSSpad.exe` (see [Section 2.4](https://fdy-tuda.openproject.com/projects/bosss-dokumentation/wiki/1-introduction#24-workflow-management-database-and-the-bossspad)) is started
+
+```code
+mono BoSSSpad.exe $commandLineArgumentsForBoSSSpad
+```
+
+This command makes Mono load the `.exe` file, translate it into machine code for the respective operating system, and finally execute this machine code. Note also C# programs are always compiled into `.exe` files, even on Linux or macOS, which seems unusual for these operating systems.
+
+Finally, we note that traditional languages like C differentiate between compiling and linking, whereas C# always performs both steps at once. (Although one could philosophize on this, since modern compilers like `gcc`can do both, compiling and linking in one step or separately.)
+
+## 2.3 Compile once- Run everywhere: using High Performance Computing systems
+
+The use of BoSSS on High Performance Computing (HPC) systems is a bit _more convenient_ than other research codes. Unusually, such codes have to be compiled for each system individually. The advantage of C#, resp. .NET is that _the executable is platform-independent_.
+
+That means e.g. that an executable which was compiled on a Windows or Mac laptop can be copied to a High Performance Computing (HPC) system, which usually runs some breed of Linux, and be executed there without re-compilation. This, of course requires some middleware (the Mono framework, see [section 2.2](https://fdy-tuda.openproject.com/projects/bosss-dokumentation/wiki/1-introduction#22-c-net-and-mono)) and libraries to be present on the target computer.
+
+In addition to C# code,  BoSSS relies on platform-specific _native_ third party libraries for specific tasks, such as MPI for parallelization and BLAS/LAPACK for high-performance linear algebra. In [section 3.1](https://fdy-tuda.openproject.com/projects/bosss-dokumentation/wiki/1-introduction#31-installation), we will thus summarize some best practices for the installation of BoSSS on different operating systems.
+
+To run BoSSS on any system, only a few libraries and some middleware is required. Once those have been installed on an HPC system, all simulation set-up and development can be done on a user&#39;s local machine. This is advantageous, since the development tools on HPC systems are usually limited (users have to live with what administrators provide) and have to be used through a ssh-connection. (This can be especially annoying when working with laptops in unreliable WiFi-environments, where ssh-sessions crash on a regular basis, or have a noticeable lag.)
+
+## 2.4 Workflow management: database and the BoSSSpad
+
+Since the BoSSS code is essentially a research-project, therefore tools with a graphical user interface (GUI) are limited.
+
+However, also for research codes  one faces the challenge of performing e.g. parameter studies which involve thousands of individual solver runs. Therefore, some management tools are inevitable, since manual or semi-automated organization of simulation result using usual operating system tools (e.g. directory structures, shell scripts, etc.) have proven to be error-prone.
+
+In BoSSS, these issues are managed using two components:
+
+*   A database for _data management_: all simulation data, together with configuration files, etc., are stored automatically. Technically, the database is set of files and directories, following certain internal conventions.
+*   A sophisticated scripting solution for _workflow management_, the BoSSSpad application: C# is not only used as a programming language, but also as a scripting language for setting up simulations and examining results. In BoSSSpad, users can enter C# statements and execute them on the fly. Since C# is used for both, the code development as well as scripting, the user can seamlessly access every subroutine of the code.
+    *   Access and manage the database
+    *   Workflow management: launch solvers, submit jobs to hpc systems, ...
+    *   Data import and export: load data from third-party pre-processing tools (mesh generators), export to post-processing tools (visualization software).
+    *   Rapid prototyping of (new) DG solvers: the tutorials in [part III](https://fdy-tuda.openproject.com/projects/bosss-dokumentation/wiki/3-developer-tutorials) demonstrate this.
+    *   Analysis and post-processing: some analysis tasks, e.g. lift and drag computation, can be done directly in BoSSSpad.
+    *   Documentation and tutorials: since BoSSSpad can also produce LaTeX output, it can also be used to build nicely formatted tutorials, as e.g. found in [part III](https://fdy-tuda.openproject.com/projects/bosss-dokumentation/wiki/3-developer-tutorials) of this Wiki.
+
+A typical workflow using these two components is shown in Figure 2.1.
+
+_Warning: do not try to manipulate the files in the database manually!_ .One should always use BoSSSpad to work with the database -- the essential commands can be found e.g. in [Appendix Part C](https://fdy-tuda.openproject.com/projects/bosss-dokumentation/wiki/4-appendix#c-bossspad-command-reference).
+
+## 2.5 Pre-compiled or source: end-user vs. developer
+
+# 3 Getting started
+
+## 3.1 Installation
+
+### 3.1.1 Windows
+
+### 3.1.2 Linux
+
+### 3.1.3 Mac OS X
+
+## 3.2 Testing the installation
+
+### 3.2.1 Third-party libraries
+
+## 3.3 Using BoSSS
+
+### 3.3.1 BoSSSpad
+
+### 3.3.2 BoSSS applications
+
+## 3.4 As a developer
+
+### 3.4.1 Development Tools
