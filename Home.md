@@ -75,9 +75,10 @@ That's it.
 For detailed information visit [GitLab Documentation](https://docs.gitlab.com/ee/user/index.html). 
 
 
-
 ## Note for publication
-If you are using BoSSS for one of your publications, we kindly ask you to cite one of our own publications, which corresponds most to your work. See in the appendix of the BoSSS handbook a list of our publications.
+If you are using BoSSS for one of your publications, we kindly ask you to cite one of our own publications, which corresponds most to your work. Look at
+at [Publications](https://www.fdy.tu-darmstadt.de/fdyresearch/bossscode/bosss_publications/publications.en.jsp)
+or in the appendix of the BoSSS handbook a list of our publications.
 
 ## License
 This project is licensed under the [Apache License](http://www.apache.org/licenses/LICENSE-2.0).
