@@ -1,4 +1,3 @@
-
 [[_TOC_]]
 
 # 1.  Aim and focus of the BoSSS code
@@ -99,7 +98,9 @@ In BoSSS, these issues are managed using two components:
 
 ![BoSSS_Workflow](uploads/5a44aa4754617b7f307be8d41e8fcc9a/BoSSS_Workflow.png)
 
-<figcaption><strong>Figure 2.1</strong>An exemplary workflow in BoSSS where everything is controlled by BoSSSpad. All relevant data is stored in the database. From BoSSSpad, one could import a computational mesh, which has been created using a third-party tool, e.g. `gmsh`; This data is imported into BoSSS (via the function `GridImporter.Import`) and saved in the BoSSS database (using `IDatabaseDriver.SaveGridIfUnique` ).The workflow management tools [see chapter 10](https://git.rwth-aachen.de/bosss1/experimental/-/wikis/The-BoSSS-Handbook/Part-II-:-End-user-Tutorials#10-workflow-management-and-meta-job-scheduler) of BoSSSpad  can then be used to launch one of the provided solvers, which also save their results to the database. Finally, BoSSSpad can also be used to launch post-processing or data export tools. The solver as well as the database can optionally be located/run on some other computer, e.g. some sort of High Performance Computing (HPC) system.</figcaption></figure>
+<figcaption><strong>Figure 2.1</strong> An exemplary workflow in BoSSS where everything is controlled by BoSSSpad. All relevant data is stored in the database. From BoSSSpad, one could import a computational mesh, which has been created using a third-party tool, e.g. `gmsh`; This data is imported into BoSSS (via the function `GridImporter.Import`)`` and saved in the BoSSS database (using `IDatabaseDriver.SaveGridIfUnique` ).The workflow management tools [see chapter 10](https://git.rwth-aachen.de/bosss1/experimental/-/wikis/The-BoSSS-Handbook/Part-II-:-End-user-Tutorials#10-workflow-management-and-meta-job-scheduler) of BoSSSpad  can then be used to launch one of the provided solvers, which also save their results to the database. Finally, BoSSSpad can also be used to launch post-processing or data export tools. The solver as well as the database can optionally be located/run on some other computer, e.g. some sort of High Performance Computing (HPC) system.</figcaption></figure>
+
+<br>
 
 A typical workflow using these two components is shown in Figure 2.1.
 
