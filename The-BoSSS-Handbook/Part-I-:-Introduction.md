@@ -1,7 +1,7 @@
 
 [[_TOC_]]
 
-# 1 Aim and focus of the BoSSS code
+# 1. Aim and focus of the BoSSS code
 
 BoSSS (Bounded Support Spectral Solver) is a flexible framework for the development, evaluation and application of numerical discretization schemes based on the Discontinuous Galerkin (DG) method (see also [section 2.1](https://fdy-tuda.openproject.com/projects/bosss-dokumentation/wiki/1-introduction#21-discontinuous-galerkin-methods)). Its development has been initiated in 2008 at the Chair of Fluid Dynamics, TU Darmstadt, in order to establish a general foundation for the development of higher order discretizations for challenging physical problems. Over the years, BoSSS developed into a fully-featured library for discontinuous Galerkin methods, including facilities for workflow management and the rapid prototyping discretization of partial differential equations.
 
@@ -38,7 +38,7 @@ The choice of C#, on the other hand, is a key enabler for a series of interestin
 
 **Figure 1.4** The second important application in BoSSS using dynamic interfaces: Incompressible multiphase simulation of a rising bubble.
 
-# 2 Core concepts
+# 2. Core concepts
 
 This chapter covers certain issues in the design philosophy of the code, that are essential for its use. These are important to understand for both users and developers.
 
