@@ -7,9 +7,9 @@ BoSSS (Bounded Support Spectral Solver) is a flexible framework for the developm
 
 **Research codes :** One aim for BoSSS is to serve as a research code: Obviously, it is not the main goal of e.g. a PhD study in mechanical engineering to become a master-class C++ or FORTRAN hacker. The reality, however, is that PhD students with a research topic in the domain of applied numerical methods spend a significant amount of their PhD time on the solution of software issues for which they never got trained. Similar problems persist – in a milder form –on advanced researcher level. Especially the complexity of DG methods is :
 
-1.  a barrier for _new researches_ in the field,
-2.  a hindrance for experienced researches _exploring new ideas_, and
-3.  a formidable obstacle for reviewers trying to _reproduce results_.
+i).  a barrier for _new researches_ in the field,
+ii).  a hindrance for experienced researches _exploring new ideas_, and
+iii).  a formidable obstacle for reviewers trying to _reproduce results_.
 
 The development of BoSSS has thus been initiated to overcome these issues and to bridge the gap between MATLAB prototypes with very limited performance and generality on the one hand, and highly-optimized single-purpose research codes on the other hand.
 
