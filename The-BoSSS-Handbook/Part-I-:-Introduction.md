@@ -1,7 +1,7 @@
 
 [[_TOC_]]
 
- 1. # Aim and focus of the BoSSS code
+# 1.  Aim and focus of the BoSSS code
 
 BoSSS (Bounded Support Spectral Solver) is a flexible framework for the development, evaluation and application of numerical discretization schemes based on the Discontinuous Galerkin (DG) method (see also [section 2.1](https://fdy-tuda.openproject.com/projects/bosss-dokumentation/wiki/1-introduction#21-discontinuous-galerkin-methods)). Its development has been initiated in 2008 at the Chair of Fluid Dynamics, TU Darmstadt, in order to establish a general foundation for the development of higher order discretizations for challenging physical problems. Over the years, BoSSS developed into a fully-featured library for discontinuous Galerkin methods, including facilities for workflow management and the rapid prototyping discretization of partial differential equations.
 
@@ -100,7 +100,7 @@ _Warning: do not try to manipulate the files in the database manually!_ .One sho
 
 ## 2.5 Pre-compiled or source: end-user vs. developer
 
-# 3 Getting started
+# 3. Getting started
 
 ## 3.1 Installation
 
