@@ -106,6 +106,8 @@ A typical workflow using these two components is shown in Figure 2.1.
 
 _Warning: do not try to manipulate the files in the database manually!_ .One should always use BoSSSpad to work with the database -- the essential commands can be found e.g. in [Appendix Part C](https://git.rwth-aachen.de/bosss1/experimental/-/wikis/The-BoSSS-Handbook/Part-IV-:-Appendix#c-bossspad-command-reference).
 
+`.exe` 
+
 ## 2.5 Pre-compiled or source: end-user vs. developer
 
 # 3. Getting started
