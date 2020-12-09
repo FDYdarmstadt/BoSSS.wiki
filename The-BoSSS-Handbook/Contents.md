@@ -1,1 +1,1 @@
-1. [Aim and focus of the BoSSS code](#header-ids-and-links)
+1. [Aim and focus of the BoSSS code](#aim-focus)
