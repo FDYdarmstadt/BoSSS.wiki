@@ -1,1 +1,1 @@
-1. [Aim and focus of the BoSSS code](.main #aim-focus)
+1. [Aim and focus of the BoSSS code](Part-I-Getting-Started #aim-focus)
