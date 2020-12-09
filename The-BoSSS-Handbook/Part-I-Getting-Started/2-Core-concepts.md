@@ -1,0 +1,77 @@
+# 2. Core concepts
+
+This chapter covers certain issues in the design philosophy of the code, that are essential for its use. These are important to understand for both users and developers.
+
+## 2.1 Discontinuous Galerkin methods
+
+Obviously, in order to work with BoSSS -- especially for the tutorial in [Part III of this Documentation](https://git.rwth-aachen.de/bosss1/experimental/-/wikis/The-BoSSS-Handbook/Part-III-:-Developer-Tutorials) -- one should have a basic understanding of DG methods. The purpose of this document is not to be (yet another) textbook on the DG method. As a reference, we recommend the textbook of [Di Pietro and Ern (2011)](https://books.google.de/books?id=ak-qQvWGA5oC&hl=es), as well as the lecture notes of [Cockburn](http://www-users.math.umn.edu/~bcockbur//LectureNotes.html) and [Hartmann](http://numerik.iwr.uni-heidelberg.de/~hartmann/publications/publications.html/#lectures).   
+(Remark: at some point, this document might be extended with a mathematical reference on the specific version of the DG method in BoSSS; this may cover e.g. details on the specific, modal DG basis, indexing conventions, etc.)
+
+## 2.2 C#, .NET and Mono
+
+BoSSS is written in the _programming language_ C#, which is compiled into the so-called _Common Intermediate Language_ (CIL). CIL-code is platform independent and can be executed (without recompilation) on any platform where an implementation of the standardized _Common Language Infrastructure_ (CLI) is available. Examples include Windows (using the .NET framework), Linux and Mac OS X (both using the mono framework). Almost all parts of BoSSS are thus platform-independent and directly usable after obtaining the BoSSS binaries and a platform-specific CLI implementation (cf. [Section 3.1](https://git.rwth-aachen.de/bosss1/experimental/-/wikis/The-BoSSS-Handbook/Part-I-:-Introduction#31-installation)).
+
+Like for any other language, a C# program needs to be compiled. Any C# compiler produces executable files (ending with `.exe`) that typically rely on library files (ending with `.dll`). In contrast to languages like C, the executables cannot be executed directly -- they need to be executed  through the CLI which compiles the CIL to machine code _at runtime_. Due to this _just in time_ (JIT) compilation, C# is able to compete with compiled languages in terms of performance.
+
+This two-step compile approach makes C# a fast language -- cooperatively fast to languages like C or FORTRAN. C# is significantly faster than an interpreted language like Matlab or Python.
+
+The .NET framework is very tightly integrated with Windows, so that it is almost transparent to the user. While a .NET-executable is internally fundamentally different from a standard executable, it behaves very similar and can be executed by the user via a simple double-click. Windows detects which kind of `.exe` file is at hand and uses .NET if necessary. .NET is also omnipresent on Windows -- it is almost impossible to find a Windows computer without, since it is used for many applications.
+
+On Linux or macOS, however, there is no such shortcut, which is why the user has to execute `.exe` files via mono by hand. For example, the BoSSSpad application `BoSSSpad.exe` (see [Section 2.4](https://git.rwth-aachen.de/bosss1/experimental/-/wikis/The-BoSSS-Handbook/Part-I-:-Introduction#24-workflow-management-database-and-the-bossspad)) is started
+
+```code
+mono BoSSSpad.exe $commandLineArgumentsForBoSSSpad
+```
+
+
+This command makes Mono load the `.exe` file, translate it into machine code for the respective operating system, and finally execute this machine code. Note also C# programs are always compiled into `.exe` files, even on Linux or macOS, which seems unusual for these operating systems.
+
+Finally, we note that traditional languages like C differentiate between compiling and linking, whereas C# always performs both steps at once. (Although one could philosophize on this, since modern compilers like `gcc`can do both, compiling and linking in one step or separately)
+
+## 2.3 Compile once- Run everywhere: using High Performance Computing systems
+
+The use of BoSSS on High Performance Computing (HPC) systems is a bit _more convenient_ than other research codes. Unusually, such codes have to be compiled for each system individually. The advantage of C#, resp. .NET is that _the executable is platform-independent_.
+
+That means e.g. that an executable which was compiled on a Windows or Mac laptop can be copied to a High Performance Computing (HPC) system, which usually runs some breed of Linux, and be executed there without re-compilation. This, of course requires some middleware (the Mono framework, see [section 2.2](https://git.rwth-aachen.de/bosss1/experimental/-/wikis/The-BoSSS-Handbook/Part-I-:-Introduction#22-c-net-and-mono)) and libraries to be present on the target computer.
+
+In addition to C# code,  BoSSS relies on platform-specific _native_ third party libraries for specific tasks, such as MPI for parallelization and BLAS/LAPACK for high-performance linear algebra. In [section 3.1](https://git.rwth-aachen.de/bosss1/experimental/-/wikis/The-BoSSS-Handbook/Part-I-:-Introduction#31-installation), we will thus summarize some best practices for the installation of BoSSS on different operating systems.
+
+To run BoSSS on any system, only a few libraries and some middleware is required. Once those have been installed on an HPC system, all simulation set-up and development can be done on a user&#39;s local machine. This is advantageous, since the development tools on HPC systems are usually limited (users have to live with what administrators provide) and have to be used through a ssh-connection. (This can be especially annoying when working with laptops in unreliable WiFi-environments, where ssh-sessions crash on a regular basis, or have a noticeable lag.)
+
+## 2.4 Workflow management: database and the BoSSSpad
+
+Since the BoSSS code is essentially a research-project, therefore tools with a graphical user interface (GUI) are limited.
+
+However, also for research codes  one faces the challenge of performing e.g. parameter studies which involve thousands of individual solver runs. Therefore, some management tools are inevitable, since manual or semi-automated organization of simulation result using usual operating system tools (e.g. directory structures, shell scripts, etc.) have proven to be error-prone.
+
+In BoSSS, these issues are managed using two components:
+
+*   A database for _data management_: all simulation data, together with configuration files, etc., are stored automatically. Technically, the database is set of files and directories, following certain internal conventions.
+*   A sophisticated scripting solution for _workflow management_, the BoSSSpad application: C# is not only used as a programming language, but also as a scripting language for setting up simulations and examining results. In BoSSSpad, users can enter C# statements and execute them on the fly. Since C# is used for both, the code development as well as scripting, the user can seamlessly access every subroutine of the code.
+    *   Access and manage the database
+    *   Workflow management: launch solvers, submit jobs to hpc systems, ...
+    *   Data import and export: load data from third-party pre-processing tools (mesh generators), export to post-processing tools (visualization software).
+    *   Rapid prototyping of (new) DG solvers: the tutorials in [part III](https://git.rwth-aachen.de/bosss1/experimental/-/wikis/The-BoSSS-Handbook/Part-III-:-Developer-Tutorials) demonstrate this.
+    *   Analysis and post-processing: some analysis tasks, e.g. lift and drag computation, can be done directly in BoSSSpad.
+    *   Documentation and tutorials: since BoSSSpad can also produce LaTeX output, it can also be used to build nicely formatted tutorials, as e.g. found in [part III](https://git.rwth-aachen.de/bosss1/experimental/-/wikis/The-BoSSS-Handbook/Part-III-:-Developer-Tutorials) of this Wiki.
+
+
+
+![BoSSS_Workflow](uploads/5a44aa4754617b7f307be8d41e8fcc9a/BoSSS_Workflow.png)
+
+<figcaption><strong>Figure 2.1</strong> An exemplary workflow in BoSSS where everything is controlled by BoSSSpad. All relevant data is stored in the database. From BoSSSpad, one could import a computational mesh, which has been created using a third-party tool, e.g. <code>gmsh</code>; This data is imported into BoSSS (via the function <code>GridImporter.Import</code>) and saved in the BoSSS database (using <code>IDatabaseDriver.SaveGridIfUnique</code>).The workflow management tools [see chapter 10](https://git.rwth-aachen.de/bosss1/experimental/-/wikis/The-BoSSS-Handbook/Part-II-:-End-user-Tutorials#10-workflow-management-and-meta-job-scheduler) of BoSSSpad  can then be used to launch one of the provided solvers, which also save their results to the database. Finally, BoSSSpad can also be used to launch post-processing or data export tools. The solver as well as the database can optionally be located/run on some other computer, e.g. some sort of High Performance Computing (HPC) system. </figcaption></figure>
+
+<br>
+
+A typical workflow using these two components is shown in Figure 2.1.
+
+_Warning: do not try to manipulate the files in the database manually!_ .One should always use BoSSSpad to work with the database -- the essential commands can be found e.g. in [Appendix Part C](https://git.rwth-aachen.de/bosss1/experimental/-/wikis/The-BoSSS-Handbook/Part-IV-:-Appendix#c-bossspad-command-reference).
+
+## 2.5 Pre-compiled or source: end-user vs. developer
+
+The BoSSS can be used in two ways: As a binary distribution and in the form of source code.
+One can start in one of the following ways:
+* _Pre-compiled version_: One may start using existing solvers (e.g. <code>CNS</code> for compressible or <code>INS</code> for incompressible Navier-Stokes).This is the classical _end-user scenario_ and requires only the binary distribution. As a workflow management tool, the BoSSSpad application [see section 2.4](https://git.rwth-aachen.de/bosss1/experimental/-/wikis/The-BoSSS-Handbook/Part-I-:-Introduction#24-workflow-management-database-and-the-bossspad) is recommended; alternatively, one may launch a solver from command line.
+
+*   _Scripting:_ Also if one wants to obtain deeper insights into the methodology of DG , the `BoSSSpad` may be a good starting point. Since it can be utilized to access almost every subroutine of the BoSSS software libraries, it is not only usable as a workflow management tool, but can also be used to develop new solvers. This requires basic knowlege of C#-programming. The tutorials in this handbook, for instance, were exclusively created using the BoSSSpad.
+*   _Working with source code_: The most advanced way of working with the BoSSS code is obviously working with source code itself. For instance, if one wants to implement a turbulence model or a completely new solver for an equation that is not covered by the existing solvers. This is a _developer scenario_. This requires profound knowledge of C#-programming and the associated development environments (e.g. Visual Studio or equivalents).
