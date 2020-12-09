@@ -1,2 +1,2 @@
 1. Part I : Getting Started
-1. [Aim and focus of the BoSSS code](./Part-I-Getting-Started/1.-Aim-and-focus)
+- [Aim and focus of the BoSSS code](./Part-I-Getting-Started/1.-Aim-and-focus)
