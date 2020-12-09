@@ -1,1 +1,1 @@
-1. [Aim and focus of the BoSSS code](# Aim and focus of the BoSSS code)
+1. [Aim and focus of the BoSSS code](#aim-focus)
