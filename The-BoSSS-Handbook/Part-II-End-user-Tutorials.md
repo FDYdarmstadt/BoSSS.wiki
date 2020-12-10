@@ -115,5 +115,3 @@
 ### 11.5.2 Multiplot demonstration
 
 ## 11.6 Summary
-
-#
