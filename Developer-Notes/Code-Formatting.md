@@ -6,4 +6,4 @@
   If there is really nothing to say, the comment might be empty.
 
 ## Code Formatting
-- No New-Line for opening bracec `{`
+- No New-Line for opening braces `{`
