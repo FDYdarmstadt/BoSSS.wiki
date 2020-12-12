@@ -8,12 +8,17 @@ This is because BoSSS requires a set of prerequisites
 (e.g. Microsoft .NET or Mono, MPI, certain non-C# based _native libraries_) 
 on a machine, which are set up by the installation
 procedure outlined below.**
-This procedure is outlined in [[Installation and Testing]].
+This procedure is outlined in [Installation and Testing](Installation and Testing.md).
 
 
 ## 3.3 Using BoSSS
 
-Having familiarized with the core concepts of BoSSS [Section 2](../Part-I-Getting-Started/2.-Core-concepts) and verified that the installation was successful [Section 3.2](../Part-I-Getting-Started/3a.-Installation-and-Testing#32-testing-the-installation), the pre-compiled solvers shipped with BoSSS can be used to solve compressible as well as  incompressible flow problems. The most simple way to get a feeling for the usage of the different solvers is to follow the corresponding quick start guides given in [Part II](../Part-II----End-user-Tutorials). These guides have been structured such that they allow new users to get first results immediately, which is why details about certain concepts are left out. These will then be discussed in depth in the tutorials given in [Part III](../Part-III----Developer-Tutorials).
+Having familiarized with the 
+core concepts of BoSSS [Section 2](../Part-I-Getting-Started/2.-Core-concepts) and 
+verified that the installation was successful [Section 3.2](../Part-I-Getting-Started/3a.-Installation-and-Testing#32-testing-the-installation), 
+the pre-compiled solvers shipped with BoSSS can be used 
+to solve compressible as well as  incompressible flow problems. 
+The most simple way to get a feeling for the usage of the different solvers is to follow the corresponding quick start guides given in [Part II](../Part-II----End-user-Tutorials). These guides have been structured such that they allow new users to get first results immediately, which is why details about certain concepts are left out. These will then be discussed in depth in the tutorials given in [Part III](../Part-III----Developer-Tutorials).
 
 ### 3.3.1 BoSSSpad
 
