@@ -1,0 +1,59 @@
+[[_TOC_]]
+
+
+**Even if you want to compile BoSSS yourself, we _strictly recommend_ that you _install the binary distribution first_.
+You will need a working installation if you want to run the executables
+which you compiled from the C# sources.
+This is because BoSSS requires a set of prerequisites 
+(e.g. Microsoft .NET or Mono, MPI, certain non-C# based _native libraries_) 
+on a machine, which are set up by the installation
+procedure outlined below.**
+This procedure is outlined in [Installation and Testing].
+
+
+## 3.3 Using BoSSS
+
+Having familiarized with the core concepts of BoSSS [Section 2](../Part-I-Getting-Started/2.-Core-concepts) and verified that the installation was successful [Section 3.2](../Part-I-Getting-Started/3a.-Installation-and-Testing#32-testing-the-installation), the pre-compiled solvers shipped with BoSSS can be used to solve compressible as well as  incompressible flow problems. The most simple way to get a feeling for the usage of the different solvers is to follow the corresponding quick start guides given in [Part II](../Part-II----End-user-Tutorials). These guides have been structured such that they allow new users to get first results immediately, which is why details about certain concepts are left out. These will then be discussed in depth in the tutorials given in [Part III](../Part-III----Developer-Tutorials).
+
+### 3.3.1 BoSSSpad
+
+### 3.3.2 BoSSS applications
+
+
+
+## Development Tools
+
+As every software developer knows, programming is either done by using a command line tool-chain or with an IDE. We strongly recommend the latter approach.
+
+### Development Environments
+
+The major IDEs available for C# are 
+* [Microsoft Visual Studio](https://www.visualstudio.com/downloads/)
+  Note: \`Visual Studio&#39; should not be confused with \`Visual Studio Code&#39;. The latter is 
+  more an editor than an IDE.
+* [Monodevelop](http://www.monodevelop.com/), 
+  also marketed under the name "Xamarin Studio" for some time
+  and also re-branded as \`Visual Studio for Mac&#39;)
+* [SharpDevelop](http://www.icsharpcode.net/OpenSource/SD/Default.aspx). 
+
+On **Windows**, we strongly recommend to use the latest version of Visual Studio. The Community Edition can be downloaded for free. Alternatively, one could also use either Xamarin Studio or SharpDevelop. In those environments, the integrated debugger cannot be used for BoSSS : The native libraries for BoSSS on Windows are only provided for  64 bit (AMD64 resp. X86\\\_64 architecture), therefore BoSSS has to be debugged in 64 bit mode. Xamarin Studio and SharpDevelop do not support 64 bit debugging, so they cannot be used to debug BoSSS. This issue renders them significantly inferior to Visual Studio.
+
+On **Linux**, however, Xamarin Studio supports 64 bit and can therefore be used without any restriction. If possible, we recommend to use the latest version of Xamarin Studio from the official website and not the version from the Linux distributions package management system, since these are very often out-dated (still called Monodevelop).   
+
+On **Mac OS**, one should use _Visual Studio for Mac_, which is mainly a re-branded version
+ov Monodevelop, rep. Xamarin Studio.
+
+### Command line toolchain
+Of course, BoSSS can also be developed in the traditional way, 
+by using a text editor of choice and a command-line build tool.
+
+If .NET is used, the build tool is `msbuild`. The main solution file of BoSSS could be compiled e.g. by
+```code
+msbuild Public.sln /p:Configuration=Debug /p:Platform="Any CPU"
+```
+in _Debug mode_ (runs slower, more tests, for development and debugging) and by
+```code
+msbuild Public.sln /p:Configuration=Release /p:Platform="Any CPU"
+```
+in _Release mode_ (runs faster, less tests, designated for production runs).   
+When Mono is used, the equivalent to `msbuild` is `xbuild`. Both tools have the same syntax.
