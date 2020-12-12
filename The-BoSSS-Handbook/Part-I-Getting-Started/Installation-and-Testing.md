@@ -69,6 +69,7 @@ The pre-compiled native library package already contains the following component
 *   Direct sparse solver MUMPS
 *   Iterative sparse solver HYPRE
 *   Tecplot IO
+*   etc. (This list might not be complete and also might change)
 
 Of course, you can compile the third-party libraries yourself, 
 e.g. to replace the Intel MKL by some other BLAS/LAPACK distribution.
