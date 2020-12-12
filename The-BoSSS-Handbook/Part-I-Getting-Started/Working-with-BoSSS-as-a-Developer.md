@@ -54,7 +54,7 @@ When Mono is used, the equivalent to `msbuild` is `xbuild`. Both tools have the 
 Having familiarized with the 
 [core concepts](Core-concepts) of BoSSS and 
 verified that the installation was successful 
-(see [Testing](./Installation-and-Testing##Testing-the-installation)), 
+(see [Testing](./Installation-and-Testing#Testing the installation)), 
 the pre-compiled solvers shipped with BoSSS can be used 
 to solve compressible as well as  incompressible flow problems. 
 The most simple way to get a feeling for the usage of the different solvers is to follow the corresponding quick start guides given in [Part II](../Part-II----End-user-Tutorials). These guides have been structured such that they allow new users to get first results immediately, which is why details about certain concepts are left out. These will then be discussed in depth in the tutorials given in [Part III](../Part-III----Developer-Tutorials).
