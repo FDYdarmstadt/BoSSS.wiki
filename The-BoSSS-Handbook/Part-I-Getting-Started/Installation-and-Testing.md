@@ -45,7 +45,7 @@ The steps for installing BoSSS on Linux are:
 
 Support for Mac OS X will follow soon.
 
-## Testingit
+## Testing the Installation
 
 Execute, after the installation the command
 ```code
