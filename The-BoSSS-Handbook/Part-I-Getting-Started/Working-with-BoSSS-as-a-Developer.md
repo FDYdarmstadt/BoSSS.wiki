@@ -8,7 +8,7 @@ This is because BoSSS requires a set of prerequisites
 (e.g. Microsoft .NET or Mono, MPI, certain non-C# based _native libraries_) 
 on a machine, which are set up by the installation
 procedure outlined below.**
-This procedure is outlined in [Installation and Testing].
+This procedure is outlined in [[Installation and Testing]].
 
 
 ## 3.3 Using BoSSS
