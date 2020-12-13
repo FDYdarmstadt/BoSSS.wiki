@@ -4,7 +4,7 @@ This is another page for wiki tests
   \int_\Omega \sin(x) dx
 ```
 
-## 
+## Code in some tilte: `IEdgeForm_UxV`
 
 A bi-linear form of the type
 ```math 
