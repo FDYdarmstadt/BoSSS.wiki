@@ -29,7 +29,6 @@ The choice of C#, on the other hand, is a key enabler for a series of interestin
 ![BoSSS-philosophy-1](uploads/741e7dcaf8f2845a004500c750c536b8/BoSSS-philosophy-1.png)
 <figcaption><strong>Figure 1.2</strong> BoSSS allows users to develop sophisticated solvers, using e.g. eXtended discontinuous Galerkin (XDG) or immersed boundary methods (IBM), at a very low coding effort; their benefit is threefold: firstly, users can take advantage of the MPI-parallel, performance-optimized operations for the evaluation of the DG operator, etc.; secondly, users get access to highly customizable, yet proven workflow-management tools, i.e. to BoSSSpad; thirdly, users also profit from the existing utility codebase for file I/O, data import and export (meshing and visualization) and a huge collection of post-processing routines. In addition to that, the user can rely that the operations he employs work correctly, due to the sophisticated testing and verification environment.</figcaption></figure>
 
-<br>
 
 ---
 
