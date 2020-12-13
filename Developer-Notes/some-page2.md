@@ -19,21 +19,21 @@ A bi-linear form of the type
                   u^\mathrm{in}_\gamma {f}_{0 \ 0 \ l}(\vec{x}) v^\mathrm{in} 
                \ \mathrm{dS}          
 ```
-where <em>v</em> denotes the test function (corresponds to co-domain variable) and 
- \f$ U = (u_0, \ldots, u_{L-1} ) \f$  denotes the trial functions (correspond to domain variable, defined by the 
+where $`v`$ denotes the test function (corresponds to co-domain variable) and 
+ $` U = (u_0, \ldots, u_{L-1} ) `$  denotes the trial functions (correspond to domain variable, defined by the 
 argument ordering [IEquationComponent.ArgumentOrdering](nix).
 
 ## More markdown from current doc:
 
-the values of \f$ {f}_{i \ j \ l}(\vec{x})\f$   on interior edges on \f$ \Gamma_{\mathrm{int}} \f$ .
+the values of $` {f}_{i \ j \ l}(\vec{x})`$   on interior edges on $` \Gamma_{\mathrm{int}} `$ .
 
-output: the values of \f$ {f}_{i \ j \ l}(\vec{x}) \f$:
+output: the values of $` {f}_{i \ j \ l}(\vec{x}) `$:
  - 1st index: edge index
  - 2nd index: quadrature node
- - 3rd index: in and out - coefficients with respect to trial function, i.e. index \f$ i \f$ 
-              ('U': index 0 corresponds to IN-cell, index 1 corresponds to OUT-cell). 
- - 4th index: in and out - coefficients with respect to test function, i.e. index \f$ j \f$ 
-              ('V': index 0 corresponds to IN-cell, index 1 corresponds to OUT-cell). 
- - 5th index: correlates with argument ordering, i.e. index \f$ l \f$ , of trial function; 
+ - 3rd index: in and out - coefficients with respect to trial function, i.e. index $` i `$
+              ($`U`$: index 0 corresponds to IN-cell, index 1 corresponds to OUT-cell). 
+ - 4th index: in and out - coefficients with respect to test function, i.e. index $` j `$ 
+              ($`V`$: index 0 corresponds to IN-cell, index 1 corresponds to OUT-cell). 
+ - 5th index: correlates with argument ordering, i.e. index $` l `$ , of trial function; 
 
 
