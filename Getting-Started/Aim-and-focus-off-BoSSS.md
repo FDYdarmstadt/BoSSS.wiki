@@ -37,7 +37,7 @@ The choice of C#, on the other hand, is a key enabler for a series of interestin
 *   Immersed boundary methods: instead of creating a specialized mesh for a particular geometry, the geometry is embedded in a simple background mesh. An advantage of immersed boundary method (IBM) is that it is easy to implement moving geometries (e.g. particle flows, fluid-structure interaction) since no mesh has to be moved. See Figure 1.3 for a simple example.
 *   Multiphase flows: these are mixtures of at least two immiscible fluids, e.g. oil in water or water in air. An example is the rising bubble simulation, shown in Figure 1.4.
 
-![Bild_3](uploads/7434e561a3a778450fc8e2415e7bd829/Bild_3.png)
+![Bild_3](uploads/7434e561a3a778450fc8e2415e7bd829/Bild_3.png)*My caption*
 <figcaption><strong>Figure 1.3</strong> Compressible flow simulation over a Gaussian bump, computed with IBM. A Cartesian background mesh is used, and for the bum a so-called level-set representation is used.</figcaption></figure>
 
 ![bubble_bild_4](uploads/7fa5466361abafb4258e5a6fc4f1269e/bubble_bild_4.png)
