@@ -24,7 +24,6 @@ On Linux or macOS, however, there is no such shortcut, which is why the user has
 mono BoSSSpad.exe $commandLineArgumentsForBoSSSpad
 ```
 
-
 This command makes Mono load the `.exe` file, translate it into machine code for the respective operating system, and finally execute this machine code. Note also C# programs are always compiled into `.exe` files, even on Linux or macOS, which seems unusual for these operating systems.
 
 Finally, we note that traditional languages like C differentiate between compiling and linking, whereas C# always performs both steps at once. (Although one could philosophize on this, since modern compilers like `gcc`can do both, compiling and linking in one step or separately)
@@ -56,13 +55,9 @@ In BoSSS, these issues are managed using two components:
     *   Analysis and post-processing: some analysis tasks, e.g. lift and drag computation, can be done directly in BoSSSpad.
     *   Documentation and tutorials: since BoSSSpad can also produce LaTeX output, it can also be used to build nicely formatted tutorials, as e.g. found in [Part III](../Part-III----Developer-Tutorials) of this Wiki.
 
+---
 
-
-![BoSSS_Workflow](uploads/5a44aa4754617b7f307be8d41e8fcc9a/BoSSS_Workflow.png)
-
-<figcaption><strong>Figure 2.1</strong> An exemplary workflow in BoSSS where everything is controlled by BoSSSpad. All relevant data is stored in the database. From BoSSSpad, one could import a computational mesh, which has been created using a third-party tool, e.g. <code>gmsh</code>; This data is imported into BoSSS (via the function <code>GridImporter.Import</code>) and saved in the BoSSS database (using <code>IDatabaseDriver.SaveGridIfUnique</code>).The workflow management tools [see Chapter 10](../Part-II----End-user-Tutorials#10-workflow-management-and-meta-job-scheduler) of BoSSSpad  can then be used to launch one of the provided solvers, which also save their results to the database. Finally, BoSSSpad can also be used to launch post-processing or data export tools. The solver as well as the database can optionally be located/run on some other computer, e.g. some sort of High Performance Computing (HPC) system. </figcaption></figure>
-
-<br>
+![BoSSS_Workflow](uploads/5a44aa4754617b7f307be8d41e8fcc9a/BoSSS_Workflow.png)*__Figure 2.1__: An exemplary workflow in BoSSS where everything is controlled by BoSSSpad. All relevant data is stored in the database. From BoSSSpad, one could import a computational mesh, which has been created using a third-party tool, e.g. <code>gmsh</code>; This data is imported into BoSSS (via the function <code>GridImporter.Import</code>) and saved in the BoSSS database (using <code>IDatabaseDriver.SaveGridIfUnique</code>).The workflow management tools [see Chapter 10](../Part-II----End-user-Tutorials#10-workflow-management-and-meta-job-scheduler) of BoSSSpad  can then be used to launch one of the provided solvers, which also save their results to the database. Finally, BoSSSpad can also be used to launch post-processing or data export tools. The solver as well as the database can optionally be located/run on some other computer, e.g. some sort of High Performance Computing (HPC) system. *
 
 A typical workflow using these two components is shown in Figure 2.1.
 
