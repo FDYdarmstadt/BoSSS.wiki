@@ -7,7 +7,7 @@ The current MPI process owns all global indices from `IPartitioning.i0` (includi
 All other indices outside of this _local range_ referred to as _external indices_ and the corresponding data items are typically stored on other MPI processes.
 
 In contrast, local indices always start at 0 and go up to `IPartitioning.LocalLength`.
-Obviously, on MPI rank 0, ne has `IPartitioning.i0` = 0 and `IPartitioning.iE` = `IPartitioning.LocalLength`.
+Obviously, on MPI rank 0, one has `IPartitioning.i0` = 0 and `IPartitioning.iE` = `IPartitioning.LocalLength`.
 
 Thus, one can transform from local to global indices (in the local range) by adding `IPartitioning.i0` to the local index.
 
