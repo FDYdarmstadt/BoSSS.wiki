@@ -8,4 +8,8 @@
   E.g. [Visual Studio Spell Checker](https://marketplace.visualstudio.com/items?itemName=EWoodruff.VisualStudioSpellCheckerVS2017andLater).
 
 ## Code Formatting
-- No New-Line for opening braces `{`
+
+Use the [EditorConfig](https://docs.microsoft.com/en-us/visualstudio/ide/create-portable-custom-editor-options) plugin!
+
+Most important rules summarized:
+- In general: No New-Line for opening braces `{`
