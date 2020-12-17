@@ -4,6 +4,8 @@
 - Try to say something meaningful in the description, 
   e.g. try to give background information (Why do we do this at all?).
   If there is really nothing to say, the comment might be empty.
+- Use a spell checking Tool! 
+  E.g. [Visual Studio Spell Checker](https://marketplace.visualstudio.com/items?itemName=EWoodruff.VisualStudioSpellCheckerVS2017andLater).
 
 ## Code Formatting
 - No New-Line for opening braces `{`
