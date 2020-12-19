@@ -43,7 +43,8 @@ For thorough information on installing a runner see [the GitLab documentation](h
 $ cd C:\GitLab-Runner
 $ .\gitlab-runner.exe install --user FDY\JenkinsCI --password ENTER-PASSWORD
 ```
- See the troubleshooting sections in our [wiki](https://git.rwth-aachen.de/bosss1/experimental/-/wikis/Troubleshooting) and on [GitLab Docs](https://docs.gitlab.com/runner/install/windows.html#troubleshooting) if you encounter any errors during the Runner installation.
+ See the troubleshooting sections in our [wiki](./Troubleshooting-Gitlab-Runners
+) and on [GitLab Docs](https://docs.gitlab.com/runner/install/windows.html#troubleshooting) if you encounter any errors during the Runner installation.
 
 
 **Registration to GitLab and further configuration**
