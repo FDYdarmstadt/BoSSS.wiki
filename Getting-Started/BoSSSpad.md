@@ -34,6 +34,13 @@ A more desktop-like experience is provided by the VS Code - Extension
 
 _Deprecated_
 
+The orginal BoSSSpad GUI was cretaed in C# only, using [Windows Forms](https://en.wikipedia.org/wiki/Windows_Forms)
+an the [Fast Colored TextBox](https://www.nuget.org/packages/FCTB/).
+Unfortunately, the latter is MS Windows only.
+
+Finally, the advent of C#-Jupyter notebooks (Mid-2020) 
+makes our own GUI for notebooks/worksheets obsolete,
+but the classical BoSSSpad might remain in BoSSS for some time.
 
 ## Electron BoSSSpad GUI
 
@@ -41,8 +48,9 @@ _Deprecated_
 
 The Electron BoSSSpad GUI was an attempt to create a cross-platform version of BoSSSpad using
 [Electron](https://www.electronjs.org/).
-
-
+While it was certainly innovative (e.g. using a horizontal layout to make better use of wide-screen displays) we did not have the developer manpower to maintain its development.
+Finally, the advent of C#-Jupyter notebooks (Mid-2020) renders it obsolete and it will
+be removed from the repository at some point.
 
 ## Using BoSSSpad with Emacs
 
