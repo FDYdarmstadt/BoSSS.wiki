@@ -21,7 +21,7 @@ The advantage of C#, resp. .NET is that _the executable is platform-independent_
 ###  Windows
 
 To install on Windows, just o execute the BoSSS Windows installer.
-Afterwards, you can [test the installation](#Testing-the-Installation).
+Afterwards, you can [test the installation](#testing-the-installation).
 
 
 The BoSSS installer already includes all required native libraries and prerequisites. These are:
