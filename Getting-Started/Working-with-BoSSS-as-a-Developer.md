@@ -48,6 +48,10 @@ msbuild Public.sln /p:Configuration=Release /p:Platform="Any CPU"
 in _Release mode_ (runs faster, less tests, designated for production runs).   
 When Mono is used, the equivalent to `msbuild` is `xbuild`. Both tools have the same syntax.
 
+### Emacs
+
+Obviously, one can also use Emacs for C#-develompent. In Addition to simple text-editing,  using Omnisharp with Emacs provides a functionality similar to those of an integrated development environment, e.g. refactoring and code navigation.
+
 
 ## Getting into BoSSS programming
 
