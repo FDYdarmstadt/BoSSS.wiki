@@ -23,12 +23,12 @@ The major IDEs available for C# are
   more an editor than an IDE.
 * [Monodevelop](http://www.monodevelop.com/), 
   also marketed under the name "Xamarin Studio" for some time
-  and also re-branded as \`Visual Studio for Mac&#39;)
+  and also re-branded as \`Visual Studio for Mac&#39;
 * [SharpDevelop](http://www.icsharpcode.net/OpenSource/SD/Default.aspx). 
 
 On **Windows**, we strongly recommend to use the latest version of Visual Studio. The Community Edition can be downloaded for free. Alternatively, one could also use either Xamarin Studio or SharpDevelop. In those environments, the integrated debugger cannot be used for BoSSS : The native libraries for BoSSS on Windows are only provided for  64 bit (AMD64 resp. X86\\\_64 architecture), therefore BoSSS has to be debugged in 64 bit mode. Xamarin Studio and SharpDevelop do not support 64 bit debugging, so they cannot be used to debug BoSSS. This issue renders them significantly inferior to Visual Studio.
 
-On **Linux**, however, Xamarin Studio supports 64 bit and can therefore be used without any restriction. If possible, we recommend to use the latest version of Xamarin Studio from the official website and not the version from the Linux distributions package management system, since these are very often out-dated (still called Monodevelop).   
+On **Linux**, however, Monodevelop supports 64 bit and can therefore be used without any restriction. If possible, we recommend to use the latest version of Xamarin Studio from the official website and not the version from the Linux distributions package management system, since these are very often out-dated (still called Monodevelop).   
 
 On **Mac OS**, one should use _Visual Studio for Mac_, which is mainly a re-branded version
 ov Monodevelop, rep. Xamarin Studio.
