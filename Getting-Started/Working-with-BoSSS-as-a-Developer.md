@@ -46,7 +46,8 @@ in _Debug mode_ (runs slower, more tests, for development and debugging) and by
 msbuild Public.sln /p:Configuration=Release /p:Platform="Any CPU"
 ```
 in _Release mode_ (runs faster, less tests, designated for production runs).   
-When Mono is used, the equivalent to `msbuild` is `xbuild`. Both tools have the same syntax.
+Recent distributions of Mono also ship with `msbuild`; if not available, the mostly compatible tool `xbuild`, which has the same syntax as `masbuild`, can be used.
+
 
 ### Emacs
 
@@ -60,12 +61,13 @@ Having familiarized with the
 verified that the installation was successful 
 (see [Testing the Installation](./Installation-and-Testing#testing-the-installation)), 
 the pre-compiled solvers shipped with BoSSS can be used 
-to solve compressible as well as  incompressible flow problems. 
+to solve e.g. compressible or  incompressible flow problems. 
+
 The most simple way to get a feeling for the usage of the different solvers is to follow the corresponding quick start guides given in [Part II](../Part-II----End-user-Tutorials). These guides have been structured such that they allow new users to get first results immediately, which is why details about certain concepts are left out. These will then be discussed in depth in the tutorials given in [Part III](../Part-III----Developer-Tutorials).
 
 ### BoSSSpad
 
-Using _BoSSSpad_ to perform small computations.
+Using [BoSSSpad](./BoSSSpad) to perform small computations.
 
 ### BoSSS applications
 
