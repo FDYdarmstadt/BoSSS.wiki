@@ -1,5 +1,3 @@
-# BoSSSpad
-
 Since the BoSSS code is essentially a research-project, therefore tools with a graphical user interface (GUI) are limited.
 
 However, also for research codes  one faces the challenge of performing e.g. parameter studies which involve thousands of individual solver runs. Therefore, some management tools are inevitable, since manual or semi-automated organization of simulation result using usual operating system tools (e.g. directory structures, shell scripts, etc.) have proven to be error-prone.
@@ -23,17 +21,29 @@ A typical workflow using these two components is shown in Figure 2.1.
 
 _Warning: do not try to manipulate the files in the database manually!_ .One should always use BoSSSpad to work with the database -- the essential commands can be found e.g. in [Appendix Part C](../Part-IV---Appendix#c-bossspad-command-reference).
 
-
-
-## Classical BoSSSpad GUI (MS Windows only)
-
-
-
-
 ## Using BoSSSpad with Jupyter Notebook
 
 
-## Using BoSSSpad with VS Code
+## Using BoSSSpad with Visual Studio Code
+
+The original browser-based Jupyter Notebook might not hit erverybodys taste.
+A more desktop-like experience is provided by the VS Code - Extension
+[.NET Interactive Notebooks Extension](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.dotnet-interactive-vscode) for Visual Studio Code (VS Code).
+
+## Classical BoSSSpad GUI (MS Windows only)
+
+_Deprecated_
+
+
+## Electron BoSSSpad GUI
+
+_Deprecated_
+
+The Electron BoSSSpad GUI was an attempt to create a cross-platform version of BoSSSpad using
+[Electron](https://www.electronjs.org/).
+
 
 
 ## Using BoSSSpad with Emacs
+
+ToDo: Dario Klingenberg
