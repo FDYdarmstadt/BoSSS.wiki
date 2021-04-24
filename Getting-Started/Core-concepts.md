@@ -3,12 +3,12 @@
 
 This chapter covers certain issues in the design philosophy of the code, that are essential for its use. These are important to understand for both users and developers.
 
-## 2.1 Discontinuous Galerkin methods
+## Discontinuous Galerkin methods
 
 Obviously, in order to work with BoSSS -- especially for the tutorial in [Part III of this Documentation](../Part-III----Developer-Tutorials) -- one should have a basic understanding of DG methods. The purpose of this document is not to be (yet another) textbook on the DG method. As a reference, we recommend the textbook of [Di Pietro and Ern (2011)](https://books.google.de/books?id=ak-qQvWGA5oC&hl=es), as well as the lecture notes of [Cockburn](http://www-users.math.umn.edu/~bcockbur//LectureNotes.html) and [Hartmann](http://numerik.iwr.uni-heidelberg.de/~hartmann/publications/publications.html/#lectures).   
 (Remark: at some point, this document might be extended with a mathematical reference on the specific version of the DG method in BoSSS; this may cover e.g. details on the specific, modal DG basis, indexing conventions, etc.)
 
-## 2.2 C#, .NET and Mono
+## C#, .NET and Mono
 
 BoSSS is written in the _programming language_ C#, which is compiled into the so-called _Common Intermediate Language_ (CIL). CIL-code is platform independent and can be executed (without recompilation) on any platform where an implementation of the standardized _Common Language Infrastructure_ (CLI) is available. Examples include Windows (using the .NET framework), Linux and Mac OS X (both using the mono framework). Almost all parts of BoSSS are thus platform-independent and directly usable after obtaining the BoSSS binaries and a platform-specific CLI implementation (cf. [Section 3.1](../Part-I-Getting-Started/3a.-Installation-and-Testing#31-installation)).
 
@@ -28,7 +28,7 @@ This command makes Mono load the `.exe` file, translate it into machine code for
 
 Finally, we note that traditional languages like C differentiate between compiling and linking, whereas C# always performs both steps at once. (Although one could philosophize on this, since modern compilers like `gcc`can do both, compiling and linking in one step or separately)
 
-## 2.3 Compile once- Run everywhere: using High Performance Computing systems
+## Compile once- Run everywhere: using High Performance Computing systems
 
 The use of BoSSS on High Performance Computing (HPC) systems is a bit _more convenient_ than other research codes. Unusually, such codes have to be compiled for each system individually. The advantage of C#, resp. .NET is that _the executable is platform-independent_.
 
@@ -38,7 +38,7 @@ In addition to C# code,  BoSSS relies on platform-specific _native_ third party 
 
 To run BoSSS on any system, only a few libraries and some middleware is required. Once those have been installed on an HPC system, all simulation set-up and development can be done on a user&#39;s local machine. This is advantageous, since the development tools on HPC systems are usually limited (users have to live with what administrators provide) and have to be used through a ssh-connection. (This can be especially annoying when working with laptops in unreliable WiFi-environments, where ssh-sessions crash on a regular basis, or have a noticeable lag.)
 
-## 2.4 Workflow management: database and the BoSSSpad
+## Workflow management: database and the BoSSSpad
 
 Since the BoSSS code is essentially a research-project, therefore tools with a graphical user interface (GUI) are limited.
 
@@ -63,7 +63,7 @@ A typical workflow using these two components is shown in Figure 2.1.
 
 _Warning: do not try to manipulate the files in the database manually!_ .One should always use BoSSSpad to work with the database -- the essential commands can be found e.g. in [Appendix Part C](../Part-IV---Appendix#c-bossspad-command-reference).
 
-## 2.5 Pre-compiled or source: end-user vs. developer
+## Pre-compiled or source: end-user vs. developer
 
 The BoSSS can be used in two ways: As a binary distribution and in the form of source code.
 One can start in one of the following ways:
