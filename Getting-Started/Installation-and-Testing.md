@@ -48,7 +48,11 @@ The steps for installing BoSSS on Linux are:
 
 ### Mac OS X
 
-Support for Mac OS X will follow soon.
+Since Mac OS X is a Unix system, most things should work similar to Linux.
+There has been, however, no interest so far for running BoSSS on Apple Computers,
+therefore we do not provide official guidlines.
+
+The first step would be to compile the Native Libraries (https://github.com/FDYdarmstadt/BoSSS-native, https://git.rwth-aachen.de/kummer/BoSSS-native)
 
 ## Testing the Installation
 
