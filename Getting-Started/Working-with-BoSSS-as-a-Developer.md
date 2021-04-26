@@ -51,7 +51,15 @@ Recent distributions of Mono also ship with `msbuild`; if not available, the mos
 
 ### Emacs
 
-Obviously, one can also use Emacs for C#-develompent. In Addition to simple text-editing,  using Omnisharp with Emacs provides a functionality similar to those of an integrated development environment, e.g. refactoring and code navigation.
+Obviously, one can also use Emacs for C#-develompent. In Addition to simple text-editing,  using [Omnisharp](https://github.com/OmniSharp/omnisharp-emacs) with Emacs provides a functionality similar to those of an integrated development environment, e.g. refactoring and code navigation. Recently, [the language server protocol](https://emacs-lsp.github.io/lsp-mode/page/lsp-csharp/) has also become a viable option for accomplishing this functionality.
+
+Both packages are available on the emacs package repositories and provide information on how to get started on their respective github repositories.
+
+If you are using [Doom emacs](https://github.com/hlissner/doom-emacs), simply uncomment the `csharp`-module (possibly adding the `+lsp`-flag, in which case you should also uncomment the `lsp`-module).
+
+### Other editors
+
+With the advent of the [language server protocol (LSP)] (https://microsoft.github.io/language-server-protocol/), many other editors, such as (neo-)vim and Visual Studio Code have also become alternatives to Visual Studio for C#-development.
 
 
 ## Getting into BoSSS programming
