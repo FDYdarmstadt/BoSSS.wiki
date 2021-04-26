@@ -56,4 +56,4 @@ be removed from the repository at some point.
 
 _Experimental_
 
-A mode for the [Emacs](https://www.gnu.org/software/emacs/) editor for editing and interactively exectuting BoSSS worksheets is available on [github](https://github.com/dakling/emacs-bosss). For installation instructions, please follow the README there. Please note that while this package works for those who are currently using it, testing by more users is needed. If you experience issues, feel free to [report](https://github.com/dakling/emacs-bosss/issues) them.
+A mode for the [Emacs](https://www.gnu.org/software/emacs/) editor for editing and interactively exectuting BoSSS worksheets is available in [the utils directory](https://git.rwth-aachen.de/bosss1/experimental/-/tree/master/public/src/Utils/emacs-bosss). For installation instructions, please follow the README-file there. Please note that while this package works for those who are currently using it, testing by more users is needed. If you experience issues, feel free to [report](https://github.com/dakling/emacs-bosss/issues) them.
