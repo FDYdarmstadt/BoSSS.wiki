@@ -59,7 +59,7 @@ If you are using [Doom emacs](https://github.com/hlissner/doom-emacs), simply un
 
 ### Other editors
 
-With the advent of the [language server protocol (LSP)] (https://microsoft.github.io/language-server-protocol/), many other editors, such as (neo-)vim and Visual Studio Code have also become alternatives to Visual Studio for C#-development.
+With the advent of the [language server protocol (LSP)](https://microsoft.github.io/language-server-protocol/), many other editors, such as (neo-)vim and Visual Studio Code have also become alternatives to Visual Studio for C#-development.
 
 
 ## Getting into BoSSS programming
