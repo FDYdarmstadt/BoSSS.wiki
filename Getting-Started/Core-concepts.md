@@ -18,7 +18,7 @@ This two-step compile approach makes C# a fast language -- cooperatively fast to
 
 The .NET framework is very tightly integrated with Windows, so that it is almost transparent to the user. While a .NET-executable is internally fundamentally different from a standard executable, it behaves very similar and can be executed by the user via a simple double-click. Windows detects which kind of `.exe` file is at hand and uses .NET if necessary. .NET is also omnipresent on Windows -- it is almost impossible to find a Windows computer without, since it is used for many applications.
 
-On Linux or macOS, however, there is no such shortcut, which is why the user has to execute `.exe` files via mono by hand. For example, the BoSSSpad application `BoSSSpad.exe` (see [Section 2.4](../Part-I-Getting-Started/2.-Core-concepts#24-workflow-management-database-and-the-bossspad)) is started
+On Linux or macOS, however, there is no such shortcut, which is why the user has to execute `.exe` files via mono by hand. For example, the BoSSSpad application is started
 
 ```code
 mono BoSSSpad.exe $commandLineArgumentsForBoSSSpad
