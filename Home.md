@@ -17,8 +17,7 @@ at [Publications](https://www.fdy.tu-darmstadt.de/fdyresearch/bossscode/bosss_pu
 or in the appendix of the BoSSS handbook a list of our publications.
 
 ## License
-This project is licensed under the [Apache License](http://www.apache.org/licenses/LICENSE-2.0).
-
-For more information, see [license](https://github.com/FDYdarmstadt/BoSSS/blob/master/LICENSE.md).
+This project is licensed under the [Apache License](http://www.apache.org/licenses/LICENSE-2.0), 
+see also [license](LICENSE).
 
 BoSSS greatfully relies on multiple [Third-Party Software packages](https://github.com/FDYdarmstadt/BoSSS/blob/master/doc/licenses/Overview.md), with different licenses.
