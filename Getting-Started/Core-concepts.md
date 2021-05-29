@@ -42,7 +42,7 @@ To run BoSSS on any system, only a few libraries and some middleware is required
 
 Since the BoSSS code is essentially a research-project, funded by research agencies, and developer man-power is a very critical resource, we see no practical way to implement and maintain a graphical user interface (GUI) for BoSSS.
 
-Instead, we provide a **scripting solution**, called [BoSSSpad](BoSSSpad); 
+Instead, we provide a **scripting solution**, called [BoSSSpad](./BoSSSpad); 
 
 
 
