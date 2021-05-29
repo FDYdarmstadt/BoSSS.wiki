@@ -1,0 +1,20 @@
+#### [BoSSS.Foundation](index.md 'index')
+### [BoSSS.Foundation](BoSSS_Foundation.md 'BoSSS.Foundation').[IBoundaryEdgeform_GradUxV](IBoundaryEdgeform_GradUxV.md 'BoSSS.Foundation.IBoundaryEdgeform_GradUxV')
+## IBoundaryEdgeform_GradUxV.BoundaryEdge_GradUxV(EdgeFormParams, MultidimensionalArray) Method
+the values of \f$ \vec{f}_{0 \ 0 \ l}(\vec{x}) \f$   on boundary edges on \f$ \partial \Omega\f$ .  
+```csharp
+void BoundaryEdge_GradUxV(ref BoSSS.Foundation.EdgeFormParams efp, ilPSP.MultidimensionalArray GradUxV);
+```
+#### Parameters
+<a name='BoSSS_Foundation_IBoundaryEdgeform_GradUxV_BoundaryEdge_GradUxV(BoSSS_Foundation_EdgeFormParams_ilPSP_MultidimensionalArray)_efp'></a>
+`efp` [EdgeFormParams](EdgeFormParams.md 'BoSSS.Foundation.EdgeFormParams')  
+  
+<a name='BoSSS_Foundation_IBoundaryEdgeform_GradUxV_BoundaryEdge_GradUxV(BoSSS_Foundation_EdgeFormParams_ilPSP_MultidimensionalArray)_GradUxV'></a>
+`GradUxV` [ilPSP.MultidimensionalArray](https://docs.microsoft.com/en-us/dotnet/api/ilPSP.MultidimensionalArray 'ilPSP.MultidimensionalArray')  
+output: the values of \f$ \vec{f}_{0 \ 0 \ l}(\vec{x}) \f$ :<br />  
+1st index: edge index<br />  
+2nd index: quadrature node<br />  
+3rd index: correlates with argument ordering, i.e. index \f$ l \f$ , of trial function;   
+           see [ArgumentOrdering](IEquationComponent_ArgumentOrdering.md 'BoSSS.Foundation.IEquationComponent.ArgumentOrdering')<br />  
+4th index: spatial direction of trial function gradient <br />
+  

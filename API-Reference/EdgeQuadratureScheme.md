@@ -1,0 +1,19 @@
+#### [BoSSS.Foundation](index.md 'index')
+### [BoSSS.Foundation.Quadrature](BoSSS_Foundation_Quadrature.md 'BoSSS.Foundation.Quadrature')
+## EdgeQuadratureScheme Class
+Quadrature scheme for standard integration over edges.  
+```csharp
+public sealed class EdgeQuadratureScheme : BoSSS.Foundation.Quadrature.QuadratureScheme<BoSSS.Foundation.Quadrature.QuadRule, BoSSS.Foundation.Grid.EdgeMask>
+```
+
+Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [BoSSS.Foundation.Quadrature.QuadratureScheme&lt;](QuadratureScheme_TQuadRule_TDomain_.md 'BoSSS.Foundation.Quadrature.QuadratureScheme&lt;TQuadRule,TDomain&gt;')[QuadRule](QuadRule.md 'BoSSS.Foundation.Quadrature.QuadRule')[,](QuadratureScheme_TQuadRule_TDomain_.md 'BoSSS.Foundation.Quadrature.QuadratureScheme&lt;TQuadRule,TDomain&gt;')[EdgeMask](EdgeMask.md 'BoSSS.Foundation.Grid.EdgeMask')[&gt;](QuadratureScheme_TQuadRule_TDomain_.md 'BoSSS.Foundation.Quadrature.QuadratureScheme&lt;TQuadRule,TDomain&gt;') &#129106; EdgeQuadratureScheme  
+
+| Constructors | |
+| :--- | :--- |
+| [EdgeQuadratureScheme(bool, EdgeMask)](EdgeQuadratureScheme__ctor_It1iGCtExINmzO9U_nFN9Q.md 'BoSSS.Foundation.Quadrature.EdgeQuadratureScheme.EdgeQuadratureScheme(bool, BoSSS.Foundation.Grid.EdgeMask)') | Constructs an empty quadrature scheme.<br/> |
+| [EdgeQuadratureScheme(IQuadRuleFactory&lt;QuadRule&gt;, EdgeMask)](EdgeQuadratureScheme__ctor_66291rHvG48ByZ73HZRyyw.md 'BoSSS.Foundation.Quadrature.EdgeQuadratureScheme.EdgeQuadratureScheme(BoSSS.Foundation.Quadrature.IQuadRuleFactory&lt;BoSSS.Foundation.Quadrature.QuadRule&gt;, BoSSS.Foundation.Grid.EdgeMask)') | Convenience constructor that allows for the construction of a<br/>scheme with a predefined factory. Equivalent to creating an empty<br/>scheme and calling<br/>[AddFactoryDomainPair(IQuadRuleFactory&lt;TQuadRule&gt;, TDomain, Nullable&lt;int&gt;)](QuadratureScheme_TQuadRule_TDomain__AddFactoryDomainPair_kV56Vg4czdoNnq4xDWqTEw.md 'BoSSS.Foundation.Quadrature.QuadratureScheme&lt;TQuadRule,TDomain&gt;.AddFactoryDomainPair(BoSSS.Foundation.Quadrature.IQuadRuleFactory&lt;TQuadRule&gt;, TDomain, System.Nullable&lt;int&gt;)')([factory](EdgeQuadratureScheme__ctor_66291rHvG48ByZ73HZRyyw.md#BoSSS_Foundation_Quadrature_EdgeQuadratureScheme_EdgeQuadratureScheme(BoSSS_Foundation_Quadrature_IQuadRuleFactory_BoSSS_Foundation_Quadrature_QuadRule__BoSSS_Foundation_Grid_EdgeMask)_factory 'BoSSS.Foundation.Quadrature.EdgeQuadratureScheme.EdgeQuadratureScheme(BoSSS.Foundation.Quadrature.IQuadRuleFactory&lt;BoSSS.Foundation.Quadrature.QuadRule&gt;, BoSSS.Foundation.Grid.EdgeMask).factory'), [domain](EdgeQuadratureScheme__ctor_66291rHvG48ByZ73HZRyyw.md#BoSSS_Foundation_Quadrature_EdgeQuadratureScheme_EdgeQuadratureScheme(BoSSS_Foundation_Quadrature_IQuadRuleFactory_BoSSS_Foundation_Quadrature_QuadRule__BoSSS_Foundation_Grid_EdgeMask)_domain 'BoSSS.Foundation.Quadrature.EdgeQuadratureScheme.EdgeQuadratureScheme(BoSSS.Foundation.Quadrature.IQuadRuleFactory&lt;BoSSS.Foundation.Quadrature.QuadRule&gt;, BoSSS.Foundation.Grid.EdgeMask).domain')).<br/> |
+
+| Methods | |
+| :--- | :--- |
+| [GetDefaultDomain(IGridData)](EdgeQuadratureScheme_GetDefaultDomain_f9axCn3_kTZXfyOMdAq6ew.md 'BoSSS.Foundation.Quadrature.EdgeQuadratureScheme.GetDefaultDomain(BoSSS.Foundation.Grid.IGridData)') | [GetFullMask(IGridData, MaskType)](EdgeMask_GetFullMask_ycdP0L_ObfIRIWcW_SwqhQ.md 'BoSSS.Foundation.Grid.EdgeMask.GetFullMask(BoSSS.Foundation.Grid.IGridData, BoSSS.Foundation.Grid.MaskType)') |
+| [GetDefaultRuleFactory(IGridData, RefElement)](EdgeQuadratureScheme_GetDefaultRuleFactory_Q5OvkROrq68C7yGO8l32AA.md 'BoSSS.Foundation.Quadrature.EdgeQuadratureScheme.GetDefaultRuleFactory(BoSSS.Foundation.Grid.IGridData, BoSSS.Foundation.Grid.RefElements.RefElement)') | [StandardQuadRuleFactory](StandardQuadRuleFactory.md 'BoSSS.Foundation.Quadrature.StandardQuadRuleFactory') |

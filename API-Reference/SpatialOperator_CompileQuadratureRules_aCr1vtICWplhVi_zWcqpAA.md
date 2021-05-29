@@ -1,0 +1,20 @@
+#### [BoSSS.Foundation](index.md 'index')
+### [BoSSS.Foundation](BoSSS_Foundation.md 'BoSSS.Foundation').[SpatialOperator](SpatialOperator.md 'BoSSS.Foundation.SpatialOperator')
+## SpatialOperator.CompileQuadratureRules(IEnumerable&lt;Basis&gt;, IEnumerable&lt;Basis&gt;, IEnumerable&lt;Basis&gt;) Method
+Employs [EdgeQuadraturSchemeProvider](SpatialOperator_EdgeQuadraturSchemeProvider.md 'BoSSS.Foundation.SpatialOperator.EdgeQuadraturSchemeProvider'), [VolumeQuadraturSchemeProvider](SpatialOperator_VolumeQuadraturSchemeProvider.md 'BoSSS.Foundation.SpatialOperator.VolumeQuadraturSchemeProvider'), [QuadOrderFunc](QuadOrderFunc.md 'BoSSS.Foundation.QuadOrderFunc')  
+to generate quadrature rules for the operator evaluation.  
+```csharp
+public (BoSSS.Foundation.Quadrature.ICompositeQuadRule<BoSSS.Foundation.Quadrature.QuadRule> edgeRule,BoSSS.Foundation.Quadrature.ICompositeQuadRule<BoSSS.Foundation.Quadrature.QuadRule> volRule) CompileQuadratureRules(System.Collections.Generic.IEnumerable<BoSSS.Foundation.Basis> DomainBasis, System.Collections.Generic.IEnumerable<BoSSS.Foundation.Basis> ParameterBasis, System.Collections.Generic.IEnumerable<BoSSS.Foundation.Basis> CodomainBasis);
+```
+#### Parameters
+<a name='BoSSS_Foundation_SpatialOperator_CompileQuadratureRules(System_Collections_Generic_IEnumerable_BoSSS_Foundation_Basis__System_Collections_Generic_IEnumerable_BoSSS_Foundation_Basis__System_Collections_Generic_IEnumerable_BoSSS_Foundation_Basis_)_DomainBasis'></a>
+`DomainBasis` [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[Basis](Basis.md 'BoSSS.Foundation.Basis')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
+  
+<a name='BoSSS_Foundation_SpatialOperator_CompileQuadratureRules(System_Collections_Generic_IEnumerable_BoSSS_Foundation_Basis__System_Collections_Generic_IEnumerable_BoSSS_Foundation_Basis__System_Collections_Generic_IEnumerable_BoSSS_Foundation_Basis_)_ParameterBasis'></a>
+`ParameterBasis` [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[Basis](Basis.md 'BoSSS.Foundation.Basis')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
+  
+<a name='BoSSS_Foundation_SpatialOperator_CompileQuadratureRules(System_Collections_Generic_IEnumerable_BoSSS_Foundation_Basis__System_Collections_Generic_IEnumerable_BoSSS_Foundation_Basis__System_Collections_Generic_IEnumerable_BoSSS_Foundation_Basis_)_CodomainBasis'></a>
+`CodomainBasis` [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[Basis](Basis.md 'BoSSS.Foundation.Basis')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
+  
+#### Returns
+[&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[BoSSS.Foundation.Quadrature.ICompositeQuadRule&lt;](ICompositeQuadRule_TQuadRule_.md 'BoSSS.Foundation.Quadrature.ICompositeQuadRule&lt;TQuadRule&gt;')[QuadRule](QuadRule.md 'BoSSS.Foundation.Quadrature.QuadRule')[&gt;](ICompositeQuadRule_TQuadRule_.md 'BoSSS.Foundation.Quadrature.ICompositeQuadRule&lt;TQuadRule&gt;')[,](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[BoSSS.Foundation.Quadrature.ICompositeQuadRule&lt;](ICompositeQuadRule_TQuadRule_.md 'BoSSS.Foundation.Quadrature.ICompositeQuadRule&lt;TQuadRule&gt;')[QuadRule](QuadRule.md 'BoSSS.Foundation.Quadrature.QuadRule')[&gt;](ICompositeQuadRule_TQuadRule_.md 'BoSSS.Foundation.Quadrature.ICompositeQuadRule&lt;TQuadRule&gt;')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')  

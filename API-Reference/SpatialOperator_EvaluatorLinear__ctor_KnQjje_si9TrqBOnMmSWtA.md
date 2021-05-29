@@ -1,0 +1,26 @@
+#### [BoSSS.Foundation](index.md 'index')
+### [BoSSS.Foundation](BoSSS_Foundation.md 'BoSSS.Foundation').[SpatialOperator](SpatialOperator.md 'BoSSS.Foundation.SpatialOperator').[EvaluatorLinear](SpatialOperator_EvaluatorLinear.md 'BoSSS.Foundation.SpatialOperator.EvaluatorLinear')
+## SpatialOperator.EvaluatorLinear.EvaluatorLinear(SpatialOperator, UnsetteledCoordinateMapping, IList&lt;DGField&gt;, UnsetteledCoordinateMapping, ICompositeQuadRule&lt;QuadRule&gt;, ICompositeQuadRule&lt;QuadRule&gt;) Constructor
+Not for direct user interaction  
+```csharp
+protected internal EvaluatorLinear(BoSSS.Foundation.SpatialOperator owner, BoSSS.Foundation.UnsetteledCoordinateMapping DomainVarMap, System.Collections.Generic.IList<BoSSS.Foundation.DGField> ParameterMap, BoSSS.Foundation.UnsetteledCoordinateMapping CodomainVarMap, BoSSS.Foundation.Quadrature.ICompositeQuadRule<BoSSS.Foundation.Quadrature.QuadRule> edgeQr, BoSSS.Foundation.Quadrature.ICompositeQuadRule<BoSSS.Foundation.Quadrature.QuadRule> volQr);
+```
+#### Parameters
+<a name='BoSSS_Foundation_SpatialOperator_EvaluatorLinear_EvaluatorLinear(BoSSS_Foundation_SpatialOperator_BoSSS_Foundation_UnsetteledCoordinateMapping_System_Collections_Generic_IList_BoSSS_Foundation_DGField__BoSSS_Foundation_UnsetteledCoordinateMapping_BoSSS_Foundation_Quadrature_ICompositeQuadRule_BoSSS_Foundation_Quadrature_QuadRule__BoSSS_Foundation_Quadrature_ICompositeQuadRule_BoSSS_Foundation_Quadrature_QuadRule_)_owner'></a>
+`owner` [SpatialOperator](SpatialOperator.md 'BoSSS.Foundation.SpatialOperator')  
+  
+<a name='BoSSS_Foundation_SpatialOperator_EvaluatorLinear_EvaluatorLinear(BoSSS_Foundation_SpatialOperator_BoSSS_Foundation_UnsetteledCoordinateMapping_System_Collections_Generic_IList_BoSSS_Foundation_DGField__BoSSS_Foundation_UnsetteledCoordinateMapping_BoSSS_Foundation_Quadrature_ICompositeQuadRule_BoSSS_Foundation_Quadrature_QuadRule__BoSSS_Foundation_Quadrature_ICompositeQuadRule_BoSSS_Foundation_Quadrature_QuadRule_)_DomainVarMap'></a>
+`DomainVarMap` [UnsetteledCoordinateMapping](UnsetteledCoordinateMapping.md 'BoSSS.Foundation.UnsetteledCoordinateMapping')  
+  
+<a name='BoSSS_Foundation_SpatialOperator_EvaluatorLinear_EvaluatorLinear(BoSSS_Foundation_SpatialOperator_BoSSS_Foundation_UnsetteledCoordinateMapping_System_Collections_Generic_IList_BoSSS_Foundation_DGField__BoSSS_Foundation_UnsetteledCoordinateMapping_BoSSS_Foundation_Quadrature_ICompositeQuadRule_BoSSS_Foundation_Quadrature_QuadRule__BoSSS_Foundation_Quadrature_ICompositeQuadRule_BoSSS_Foundation_Quadrature_QuadRule_)_ParameterMap'></a>
+`ParameterMap` [System.Collections.Generic.IList&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IList-1 'System.Collections.Generic.IList`1')[DGField](DGField.md 'BoSSS.Foundation.DGField')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IList-1 'System.Collections.Generic.IList`1')  
+  
+<a name='BoSSS_Foundation_SpatialOperator_EvaluatorLinear_EvaluatorLinear(BoSSS_Foundation_SpatialOperator_BoSSS_Foundation_UnsetteledCoordinateMapping_System_Collections_Generic_IList_BoSSS_Foundation_DGField__BoSSS_Foundation_UnsetteledCoordinateMapping_BoSSS_Foundation_Quadrature_ICompositeQuadRule_BoSSS_Foundation_Quadrature_QuadRule__BoSSS_Foundation_Quadrature_ICompositeQuadRule_BoSSS_Foundation_Quadrature_QuadRule_)_CodomainVarMap'></a>
+`CodomainVarMap` [UnsetteledCoordinateMapping](UnsetteledCoordinateMapping.md 'BoSSS.Foundation.UnsetteledCoordinateMapping')  
+  
+<a name='BoSSS_Foundation_SpatialOperator_EvaluatorLinear_EvaluatorLinear(BoSSS_Foundation_SpatialOperator_BoSSS_Foundation_UnsetteledCoordinateMapping_System_Collections_Generic_IList_BoSSS_Foundation_DGField__BoSSS_Foundation_UnsetteledCoordinateMapping_BoSSS_Foundation_Quadrature_ICompositeQuadRule_BoSSS_Foundation_Quadrature_QuadRule__BoSSS_Foundation_Quadrature_ICompositeQuadRule_BoSSS_Foundation_Quadrature_QuadRule_)_edgeQr'></a>
+`edgeQr` [BoSSS.Foundation.Quadrature.ICompositeQuadRule&lt;](ICompositeQuadRule_TQuadRule_.md 'BoSSS.Foundation.Quadrature.ICompositeQuadRule&lt;TQuadRule&gt;')[QuadRule](QuadRule.md 'BoSSS.Foundation.Quadrature.QuadRule')[&gt;](ICompositeQuadRule_TQuadRule_.md 'BoSSS.Foundation.Quadrature.ICompositeQuadRule&lt;TQuadRule&gt;')  
+  
+<a name='BoSSS_Foundation_SpatialOperator_EvaluatorLinear_EvaluatorLinear(BoSSS_Foundation_SpatialOperator_BoSSS_Foundation_UnsetteledCoordinateMapping_System_Collections_Generic_IList_BoSSS_Foundation_DGField__BoSSS_Foundation_UnsetteledCoordinateMapping_BoSSS_Foundation_Quadrature_ICompositeQuadRule_BoSSS_Foundation_Quadrature_QuadRule__BoSSS_Foundation_Quadrature_ICompositeQuadRule_BoSSS_Foundation_Quadrature_QuadRule_)_volQr'></a>
+`volQr` [BoSSS.Foundation.Quadrature.ICompositeQuadRule&lt;](ICompositeQuadRule_TQuadRule_.md 'BoSSS.Foundation.Quadrature.ICompositeQuadRule&lt;TQuadRule&gt;')[QuadRule](QuadRule.md 'BoSSS.Foundation.Quadrature.QuadRule')[&gt;](ICompositeQuadRule_TQuadRule_.md 'BoSSS.Foundation.Quadrature.ICompositeQuadRule&lt;TQuadRule&gt;')  
+  
