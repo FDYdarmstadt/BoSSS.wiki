@@ -3,7 +3,7 @@
 
 | Classes | |
 | :--- | :--- |
-| [Basis](Basis.md 'BoSSS.Foundation.Basis') | An orthonormal, modal basis `$ \phi_{j,n} `$ for a DG approximation of absolute degree [Degree](Basis_Degree.md 'BoSSS.Foundation.Basis.Degree'). |
+| [Basis](Basis.md 'BoSSS.Foundation.Basis') | An orthonormal, modal basis $` \phi_{j,n} `$ for a DG approximation of absolute degree [Degree](Basis_Degree.md 'BoSSS.Foundation.Basis.Degree'). |
 | [Basis.BasisInitializer](Basis_BasisInitializer.md 'BoSSS.Foundation.Basis.BasisInitializer') | This class contains all necessary information to recreate a Basis.<br/> |
 | [CoefficientSet](CoefficientSet.md 'BoSSS.Foundation.CoefficientSet') | Set of various custom resp. predefined coefficients, <br/> |
 | [ConstantTemporalOperator](ConstantTemporalOperator.md 'BoSSS.Foundation.ConstantTemporalOperator') | A constant, diagonal operator<br/> |
