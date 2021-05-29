@@ -1,7 +1,7 @@
 #### [BoSSS.Foundation](index.md 'index')
 ### [BoSSS.Foundation](BoSSS_Foundation.md 'BoSSS.Foundation')
 ## IEdgeform_GradUxGradV Interface
-a bi-linear form of the type  $` \phi $`
+a bi-linear form of the type  $` \phi `$
 ```math   
    a(U,v) = \sum_{l} \oint_{\Gamma_{\mathrm{int}}}   
              (u^\mathrm{in}_l)^T   \cdot \vec{\vec{f}}_{0 \ 0 \ l}(\vec{x}) \cdot \nabla v^\mathrm{in}   
