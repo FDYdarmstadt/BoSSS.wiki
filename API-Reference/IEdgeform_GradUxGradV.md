@@ -1,7 +1,7 @@
 #### [BoSSS.Foundation](index.md 'index')
 ### [BoSSS.Foundation](BoSSS_Foundation.md 'BoSSS.Foundation')
 ## IEdgeform_GradUxGradV Interface
-a bi-linear form of the type  
+a bi-linear form of the type  $` \phi $`
 ```math   
    a(U,v) = \sum_{l} \oint_{\Gamma_{\mathrm{int}}}   
              (u^\mathrm{in}_l)^T   \cdot \vec{\vec{f}}_{0 \ 0 \ l}(\vec{x}) \cdot \nabla v^\mathrm{in}   
@@ -30,4 +30,4 @@ BoSSS.Foundation.IBoundaryEdgeform_GradUxGradV
 Derived  
 &#8627; [LinearEdgeFormVectorizer](LinearEdgeFormVectorizer.md 'BoSSS.Foundation.Quadrature.Linear.LinearEdgeFormVectorizer')  
 
-Implements [IEdgeForm](IEdgeForm.md 'BoSSS.Foundation.IEdgeForm'), [IInnerEdgeForm](IInnerEdgeForm.md 'BoSSS.Foundation.IInnerEdgeForm'), [IEquationComponent](IEquationComponent.md 'BoSSS.Foundation.IEquationComponent'), [IBoundaryEdgeForm](IBoundaryEdgeForm.md 'BoSSS.Foundation.IBoundaryEdgeForm'), [IInnerEdgeform_GradUxGradV](IInnerEdgeform_GradUxGradV.md 'BoSSS.Foundation.IInnerEdgeform_GradUxGradV'), [IBoundaryEdgeform_GradUxGradV](IBoundaryEdgeform_GradUxGradV.md 'BoSSS.Foundation.IBoundaryEdgeform_GradUxGradV')  
+Implements [IEdgeForm](IEdgeForm.md 'BoSSS.Foundation.IEdgeForm'), [IInnerEdgeForm](IInnerEdgeForm.md 'BoSSS.Foundation.IInnerEdgeForm'), [IEquationComponent](IEquationComponent.md 'BoSSS.Foundation.IEquationComponent'), [IBoundaryEdgeForm](IBoundaryEdgeForm.md 'BoSSS.Foundation.IBoundaryEdgeForm'), [IInnerEdgeform_GradUxGradV](IInnerEdgeform_GradUxGradV.md 'BoSSS.Foundation.IInnerEdgeform_GradUxGradV'), [IBoundaryEdgeform_GradUxGradV](IBoundaryEdgeform_GradUxGradV.md 'BoSSS.Foundation.IBoundaryEdgeform_GradUxGradV')
