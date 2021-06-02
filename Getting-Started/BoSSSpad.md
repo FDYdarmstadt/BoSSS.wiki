@@ -13,8 +13,10 @@ In BoSSS, these issues are managed using two components:
     *   Documentation and tutorials: since BoSSSpad can also produce LaTeX output, it can also be used to build nicely formatted tutorials, as e.g. found in [Part III](../Part-III----Developer-Tutorials) of this Wiki.
 
 Prior to the migration to .NET5, BoSSS used its own custom notebook format (`bws`, for BoSSS work sheet) and featured a notebook/worksheet editor embedded in BoSSSpad.
-Since Mid-2020, [dootnet-interactive](https://github.com/dotnet/interactive) reached a level
-of maturity so that it can replace the custom solution.
+Since Mid-2020, [dootnet-interactive](https://github.com/dotnet/interactive) 
+is supported by **Jupyter** and 
+reached a level
+of maturity so that it can replace the custom BoSSSpad solution.
 Although a dependency on an additional software component is a drawback 
 (e.g. the user has to install and configure it) 
 the advantages of an widely-used of-the-shelf solution
