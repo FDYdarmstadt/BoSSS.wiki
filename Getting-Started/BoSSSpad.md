@@ -32,7 +32,7 @@ _Warning: do not try to manipulate the files in the database manually!_ .One sho
 ## Using BoSSSpad with Jupyter Notebook
 
 First, one should 
-[install Jupyter](./Installation-and-Testing#Installing-Jupyter).
+[install Jupyter](./Installation-and-Testing#installing-jupyter).
 
 
 
