@@ -1,5 +1,4 @@
-Since the BoSSS code is essentially a research-project, therefore tools with a graphical user interface (GUI) are limited.
-
+Since the BoSSS code is essentially a research-project, therefore no tools with a graphical user interface (GUI) are provided due to a lack of developer manpower.
 However, also for research codes  one faces the challenge of performing e.g. parameter studies which involve thousands of individual solver runs. Therefore, some management tools are inevitable, since manual or semi-automated organization of simulation result using usual operating system tools (e.g. directory structures, shell scripts, etc.) have proven to be error-prone.
 
 In BoSSS, these issues are managed using two components:
@@ -13,6 +12,14 @@ In BoSSS, these issues are managed using two components:
     *   Analysis and post-processing: some analysis tasks, e.g. lift and drag computation, can be done directly in BoSSSpad.
     *   Documentation and tutorials: since BoSSSpad can also produce LaTeX output, it can also be used to build nicely formatted tutorials, as e.g. found in [Part III](../Part-III----Developer-Tutorials) of this Wiki.
 
+Prior to the migration to .NET5, BoSSS used its own custom notebook format (`bws`, for BoSSS work sheet) and featured a notebook/worksheet editor embedded in BoSSSpad.
+Since Mid-2020, [dootnet-interactive](https://github.com/dotnet/interactive) reached a level
+of maturity so that it can replace the custom solution.
+Although a dependency on an additional software component is a drawback 
+(e.g. the user has to install and configure it) 
+the advantages of an widely-used of-the-shelf solution
+outweigh the disadvantages. 
+
 ---
 
 ![BoSSS_Workflow](uploads/5a44aa4754617b7f307be8d41e8fcc9a/BoSSS_Workflow.png)*An exemplary workflow in BoSSS where everything is controlled by BoSSSpad. All relevant data is stored in the database. From BoSSSpad, one could import a computational mesh, which has been created using a third-party tool, e.g. <code>gmsh</code>; This data is imported into BoSSS (via the function <code>GridImporter.Import</code>) and saved in the BoSSS database (using <code>IDatabaseDriver.SaveGridIfUnique</code>).The workflow management tools [see Chapter 10](../Part-II----End-user-Tutorials#10-workflow-management-and-meta-job-scheduler) of BoSSSpad  can then be used to launch one of the provided solvers, which also save their results to the database. Finally, BoSSSpad can also be used to launch post-processing or data export tools. The solver as well as the database can optionally be located/run on some other computer, e.g. some sort of High Performance Computing (HPC) system.*
@@ -22,11 +29,14 @@ _Warning: do not try to manipulate the files in the database manually!_ .One sho
 
 ## Using BoSSSpad with Jupyter Notebook
 
-Documantation Todo
+First, one should 
+[install Jupyter](./Installation-and-Testing#Installing-Jupyter).
+
+
 
 ## Using BoSSSpad with Visual Studio Code
 
-The original browser-based Jupyter Notebook might not hit erverybodys taste.
+The original browser-based Jupyter Notebook might not hit everybody's taste.
 A more desktop-like experience is provided by the VS Code - Extension
 [.NET Interactive Notebooks Extension](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.dotnet-interactive-vscode) for Visual Studio Code (VS Code).
 
@@ -34,7 +44,7 @@ A more desktop-like experience is provided by the VS Code - Extension
 
 _Deprecated_
 
-The orginal BoSSSpad GUI was cretaed in C# only, using [Windows Forms](https://en.wikipedia.org/wiki/Windows_Forms)
+The original BoSSSpad GUI was created in C# only, using [Windows Forms](https://en.wikipedia.org/wiki/Windows_Forms)
 an the [Fast Colored TextBox](https://www.nuget.org/packages/FCTB/).
 Unfortunately, the latter is MS Windows only.
 
@@ -56,4 +66,4 @@ be removed from the repository at some point.
 
 _Experimental_
 
-A mode for the [Emacs](https://www.gnu.org/software/emacs/) editor for editing and interactively exectuting BoSSS worksheets is available in [the utils directory](https://git.rwth-aachen.de/bosss1/experimental/-/tree/master/public/src/Utils/emacs-bosss). For installation instructions, please follow the README-file there. Please note that while this package works for those who are currently using it, testing by more users is needed. If you experience issues, feel free to [report](https://github.com/dakling/emacs-bosss/issues) them.
+A mode for the [Emacs](https://www.gnu.org/software/emacs/) editor for editing and interactively executing BoSSS worksheets is available in [the utils directory](https://git.rwth-aachen.de/bosss1/experimental/-/tree/master/public/src/Utils/emacs-bosss). For installation instructions, please follow the README-file there. Please note that while this package works for those who are currently using it, testing by more users is needed. If you experience issues, feel free to [report](https://github.com/dakling/emacs-bosss/issues) them.
