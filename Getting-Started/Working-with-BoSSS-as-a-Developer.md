@@ -37,16 +37,30 @@ ov Monodevelop, rep. Xamarin Studio.
 Of course, BoSSS can also be developed in the traditional way, 
 by using a text editor of choice and a command-line build tool.
 
-If .NET is used, the build tool is `msbuild`. The main solution file of BoSSS could be compiled e.g. by
+Since BoSSS has been migrated to .NET5, the recommended 
+ build tool is `dotnet build`. 
+The main solution file of BoSSS could be compiled e.g. by
 ```code
-msbuild Public.sln /p:Configuration=Debug /p:Platform="Any CPU"
+dotnet build Public.sln --configuration=Debug 
 ```
 in _Debug mode_ (runs slower, more tests, for development and debugging) and by
 ```code
-msbuild Public.sln /p:Configuration=Release /p:Platform="Any CPU"
+dotnet build Public.sln --configuration=Release 
 ```
-in _Release mode_ (runs faster, less tests, designated for production runs).   
-Recent distributions of Mono also ship with `msbuild`; if not available, the mostly compatible tool `xbuild`, which has the same syntax as `masbuild`, can be used.
+in _Release mode_ (runs faster, less tests, designated for production runs).
+
+Alternatively, one might use `msbuild`(ships with various .NET versions, 
+Visual Studio as well as mono).
+```code
+msbuild Public.sln /p:Configuration=Debug /p:Platform="Any CPU" -t:restore
+```
+in _Debug mode_ (runs slower, more tests, for development and debugging) and by
+```code
+msbuild Public.sln /p:Configuration=Release /p:Platform="Any CPU" -t:restore
+```
+Recent distributions of Mono also ship with `msbuild`; 
+The mostly compatible, but deprecated tool `xbuild`, 
+which has the same syntax as `masbuild` is **not** recommended.
 
 
 ### Emacs
@@ -80,7 +94,4 @@ Using [BoSSSpad](./BoSSSpad) to perform small computations.
 ### BoSSS applications
 
 Develop a full-featured solver ("BoSSS App") by deriving from the 
-`BoSSS.Solution.Application{T}` class. 
-
-
-
+`BoSSS.Solution.Application{T}` class.
