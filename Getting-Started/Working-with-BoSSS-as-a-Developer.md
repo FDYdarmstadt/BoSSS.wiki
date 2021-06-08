@@ -53,10 +53,12 @@ Alternatively, one might use `msbuild`(ships with various .NET versions,
 Visual Studio as well as mono).
 ```code
 msbuild Public.sln /p:Configuration=Debug /p:Platform="Any CPU" -t:restore
+msbuild Public.sln /p:Configuration=Debug /p:Platform="Any CPU" 
 ```
 in _Debug mode_ (runs slower, more tests, for development and debugging) and by
 ```code
 msbuild Public.sln /p:Configuration=Release /p:Platform="Any CPU" -t:restore
+msbuild Public.sln /p:Configuration=Release /p:Platform="Any CPU"
 ```
 Recent distributions of Mono also ship with `msbuild`; 
 The mostly compatible, but deprecated tool `xbuild`, 
