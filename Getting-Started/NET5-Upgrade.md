@@ -36,7 +36,7 @@ tar -xzf dotnet-sdk-5.0.301-linux-x64.tar.gz
   [dotnet-interactive](https://github.com/dotnet/interactive)
 - execute `dotnet BoSSSpad.dll --help` for information on BoSSSpad sub-programs.
 - The C#-Jupyter notebook requires the inclusion of `BoSSSpad.dll`; 
-   this is done by adding code cell
+   this is done by adding a code cell like
   ```
   #r some-abs-or-rel-path/BoSSSpad.dll
   using static BoSSS.Application.BoSSSpad.BoSSSshell;
