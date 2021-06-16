@@ -12,7 +12,7 @@ the .NET Framework, Mono and .NET Core see https://stackoverflow.com/questions/6
 - Executables are now located in the 
   sub-directories `bin/Debug/net5.0` resp. `bin/Release/net5.0`, 
   instead of `bin/Debug`, resp. `bin/Release`
-- Instead of `bcl deploy` one should use `dotnet publish`
+- Instead of `bcl deploy` one should use `dotnet publish` or `dotnet BoSSSpad.dll --deploy`
 
 ## Installation of .NET 5 in Linux:
 - Check out the most recent installer from: https://dotnet.microsoft.com/download/dotnet/5.0
