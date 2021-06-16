@@ -1,7 +1,7 @@
 In June 2021, BoSSS switched from the ageing .NET Framework 4.7 to the new .NET 5, see
 https://devblogs.microsoft.com/dotnet/announcing-net-5-0/.
 .NET 5 is cross-platform (Linux, Windows, MacOS) and is the **common successor** of
-the .NET Framework, Mono and .NET Core see https://stackoverflow.com/questions/62905814/net-5-and-mono and https://devblogs.microsoft.com/dotnet/introducing-net-5/.
+the .NET Framework, Mono and .NET Core, see https://stackoverflow.com/questions/62905814/net-5-and-mono and https://devblogs.microsoft.com/dotnet/introducing-net-5/.
 
 
 ## General
@@ -26,7 +26,7 @@ the .NET Framework, Mono and .NET Core see https://stackoverflow.com/questions/6
   see https://docs.microsoft.com/de-de/dotnet/core/install/linux
 - If no package is available, or one has no root-access, 
   a generic installer can be obtained; this can be installed in the users home directory
-  without any priviliges. Here the installation of version 5.0.301, **make sure to check the most recent version**
+  without any privileges. In below, the commands for the installation of version 5.0.301, **make sure to check the most recent version**
 ```
 mkdir dotnet-sdk-5.0.301
 cd dotnet-sdk-5.0.301
@@ -52,4 +52,4 @@ tar -xzf dotnet-sdk-5.0.301-linux-x64.tar.gz
   Obviously, `some-abs-or-rel-path` must be a directory path from the Jupyter notebook location
   to `BoSSSpad.dll`.
   One can use `BoSSSpad --jupyterfile newnb.ipynb` to create an otherwise empty notebook 
-  with the required Init code.
+  with the required initialization code.
