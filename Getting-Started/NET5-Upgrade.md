@@ -44,7 +44,7 @@ tar -xzf dotnet-sdk-5.0.301-linux-x64.tar.gz
   [dotnet-interactive](https://github.com/dotnet/interactive);
   In some details, dotnet-interactive interpreter differs from the old Mono interpreter,
   so it is neccessary 
-  - a plotting command (e.g. `PlotNow()`) must be the last command in a cell
+  - a plotting command (e.g. `PlotNow()`) must be the last command in a cell and written
     **without a semicolon!**; otherwise, the plot is not shown.
   - additional refernces are loaded by `#r path/to/some.dll`
 - execute `dotnet BoSSSpad.dll --help` for information on BoSSSpad sub-programs.
