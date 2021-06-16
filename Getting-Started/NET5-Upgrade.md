@@ -2,3 +2,42 @@ In June 2021, BoSSS was switched from the ageing .NET Framework 4.7 to the new .
 https://devblogs.microsoft.com/dotnet/announcing-net-5-0/.
 .NET 5 is cross-platform (Linux, Windows, MacOS) and is the **common successor** of
 the .NET Framework, Mono and .NET Core see https://stackoverflow.com/questions/62905814/net-5-and-mono and https://devblogs.microsoft.com/dotnet/introducing-net-5/.
+
+
+## General
+- `msbuild` resp. `xbuild` are replaced by `dotnet build`, see also 
+   [here](./Working-with-BoSSS-as-a-Developer#command-line-toolchain)
+- Apps are started e.g. as `dotnet BoSSSpad.dll`, resp. `BoSSSpad.exe`.
+  (for **any** app, there is now both, an `.dll` and a `.exe` file, the latter is just a wrapper)
+- Executables are now located in the 
+  sub-directories `bin/Debug/net5.0` resp. `bin/Release/net5.0`, 
+  instead of `bin/Debug`, resp. `bin/Release`
+- Instead of `bcl deploy` one should use `dotnet publish`
+
+## Installation of .NET 5 in Linux:
+- Check out the most recent installer from: https://dotnet.microsoft.com/download/dotnet/5.0
+- For many Linux distributions, official packages are available,
+  see https://docs.microsoft.com/de-de/dotnet/core/install/linux
+- If no package is available, or one has no root-access, 
+  a generic installer can be obtained; this can be installed in the users home directory
+  without any priviliges. Here the installation of version 5.0.301, **make sure to check the most recent version**
+```
+mkdir dotnet-sdk-5.0.301
+cd dotnet-sdk-5.0.301
+wget https://download.visualstudio.microsoft.com/download/pr/e1c236ec-c392-4eaa-a846-c600c82bb7f6/b13bd8b69f875f87cf83fc6f5457bcdf/dotnet-sdk-5.0.301-linux-x64.tar.gz
+tar -xzf dotnet-sdk-5.0.301-linux-x64.tar.gz
+```
+    
+## Replacement of BoSSSpad
+- Instead of BoSSSpad, one should use Jupyter Notebooks, see [Installation](./Installation-and-Testing#installing-jupyter)
+- The BoSSSpad GUI has been dropped, since no GUI components are available in .NET 5.
+  (for compatibility, we want to avoid NET5-windows, which would have GUI components)
+- This also changes the C#-interpreter, which is now based on 
+  [dotnet-interactive](https://github.com/dotnet/interactive)
+
+
+
+
+
+
+
