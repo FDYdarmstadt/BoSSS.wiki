@@ -34,12 +34,18 @@ wget https://download.visualstudio.microsoft.com/download/pr/e1c236ec-c392-4eaa-
 tar -xzf dotnet-sdk-5.0.301-linux-x64.tar.gz
 ```
     
-## Replacement of BoSSSpad
+## Upgrade of BoSSSpad to Jupyter Notebook
 - Instead of BoSSSpad, one should use Jupyter Notebooks, see [Installation](./Installation-and-Testing#installing-jupyter)
 - The BoSSSpad GUI has been dropped, since no GUI components are available in .NET 5.
   (for compatibility, we want to avoid NET5-windows, which would have GUI components)
-- This also changes the C#-interpreter, which is now based on 
-  [dotnet-interactive](https://github.com/dotnet/interactive)
+- `BoSSSpad.dll` remains as a library for interacting with BoSSS, and as a command-line
+  tool for upgrading old `bws` worksheets to Jupyter (`dotnet BoSSSpad.dll --OldFileUpgrade`).
+- This also changes the C#-interpreter (previously the Mono interpreter was used), which is now based on 
+  [dotnet-interactive](https://github.com/dotnet/interactive);
+  In some details, dotnet-interactive interpreter differs from the old Mono interpreter,
+  so it is neccessary 
+  - e.g. a plotting command (e.g. `PlotNow()`) must be the last command in a cell
+    **without** a semicolon; otherwise, the plot is not shown.
 - execute `dotnet BoSSSpad.dll --help` for information on BoSSSpad sub-programs.
 - The C#-Jupyter notebook requires the inclusion of `BoSSSpad.dll`; 
    this is done by adding a code cell like
