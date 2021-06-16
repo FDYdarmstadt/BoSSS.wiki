@@ -16,7 +16,7 @@ the .NET Framework, Mono and .NET Core see https://stackoverflow.com/questions/6
 - The file format of the project files (`.csproj`) changed from the 
   "old format" (introduced for .NET framework) to the 
   so-called SDK-format, which is more human-readable.
-  (see e.g. https://www.thomasclaudiushuber.com/2020/03/26/net-5-merging-net-core-and-net-standard-with-new-target-framework-monikers-tfms/)
+  (see e.g. https://natemcmaster.com/blog/2017/03/09/vs2015-to-vs2017-upgrade/)
 
 ## Installation of .NET 5 in Linux:
 - Check out the most recent installer from: https://dotnet.microsoft.com/download/dotnet/5.0
