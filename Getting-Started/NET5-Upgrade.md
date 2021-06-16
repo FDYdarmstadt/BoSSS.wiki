@@ -45,7 +45,7 @@ tar -xzf dotnet-sdk-5.0.301-linux-x64.tar.gz
   In some details, dotnet-interactive interpreter differs from the old Mono interpreter,
   so it is neccessary 
   - e.g. a plotting command (e.g. `PlotNow()`) must be the last command in a cell
-    **without** a semicolon; otherwise, the plot is not shown.
+    **without a semicolon!**; otherwise, the plot is not shown.
 - execute `dotnet BoSSSpad.dll --help` for information on BoSSSpad sub-programs.
 - The C#-Jupyter notebook requires the inclusion of `BoSSSpad.dll`; 
    this is done by adding a code cell like
