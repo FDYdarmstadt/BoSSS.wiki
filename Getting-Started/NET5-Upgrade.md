@@ -16,7 +16,7 @@ the .NET Framework, Mono and .NET Core see https://stackoverflow.com/questions/6
 
 ## Installation of .NET 5 in Linux:
 - Check out the most recent installer from: https://dotnet.microsoft.com/download/dotnet/5.0
-- For many Linux distributions, official packages are available,
+- For many Linux distributions, **official packages** are available,
   see https://docs.microsoft.com/de-de/dotnet/core/install/linux
 - If no package is available, or one has no root-access, 
   a generic installer can be obtained; this can be installed in the users home directory
@@ -34,10 +34,16 @@ tar -xzf dotnet-sdk-5.0.301-linux-x64.tar.gz
   (for compatibility, we want to avoid NET5-windows, which would have GUI components)
 - This also changes the C#-interpreter, which is now based on 
   [dotnet-interactive](https://github.com/dotnet/interactive)
-
-
-
-
-
-
-
+- The C#-Jupyter notebook requires the inclusion of `BoSSSpad.dll`; 
+   this is done by adding code cell
+```
+#r some-abs-or-rel-path/BoSSSpad.dll
+using static BoSSS.Application.BoSSSpad.BoSSSshell;
+Init();
+```
+  at the beginning of the notebook.
+  Obviously, `some-abs-or-rel-path` must be a directory path from the Jupyter notebook location
+  to `BoSSSpad.dll`.
+  One can use `BoSSSpad --jupyterfile newnb.ipynb` to create an otherwise empty notebook 
+  with the required Init code.
+- execute `dotnet BoSSSpad.dll --help` for additional information.
