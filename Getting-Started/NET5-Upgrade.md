@@ -7,9 +7,11 @@ the .NET Framework, Mono and .NET Core see https://stackoverflow.com/questions/6
 ## General
 - `msbuild` resp. `xbuild` are replaced by `dotnet build`, see also 
    [here](./Working-with-BoSSS-as-a-Developer#command-line-toolchain)
-- Apps are started e.g. as `dotnet BoSSSpad.dll`, resp. `BoSSSpad.exe`.
-  (for **any** app, there is now both, an `.dll` and a `.exe` file, the latter is just a wrapper)
-- Executables are now located in the 
+- Apps are started e.g. as `dotnet BoSSSpad.dll` (all platforms), 
+  resp. `BoSSSpad.exe` (Windows only).
+  (For **any** app, there is a `app.dll` and an executable
+   wrapper, i.e. a `app.exe` on Windows or just an executable `app` on Linux.)
+- Binaries are now located in the 
   sub-directories `bin/Debug/net5.0` resp. `bin/Release/net5.0`, 
   instead of `bin/Debug`, resp. `bin/Release`
 - Instead of `bcl deploy` one should use `dotnet publish` or `dotnet BoSSSpad.dll --deploy`
