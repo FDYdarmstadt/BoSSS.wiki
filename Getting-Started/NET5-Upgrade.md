@@ -1,4 +1,4 @@
-In June 2021, BoSSS was switched from the ageing .NET Framework 4.7 to the new .NET 5, see
+In June 2021, BoSSS switched from the ageing .NET Framework 4.7 to the new .NET 5, see
 https://devblogs.microsoft.com/dotnet/announcing-net-5-0/.
 .NET 5 is cross-platform (Linux, Windows, MacOS) and is the **common successor** of
 the .NET Framework, Mono and .NET Core see https://stackoverflow.com/questions/62905814/net-5-and-mono and https://devblogs.microsoft.com/dotnet/introducing-net-5/.
@@ -13,6 +13,10 @@ the .NET Framework, Mono and .NET Core see https://stackoverflow.com/questions/6
   sub-directories `bin/Debug/net5.0` resp. `bin/Release/net5.0`, 
   instead of `bin/Debug`, resp. `bin/Release`
 - Instead of `bcl deploy` one should use `dotnet publish` or `dotnet BoSSSpad.dll --deploy`
+- The file format of the project files (`.csproj`) changed from the 
+  "old format" (introduced for .NET framework) to the 
+  so-called SDK-format, which is more human-readable.
+  (see e.g. https://www.thomasclaudiushuber.com/2020/03/26/net-5-merging-net-core-and-net-standard-with-new-target-framework-monikers-tfms/)
 
 ## Installation of .NET 5 in Linux:
 - Check out the most recent installer from: https://dotnet.microsoft.com/download/dotnet/5.0
