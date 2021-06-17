@@ -47,6 +47,28 @@ tar -xzf dotnet-sdk-5.0.301-linux-x64.tar.gz
   - a plotting command (e.g. `PlotNow()`) must be the last command in a cell and written
     **without a semicolon!**; otherwise, the plot is not shown.
   - additional refernces are loaded by `#r path/to/some.dll`
+  - the output formatting might crash, especially on large objects.
+    The default formatter of dotnet-interactive might try to format HTML for **all**
+    members of an object **recursively**; E.g. for a list of sessions, the default formatter
+    might try to print each DG coordinate, for each DG field, for each time-step, 
+    for each session.
+    This has to be avoided using appropriate Formatters, e.g. 
+    ```csharp
+    Formatter.SetPreferredMimeTypeFor(typeof(IEnumerable<IDatabaseInfo>), "text/plain");
+    Formatter.Register(
+        type: typeof(IEnumerable<IDatabaseInfo>),
+        formatter: (object obj, System.IO.TextWriter writer) =>
+          {   
+            int i = 0;
+            foreach(var si in (IEnumerable<IDatabaseInfo>) obj) {
+                writer.WriteLine("#" + i + ": " + si.ToString());
+          }
+        });
+    ```
+    Over time, appropriate formatting for many cases will be added to
+    the `BoSSSshell.Init()` method.
+    More information on Formatting can be found at: 
+    https://github.com/dotnet/interactive/blob/main/docs/formatting.md 
 - execute `dotnet BoSSSpad.dll --help` for information on BoSSSpad sub-programs.
 - The C#-Jupyter notebook requires the inclusion of `BoSSSpad.dll`; 
    this is done by adding a code cell like
