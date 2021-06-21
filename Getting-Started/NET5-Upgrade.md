@@ -20,7 +20,7 @@ the .NET Framework, Mono and .NET Core, see https://stackoverflow.com/questions/
   so-called SDK-format, which is more human-readable.
   (see e.g. https://natemcmaster.com/blog/2017/03/09/vs2015-to-vs2017-upgrade/)
 
-## Installation of .NET 5 in Linux:
+## Installation of NET 5 in Linux
 - Check out the most recent installer from: https://dotnet.microsoft.com/download/dotnet/5.0
 - For many Linux distributions, **official packages** are available,
   see https://docs.microsoft.com/de-de/dotnet/core/install/linux
