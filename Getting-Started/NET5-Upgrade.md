@@ -20,7 +20,7 @@ the .NET Framework, Mono and .NET Core, see https://stackoverflow.com/questions/
   so-called SDK-format, which is more human-readable.
   (see e.g. https://natemcmaster.com/blog/2017/03/09/vs2015-to-vs2017-upgrade/)
 
-## Installation of NET 5 in Linux
+## Installation of .NET 5 in Linux:
 - Check out the most recent installer from: https://dotnet.microsoft.com/download/dotnet/5.0
 - For many Linux distributions, **official packages** are available,
   see https://docs.microsoft.com/de-de/dotnet/core/install/linux
@@ -33,7 +33,15 @@ cd dotnet-sdk-5.0.301
 wget https://download.visualstudio.microsoft.com/download/pr/e1c236ec-c392-4eaa-a846-c600c82bb7f6/b13bd8b69f875f87cf83fc6f5457bcdf/dotnet-sdk-5.0.301-linux-x64.tar.gz
 tar -xzf dotnet-sdk-5.0.301-linux-x64.tar.gz
 ```
-    
+Especially if you installed .NET in your local user account, e.g. 
+if you are not using root/superuser priviliges, 
+you must set `PATH` and `DOTNET_ROOT` correctly in your 
+in your `.bashrc`, where `xxxxxxx` is the name of your home directory:
+```
+export PATH=$PATH:/home/fk69umer/dotnet-sdk-5.0.301
+export DOTNET_ROOT=/home/xxxxxxx/dotnet-sdk-5.0.301/  
+```
+
 ## Upgrade of BoSSSpad to Jupyter Notebook
 - Instead of BoSSSpad, one should use Jupyter Notebooks, see [Installation](./Installation-and-Testing#installing-jupyter)
 - The BoSSSpad GUI has been dropped, since no GUI components are available in .NET 5.
