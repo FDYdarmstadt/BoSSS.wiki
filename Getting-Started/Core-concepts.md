@@ -38,21 +38,25 @@ see https://devblogs.microsoft.com/dotnet/announcing-net-5-0/.
 .NET 5 is cross-platform (Linux, Windows, MacOS) and is the **common successor** of
 the .NET Framework, Mono and .NET Core, see https://stackoverflow.com/questions/62905814/net-5-and-mono and https://devblogs.microsoft.com/dotnet/introducing-net-5/.
 
+<del>
 The .NET framework is very tightly integrated with Windows, 
 so that it is almost transparent to the user. 
 While a .NET-executable is internally fundamentally different from a standard executable, it behaves very similar and can be executed by the user via a simple double-click. Windows detects which kind of `.exe` file is at hand and uses .NET if necessary. .NET is also omnipresent on Windows -- it is almost impossible to find a Windows computer without, since it is used for many applications.
 
-<del>
 On Linux or macOS, however, there is no such shortcut, which is why the user has to execute `.exe` files via mono by hand. For example, the BoSSSpad application is started
 ```code
 mono BoSSSpad.exe $commandLineArgumentsForBoSSSpad
 ```
 </del>
 
+On any supported operating system, BoSSS applications can be stated using the `dotnet` command.
+For example, the BoSSSpad application is started
+```code
+dotnet BoSSSpad.dll $commandLineArgumentsForBoSSSpad
+```
 
-
-This command makes <del>Mono</del> dotnet load the `.dll` file, 
-translate it into machine code for the respective operating system, 
+This command makes <del>Mono</del> `dotnet` load the `.dll` file, 
+translate it into machine code for the respective operating system and platform, 
 and finally execute this machine code. 
 Note also C# programs are always compiled into `.dll` files, 
 even on Linux or macOS, which seems unusual for these operating systems.
@@ -71,9 +75,9 @@ compiling and linking in one step or separately)
 
 The use of BoSSS on High Performance Computing (HPC) systems is a bit _more convenient_ than other research codes. Unusually, such codes have to be compiled for each system individually. The advantage of C#, resp. .NET is that _the executable is platform-independent_.
 
-That means e.g. that an executable which was compiled on a Windows or Mac laptop can be copied to a High Performance Computing (HPC) system, which usually runs some breed of Linux, and be executed there without re-compilation. This, of course requires some middleware (the Mono framework, see [Section 2.2](../Part-I-Getting-Started/2.-Core-concepts#22-c-net-and-mono)) and libraries to be present on the target computer.
+That means e.g. that an executable which was compiled on a Windows or Mac laptop can be copied to a High Performance Computing (HPC) system, which usually runs some breed of Linux, and be executed there without re-compilation. This, of course requires .NET for the respective platform.
 
-In addition to C# code,  BoSSS relies on platform-specific _native_ third party libraries for specific tasks, such as MPI for parallelization and BLAS/LAPACK for high-performance linear algebra. In [Section 3.1](../Part-I-Getting-Started/3a.-Installation-and-Testing#31-installation), we will thus summarize some best practices for the installation of BoSSS on different operating systems.
+In addition to C# code,  BoSSS relies on platform-specific _native_ third party libraries for specific tasks, such as MPI for parallelization and BLAS/LAPACK for high-performance linear algebra. 
 
 To run BoSSS on any system, only a few libraries and some middleware is required. Once those have been installed on an HPC system, all simulation set-up and development can be done on a user&#39;s local machine. This is advantageous, since the development tools on HPC systems are usually limited (users have to live with what administrators provide) and have to be used through a ssh-connection. (This can be especially annoying when working with laptops in unreliable WiFi-environments, where ssh-sessions crash on a regular basis, or have a noticeable lag.)
 
@@ -83,12 +87,7 @@ Since the BoSSS code is essentially a research-project, funded by research agenc
 
 Instead, we provide a **scripting solution**, called [BoSSSpad](./BoSSSpad); 
 
-
-
-
-
-Databases 
-
+### Databases 
 _Warning: do not try to manipulate the files in the database manually!_ .One should always use BoSSSpad to work with the database -- the essential commands can be found e.g. in [Appendix Part C](../Part-IV---Appendix#c-bossspad-command-reference).
 
 
