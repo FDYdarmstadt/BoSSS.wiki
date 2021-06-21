@@ -29,20 +29,43 @@ In contrast to languages like C,
 the executables cannot be executed directly -- 
 they need to be executed  through the CLI which compiles the CIL to machine code _at runtime_. Due to this _just in time_ (JIT) compilation, 
 C# is able to compete with compiled languages in terms of performance.
+This two-step compile approach makes C# a fast language - 
+comperatively fast to languages like C or FORTRAN. C# is _significantly faster_ than an interpreted language like Matlab or Python.
 
-This two-step compile approach makes C# a fast language -- cooperatively fast to languages like C or FORTRAN. C# is significantly faster than an interpreted language like Matlab or Python.
+In June 2021, 
+[BoSSS switched from the ageing .NET Framework 4.7 to the new .NET 5](NET5-Upgrade),
+see https://devblogs.microsoft.com/dotnet/announcing-net-5-0/.
+.NET 5 is cross-platform (Linux, Windows, MacOS) and is the **common successor** of
+the .NET Framework, Mono and .NET Core, see https://stackoverflow.com/questions/62905814/net-5-and-mono and https://devblogs.microsoft.com/dotnet/introducing-net-5/.
 
-The .NET framework is very tightly integrated with Windows, so that it is almost transparent to the user. While a .NET-executable is internally fundamentally different from a standard executable, it behaves very similar and can be executed by the user via a simple double-click. Windows detects which kind of `.exe` file is at hand and uses .NET if necessary. .NET is also omnipresent on Windows -- it is almost impossible to find a Windows computer without, since it is used for many applications.
+The .NET framework is very tightly integrated with Windows, 
+so that it is almost transparent to the user. 
+While a .NET-executable is internally fundamentally different from a standard executable, it behaves very similar and can be executed by the user via a simple double-click. Windows detects which kind of `.exe` file is at hand and uses .NET if necessary. .NET is also omnipresent on Windows -- it is almost impossible to find a Windows computer without, since it is used for many applications.
 
+<del>
 On Linux or macOS, however, there is no such shortcut, which is why the user has to execute `.exe` files via mono by hand. For example, the BoSSSpad application is started
-
 ```code
 mono BoSSSpad.exe $commandLineArgumentsForBoSSSpad
 ```
+</del>
 
-This command makes Mono load the `.exe` file, translate it into machine code for the respective operating system, and finally execute this machine code. Note also C# programs are always compiled into `.exe` files, even on Linux or macOS, which seems unusual for these operating systems.
 
-Finally, we note that traditional languages like C differentiate between compiling and linking, whereas C# always performs both steps at once. (Although one could philosophize on this, since modern compilers like `gcc`can do both, compiling and linking in one step or separately)
+
+This command makes <del>Mono</del> dotnet load the `.dll` file, 
+translate it into machine code for the respective operating system, 
+and finally execute this machine code. 
+Note also C# programs are always compiled into `.dll` files, 
+even on Linux or macOS, which seems unusual for these operating systems.
+In addition to the platform-idependent `.dll`-files, 
+a .NET-copliation also puts executable files side-by-side with the `dll`.
+E.g., on Linux an executable `example` and on windows an `example.exe`
+for the main binary file `example.dll`. 
+These executables are, however just wrappers around `dotnet example.dll`, i.e. shorcuts.
+
+Finally, we note that traditional languages like C differentiate between compiling and linking, whereas C# always performs both steps at once. 
+(Although one could philosophize on this, 
+since modern compilers like `gcc`can do both, 
+compiling and linking in one step or separately)
 
 ## Compile once- Run everywhere: using High Performance Computing systems
 
