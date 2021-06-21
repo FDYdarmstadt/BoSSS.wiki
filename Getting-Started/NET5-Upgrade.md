@@ -20,7 +20,7 @@ the .NET Framework, Mono and .NET Core, see https://stackoverflow.com/questions/
   so-called SDK-format, which is more human-readable.
   (see e.g. https://natemcmaster.com/blog/2017/03/09/vs2015-to-vs2017-upgrade/)
 
-## Installation of .NET 5 in Linux:
+## Installation of .NET 5 in Linux
 - Check out the most recent installer from: https://dotnet.microsoft.com/download/dotnet/5.0
 - For many Linux distributions, **official packages** are available,
   see https://docs.microsoft.com/de-de/dotnet/core/install/linux
@@ -81,4 +81,4 @@ tar -xzf dotnet-sdk-5.0.301-linux-x64.tar.gz
   Over time, appropriate formatting for many cases will be added to
   the `BoSSSshell.Init()` method.
   More information on Formatting can be found at: 
-  https://github.com/dotnet/interactive/blob/main/docs/formatting.md 
+  https://github.com/dotnet/interactive/blob/main/docs/formatting.md
