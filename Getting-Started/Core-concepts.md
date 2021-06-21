@@ -10,9 +10,25 @@ Obviously, in order to work with BoSSS -- especially for the tutorial in [Part I
 
 ## C Sharp, .NET and Mono
 
-BoSSS is written in the _programming language_ C# (C Sharp), which is compiled into the so-called _Common Intermediate Language_ (CIL). CIL-code is platform independent and can be executed (without recompilation) on any platform where an implementation of the standardized _Common Language Infrastructure_ (CLI) is available. Examples include Windows (using the .NET framework), Linux and Mac OS X (both using the mono framework). Almost all parts of BoSSS are thus platform-independent and directly usable after obtaining the BoSSS binaries and a platform-specific CLI implementation (cf. [Section 3.1](../Part-I-Getting-Started/3a.-Installation-and-Testing#31-installation)).
+BoSSS is written in the _programming language_ C# (C Sharp), 
+which is compiled into the so-called _Common Intermediate Language_ (CIL). 
+CIL-code is platform independent and can be executed (without recompilation) 
+on any platform where an implementation of the standardized 
+_Common Language Infrastructure_ (CLI) is available. 
+Examples include Windows (using the <del>.NET framework</del>), 
+Linux and Mac OS X (<del>both using the mono framework</del>using also .NET 5). 
+Almost all parts of BoSSS are thus platform-independent and 
+directly usable after obtaining the BoSSS binaries 
+and a [platform-specific CLI implementation](./Installation-and-Testing).
 
-Like for any other language, a C# program needs to be compiled. Any C# compiler produces executable files (ending with `.exe`) that typically rely on library files (ending with `.dll`). In contrast to languages like C, the executables cannot be executed directly -- they need to be executed  through the CLI which compiles the CIL to machine code _at runtime_. Due to this _just in time_ (JIT) compilation, C# is able to compete with compiled languages in terms of performance.
+Like for any other language, a C# program needs to be compiled. Any C# compiler produces executable files (ending with <del>`.exe`</del> `.dll`) 
+that typically rely on library files (also ending with `.dll`). 
+The only difference between a library and an executable is that the latter defines 
+an enty-point, i.e. a `Main`-function.
+In contrast to languages like C, 
+the executables cannot be executed directly -- 
+they need to be executed  through the CLI which compiles the CIL to machine code _at runtime_. Due to this _just in time_ (JIT) compilation, 
+C# is able to compete with compiled languages in terms of performance.
 
 This two-step compile approach makes C# a fast language -- cooperatively fast to languages like C or FORTRAN. C# is significantly faster than an interpreted language like Matlab or Python.
 
