@@ -1,3 +1,21 @@
+The main way work with BoSSS (beside the command line),
+are [Jupyter Notebooks](https://jupyter.org/),
+resp. the respective extensions for C#, see
+[dotnet-interactive](https://devblogs.microsoft.com/dotnet/net-interactive-is-here-net-notebooks-preview-2/).
+
+BoSSSpad itself serves two purposes:
+1. it is a software library, which brings the entire BoSSS functionality to Jupyter
+2. it can also be used as a command line application, e.g. to 
+   create initial Jupyter files 
+Prior to the [.NET 5 upgrade of BoSSS](./NET5-Upgrade), BoSSSpad also had
+a graphical user interface and used its custom scripting format.
+This functionality has been removed in favor of Jupiter.
+ 
+For some transition period, the terms BoSSSpad and Jupyter might be mixed up in this manual!
+
+
+## Some Background Information
+
 Since the BoSSS code is essentially a research-project, therefore no tools with a graphical user interface (GUI) are provided due to a lack of developer manpower.
 However, also for research codes  one faces the challenge of performing e.g. parameter studies which involve thousands of individual solver runs. Therefore, some management tools are inevitable, since manual or semi-automated organization of simulation result using usual operating system tools (e.g. directory structures, shell scripts, etc.) have proven to be error-prone.
 
