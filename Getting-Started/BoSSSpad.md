@@ -13,6 +13,36 @@ This functionality has been removed in favor of Jupiter.
  
 For some transition period, the terms BoSSSpad and Jupyter might be mixed up in this manual!
 
+## Using BoSSSpad with Jupyter Notebook
+
+First, one should 
+[install Jupyter](./Installation-and-Testing#installing-jupyter).
+
+In order to use BoSSS from within Jupyter, the following initialization code is required:
+```csharp
+#r "..path/to/BoSSSpad.dll"
+using System;
+using ilPSP;
+using ilPSP.Utils;
+using BoSSS.Platform;
+using BoSSS.Foundation;
+using BoSSS.Foundation.XDG;
+using BoSSS.Foundation.Grid;
+using BoSSS.Solution;
+
+using static BoSSS.Application.BoSSSpad.BoSSSshell;
+Init();
+```
+Additional `using` directives might also be required, depending on 
+which parts of the BoSSS library one wants to use.
+One can use 
+```
+BoSSSpad --Jupyterfile file.ipynb
+```
+to create an otherwise empty notebook file with appropriate initialization code.
+
+
+
 
 ## Some Background Information
 
@@ -52,34 +82,6 @@ outweigh the disadvantages.
 
 
 _Warning: do not try to manipulate the files in the database manually!_ .One should always use BoSSSpad to work with the database -- the essential commands can be found e.g. in [Appendix Part C](../Part-IV---Appendix#c-bossspad-command-reference).
-
-## Using BoSSSpad with Jupyter Notebook
-
-First, one should 
-[install Jupyter](./Installation-and-Testing#installing-jupyter).
-
-In order to use BoSSS from within Jupyter, the following initialization code is required:
-```csharp
-#r "..path/to/BoSSSpad.dll"
-using System;
-using ilPSP;
-using ilPSP.Utils;
-using BoSSS.Platform;
-using BoSSS.Foundation;
-using BoSSS.Foundation.XDG;
-using BoSSS.Foundation.Grid;
-using BoSSS.Solution;
-
-using static BoSSS.Application.BoSSSpad.BoSSSshell;
-Init();
-```
-Additional `using` directives might also be required, depending on 
-which parts of the BoSSS library one wants to use.
-One can use 
-```
-BoSSSpad --Jupyterfile file.ipynb
-```
-to create an otherwise empty notebook file with appropriate initialization code.
 
 
 
