@@ -4,13 +4,19 @@ However, also for research codes  one faces the challenge of performing e.g. par
 In BoSSS, these issues are managed using two components:
 
 *   A database for _data management_: all simulation data, together with configuration files, etc., are stored automatically. Technically, the database is set of files and directories, following certain internal conventions.
-*   A sophisticated scripting solution for _workflow management_, the BoSSSpad application: C# is not only used as a programming language, but also as a scripting language for setting up simulations and examining results. In BoSSSpad, users can enter C# statements and execute them on the fly. Since C# is used for both, the code development as well as scripting, the user can seamlessly access every subroutine of the code.
+*   A sophisticated scripting solution for _workflow management_, 
+    based on [Jupyter Notebooks](https://jupyter.org/),
+    especially its [C#-variant](https://devblogs.microsoft.com/dotnet/net-interactive-is-here-net-notebooks-preview-2/).
+    Thereby, C# is not only used as a programming language, but also as a scripting language for setting up simulations and examining results. In BoSSSpad, users can enter C# statements and execute them on the fly. Since C# is used for both, the code development as well as scripting, the user can seamlessly access every subroutine of the code.
     *   Access and manage the database
     *   Workflow management: launch solvers, submit jobs to hpc systems, ...
     *   Data import and export: load data from third-party pre-processing tools (mesh generators), export to post-processing tools (visualization software).
     *   Rapid prototyping of (new) DG solvers: the tutorials in [Part III](../Part-III----Developer-Tutorials) demonstrate this.
-    *   Analysis and post-processing: some analysis tasks, e.g. lift and drag computation, can be done directly in BoSSSpad.
-    *   Documentation and tutorials: since BoSSSpad can also produce LaTeX output, it can also be used to build nicely formatted tutorials, as e.g. found in [Part III](../Part-III----Developer-Tutorials) of this Wiki.
+    *   Analysis and post-processing: some analysis tasks, e.g. lift and drag computation, can be done directly in Jupyter/BoSSSpad.
+    *   Documentation and tutorials: since Jupyter/BoSSSpad can also produce 
+        a variety of formatted output (`jupyter-notebook nbconvert`, cf. 
+        [here](https://nbconvert.readthedocs.io/en/latest/)), 
+       it can also be used to build nicely formatted tutorials
 
 Prior to the migration to .NET5, BoSSS used its own custom notebook format (`bws`, for BoSSS work sheet) and featured a notebook/worksheet editor embedded in BoSSSpad.
 Since Mid-2020, [dootnet-interactive](https://github.com/dotnet/interactive) 
@@ -33,6 +39,29 @@ _Warning: do not try to manipulate the files in the database manually!_ .One sho
 
 First, one should 
 [install Jupyter](./Installation-and-Testing#installing-jupyter).
+
+In order to use BoSSS from within Jupyter, the following initialization code is required:
+```csharp
+#r "..path/to/BoSSSpad.dll"
+using System;
+using ilPSP;
+using ilPSP.Utils;
+using BoSSS.Platform;
+using BoSSS.Foundation;
+using BoSSS.Foundation.XDG;
+using BoSSS.Foundation.Grid;
+using BoSSS.Solution;
+
+using static BoSSS.Application.BoSSSpad.BoSSSshell;
+Init();
+```
+Additional `using` directives might also be required, depending on 
+which parts of the BoSSS library one wants to use.
+One can use 
+```
+BoSSSpad --Jupyterfile file.ipynb
+```
+to create an otherwise empty notebook file with appropriate initialization code.
 
 
 
