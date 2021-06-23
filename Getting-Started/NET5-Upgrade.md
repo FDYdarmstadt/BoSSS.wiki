@@ -83,7 +83,8 @@ export DOTNET_ROOT=/home/xxxxxxx/dotnet-sdk-5.0.301/
           int i = 0;
           foreach(var si in (IEnumerable<IDatabaseInfo>) obj) {
               writer.WriteLine("#" + i + ": " + si.ToString());
-        }
+              i++;
+          }
       });
   ```
   Over time, appropriate formatting for many cases will be added to
