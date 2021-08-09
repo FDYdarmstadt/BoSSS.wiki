@@ -1,4 +1,4 @@
-### which data format is used?
+### Which data format is used?
 Simulations are controlled via a [C#-Jupyter](../Getting-Started/BoSSSpad) notebook, 
 i.e. one can even submit a compute job to some HPC-system from the notebook.
 Grids can either be imported from Gmsh or -- if simple enough -- created directly in Jupyter; 
