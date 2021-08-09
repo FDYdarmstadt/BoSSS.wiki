@@ -44,8 +44,8 @@ export DOTNET_ROOT=/home/xxxxxxx/dotnet-sdk-5.0.301/
 
 ## Upgrade of BoSSSpad to Jupyter Notebook
 - Instead of BoSSSpad, one should use Jupyter Notebooks, see [Installation](./Installation-and-Testing#installing-jupyter)
-- A default Jupyter installation typically supports Phyton.
-  To work with BoSSS, one must 
+- The primary language for Jupyter is Phyton.
+  But, to work with BoSSS, one must 
   [additionally install C#.support for Jupyter](./Installation-and-Testing#installing-jupyter)
 - The BoSSSpad GUI has been dropped, since no GUI components are available in .NET 5.
   (for compatibility, we want to avoid NET5-windows, which would have GUI components)
