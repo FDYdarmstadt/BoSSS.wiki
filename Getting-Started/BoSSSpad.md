@@ -3,7 +3,14 @@ are [Jupyter Notebooks](https://jupyter.org/),
 resp. the respective extensions for C#, see
 [dotnet-interactive](https://devblogs.microsoft.com/dotnet/net-interactive-is-here-net-notebooks-preview-2/).
 
-BoSSSpad itself serves two purposes:
+In the past, BoSSS shipped with the custom tool **BoSSSpad** which had its own GUI.
+With the [migration to .NET 5](./NET5-Upgrade), the old BoSSSpad was replaced
+by Jupyter Notebook.
+The term BoSSSpad is still used in the documentation. 
+The functionality of the old BoSSSpad, however is still abvailable under Jupyter,
+as a software library (Namespace `BoSSS.Application.BoSSSpad`, Assembly `BoSSSpad.dll`).
+
+Jupyter Notebooks with BoSSS-Extensions (former BoSSSpad) itself serves two purposes:
 1. it is a software library, which brings the entire BoSSS functionality to Jupyter
 2. it can also be used as a command line application, e.g. to 
    create initial Jupyter files 
