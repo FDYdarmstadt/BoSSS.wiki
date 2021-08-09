@@ -5,7 +5,7 @@ resp. the respective extensions for C#, see
 
 In the past, BoSSS shipped with the custom tool **BoSSSpad** which had its own GUI.
 With the [migration to .NET 5](./NET5-Upgrade), the old BoSSSpad was replaced
-by Jupyter Notebook.
+by **Jupyter Notebook**, see also [here](./NET5-Upgrade#upgrade-of-bossspad-to-jupyter-notebook).
 The term BoSSSpad is still used in the documentation. 
 The functionality of the old BoSSSpad, however is still abvailable under Jupyter,
 as a software library (Namespace `BoSSS.Application.BoSSSpad`, Assembly `BoSSSpad.dll`).
