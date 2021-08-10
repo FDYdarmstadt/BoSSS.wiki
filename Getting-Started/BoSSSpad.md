@@ -1,4 +1,4 @@
-The main way work with BoSSS (beside the command line),
+The main way to work with BoSSS (beside the command line),
 are [Jupyter Notebooks](https://jupyter.org/),
 resp. the respective extensions for C#, see
 [dotnet-interactive](https://devblogs.microsoft.com/dotnet/net-interactive-is-here-net-notebooks-preview-2/).
