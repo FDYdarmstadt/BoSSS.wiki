@@ -1,21 +1,36 @@
 [[_TOC_]]
 
 
-**Even if you want to compile BoSSS yourself, we _strictly recommend_ that you _install the binary distribution first_.
-You will need a working installation if you want to run the executables
-which you compiled from the C# sources.
-This is because BoSSS requires a set of prerequisites 
-(e.g. Microsoft .NET or Mono, MPI, certain non-C# based _native libraries_) 
-on a machine, which are set up by the installation
-procedure outlined below.**
-This procedure is outlined in [Installation and Testing](./Installation-and-Testing).
+## Prerequisits
 
+### Required knowledge
+- working with [Git](https://git-scm.com/): You need to understand what a Git repositors is,
+  and how to work with it (clone a repo, crwate a branch, create a commit, 
+  fetch changes, merge other branches, pull to an online repo).
+- basic C#-Programming, which is also briefly sketched in our C#-Tutorial (todo: link)
+  
 
+### First installation
+1. **Install Binary**
+   **Even if you want to compile BoSSS yourself, we _strictly recommend_ that you _install the 
+   binary distribution first_.
+   You will need a working installation if you want to run the executables
+   which you compiled from the C# sources.
+   This is because BoSSS requires a set of prerequisites 
+   (e.g. Microsoft .NET or Mono, MPI, certain non-C# based _native libraries_) 
+   on a machine, which are set up by the installation
+   procedure outlined below.**
+   This procedure is outlined in [Installation and Testing](./Installation-and-Testing).
+2. **Clone the source code from a Git repository**
+   
 ## Development Tools
 
-As every software developer knows, programming is either done by using a command line tool-chain or with an IDE. We strongly recommend the latter approach.
+In order to work with the source code, one needs a development environment.
+As every software developer knows, 
+programming is either done by using a command line tool-chain or with an 
+Integrated Development Environment (IDE). We strongly recommend the latter approach.
 
-### Development Environments
+### Integrated Development Environments
 
 The major IDEs available for C# are 
 * [Microsoft Visual Studio](https://www.visualstudio.com/downloads/)
@@ -73,6 +88,10 @@ Both packages are available on the emacs package repositories and provide inform
 
 If you are using [Doom emacs](https://github.com/hlissner/doom-emacs), simply uncomment the `csharp`-module (possibly adding the `+lsp`-flag, in which case you should also uncomment the `lsp`-module).
 
+### VS Code
+
+
+
 ### Other editors
 
 With the advent of the [language server protocol (LSP)](https://microsoft.github.io/language-server-protocol/), many other editors, such as (neo-)vim and Visual Studio Code have also become alternatives to Visual Studio for C#-development.
@@ -97,3 +116,7 @@ Using [BoSSSpad](./BoSSSpad) to perform small computations.
 
 Develop a full-featured solver ("BoSSS App") by deriving from the 
 `BoSSS.Solution.Application{T}` class.
+
+
+
+
