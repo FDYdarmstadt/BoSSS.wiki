@@ -8,6 +8,8 @@
   and how to work with it (clone a repo, crwate a branch, create a commit, 
   fetch changes, merge other branches, pull to an online repo).
 - basic C#-Programming, which is also briefly sketched in our C#-Tutorial (todo: link)
+- howto work with a `bash` shell, e.g. the system bash on Linux and Mac OS or the 
+  **Git Bash** on Windows
   
 
 ### First installation
@@ -29,6 +31,7 @@ In order to work with the source code, one needs a development environment.
 As every software developer knows, 
 programming is either done by using a command line tool-chain or with an 
 Integrated Development Environment (IDE). We strongly recommend the latter approach.
+
 
 ### Integrated Development Environments
 
@@ -90,11 +93,18 @@ If you are using [Doom emacs](https://github.com/hlissner/doom-emacs), simply un
 
 ### VS Code
 
-
+todo
 
 ### Other editors
 
 With the advent of the [language server protocol (LSP)](https://microsoft.github.io/language-server-protocol/), many other editors, such as (neo-)vim and Visual Studio Code have also become alternatives to Visual Studio for C#-development.
+
+### Further tools
+
+- You should have `git` on your system. 
+  On Linux install ist via the package manager, on MS Windows you should install
+  [Git Bash](https://gitforwindows.org/) and, 
+  optionally, [Git Extensions](http://gitextensions.github.io/)
 
 
 ## Getting into BoSSS programming
