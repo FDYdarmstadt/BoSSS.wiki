@@ -110,7 +110,7 @@ With the advent of the [language server protocol (LSP)](https://microsoft.github
 ## Getting into BoSSS programming
 
 Having familiarized with the 
-[core concepts](Core-concepts) of BoSSS and 
+[core concepts](./Core-concepts) of BoSSS and 
 verified that the installation was successful 
 (see [Testing the Installation](./Installation-and-Testing#testing-the-installation)), 
 the pre-compiled solvers shipped with BoSSS can be used 
