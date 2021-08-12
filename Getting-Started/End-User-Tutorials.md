@@ -13,4 +13,6 @@ such that the BoSSSpad.dll can be found (e.g it should like the following)
 
 - [Tutorial 1 - CNS](./public/doc/handbook/quickStartCNS)
 - [Tutorial 2 - IBM](./public/doc/handbook/quickStartIBM)
-- ...
+- [Tutorial 3 - Initial and Boundary Data](./public/doc/handbook/BoundaryAndInitialData)
+- [Tutorial 4 - Meta-Job-Manager](./public/doc/handbook/MetaJobManager)
+- [Tutorial 5 - Convergence Study](./public/doc/handbook/convergenceStudyTutorial)
