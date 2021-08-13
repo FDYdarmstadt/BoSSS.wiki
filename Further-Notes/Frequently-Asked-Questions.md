@@ -26,7 +26,7 @@ For higher-order elements, "supersampling" is employed:
 Each cell is divided several times, i.e. a low-order, high-res output is written.
 E.g. in Visit, one can then use an "External Surfaces" operator to visualize the high-order elements.
 
-### Is there a different approach between an End User and a Developer
+### Is there a different approach between an End User and a Developer?
 An End User only needs to 
 [install the binary distribution](./Installation-and-Testing).
 A developer also must install the binary distribution first,
