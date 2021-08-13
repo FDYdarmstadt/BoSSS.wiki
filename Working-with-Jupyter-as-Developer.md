@@ -17,6 +17,6 @@ Additionally you need to load the project using the appropriate `using` statemen
 
 ### Debugging with Jupyter
 
-It is also possible to use a debugger in BoSSS, when starting over Jupyter. Note however, that this does not include the code written in the Jupyter notebook. That said all that needs to be done is to place a `Debugger.Launch()` statement at the position you want to attach the debugger. Then procede with one of the two options described above. Don't forget to change the configuration of your build or publish to Debug!
+It is also possible to use a debugger in BoSSS, when starting over Jupyter. Note however, that this does not include the code written in the Jupyter notebook. That said all that needs to be done is to place a `Debugger.Launch()` statement at the position you want to attach the debugger. Then procede with one of the two options described above. Don't forget to change the configuration of your build or publish to Debug! Additional info on debugging can be found in the [c# Documentation](https://docs.microsoft.com/de-de/visualstudio/get-started/csharp/tutorial-debugger?view=vs-2019) or [here]().
 
 
