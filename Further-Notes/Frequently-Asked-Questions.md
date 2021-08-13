@@ -26,6 +26,11 @@ For higher-order elements, "supersampling" is employed:
 Each cell is divided several times, i.e. a low-order, high-res output is written.
 E.g. in Visit, one can then use an "External Surfaces" operator to visualize the high-order elements.
 
-
-
+### Is there a different approach between an End User and a Developer
+An End User only needs to 
+[install the binary distribution](./Installation-and-Testing).
+A developer also must install the binary distribution first,
+and then clone the source code, e.g. from
+- [public github](https://github.com/FDYdarmstadt/BoSSS)
+- [internal gitlab](https://git.rwth-aachen.de/bosss1/experimental) (requires invitation)
 
