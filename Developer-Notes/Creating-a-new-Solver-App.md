@@ -43,10 +43,19 @@ The role of the layers is roughly the following:
   once considered as a standalone project independent of BoSSS).
 - `L1-platform`: Additional basic functionality, e.g. for Sparse Matrices.
    Might be merged with `ilPSP` in future.
-- `L2-foundation`
+- `L2-foundation`:
    grid/mesh handling, 
    spatial discretization for DG and XDG,
    [BoSSS database](/Getting-Started/Core-concepts#databases)
+- `L3-solution`: 
+   application management (i.e. base-classes for apps),
+   temporal integration,
+   advanced sparse solvers which exploit the DG structure,
+   post-processing and statistic routines
+- `L4-application`: solver apps, such as for 
+   compressible and incompressible Navier-Stokes,
+   as well as the [BoSSSpad](/Getting-Started/BoSSSpad) library
+
 
 Of special importance are the so-called **solution files** 
 `Public.sln` and `Master.sln`.
