@@ -4,7 +4,7 @@ At first, one has to mention that there are two repositories:
 - [Public](https://github.com/FDYdarmstadt/BoSSS), which are completely open source.
 - [Internal](https://git.rwth-aachen.de/bosss1/experimental),
   which also contain experimental and deprecated code;
-  Access to those those require invitation from the core developer team.
+  Access to those require invitation from the core developer team.
 
 The structure of the internal repository is as follows:
 ```
@@ -65,6 +65,15 @@ while `Master.sln` compiles both, code in `public` **and** `internal`.
 
 ## understanding the dotnet compilation process
 
+Beyond the layer structure, the code is organized into so-called 
+C#-projects.
+Each of the layer directories (`ilPSP`, `L1-platform`, etc.)
+contains one or more projects.
+A project is simply a directory containing a set of source 
+files which are compiled together.
+Remark: in contrast to C or C++, where a compiler compiles each file individually,
+the C#-compiler compiles all files in a project "at once".
+Each 
 
 
 
