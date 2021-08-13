@@ -11,7 +11,7 @@ such that the BoSSSpad.dll can be found (e.g it should like the following)
 #r "..\experimental\public\src\L4-application\BoSSSpad\bin\Release\net5.0\BoSSSpad.dll"
 ```
 
-- [Tutorial 1 - CNS](./public/doc/handbook/quickStartCNS)
+- [Tutorial 1 - CNS](experimental/-/tree/master/public/doc/handbook)
 - [Tutorial 2 - IBM](./public/doc/handbook/quickStartIBM)
 - [Tutorial 3 - Initial and Boundary Data](./public/doc/handbook/BoundaryAndInitialData)
 - [Tutorial 4 - Meta-Job-Manager](./public/doc/handbook/MetaJobManager)
