@@ -1,10 +1,19 @@
+Before one can start developing his own Solver App, 
+e.g. for some special partial differential equation that is not supported by any other 
+existing solver, or adding extending an existing solver, 
+a certain base knowledge is required.
+
 ## Repository structure
 
-At first, one has to mention that there are two repositories:
+At first, one needs to obtaining the source code.
+There are two repositories one can clone from:
 - [Public](https://github.com/FDYdarmstadt/BoSSS), which are completely open source.
 - [Internal](https://git.rwth-aachen.de/bosss1/experimental),
   which also contain experimental and deprecated code;
   Access to those require invitation from the core developer team.
+- (Technically, it is possible co create a new solver without 
+  any other BoSSS source code, by referencing libraries from the 
+  binary end-user distribution. This is not recommended and not discussed here.)
 
 The structure of the internal repository is as follows:
 ```
@@ -56,34 +65,57 @@ The role of the layers is roughly the following:
    compressible and incompressible Navier-Stokes,
    as well as the [BoSSSpad](/Getting-Started/BoSSSpad) library
 
-
 Of special importance are the so-called **solution files** 
 `Public.sln` and `Master.sln`.
 These are main entry points to compile the entire code (similar to Unix makefiles).
 `Public.sln` compiles only code within the `public` subdirectory,
 while `Master.sln` compiles both, code in `public` **and** `internal`.
 
-## understanding the dotnet compilation process
-
 Beyond the layer structure, the code is organized into so-called 
 C#-projects.
 Each of the layer directories (`ilPSP`, `L1-platform`, etc.)
 contains one or more projects.
-A project is simply a directory containing a set of source 
-files which are compiled together.
+A project is simply a **directory** containing a set of source 
+files which are compiled together together with 
+a **project file** (`.csproj`) which controls the compilation process.
+
+
+## Understanding the dotnet compilation process
+
+### C# projects
+
+In contrast to interpreted languages like Python, C# code must be compiled 
+before it can be executed.
+Almost all project files fall into one of the two categories:
+- Libraries: 
+  The output of a "Library"-project is a `.dll` file, 
+  Within the `.csproj` file, one can find the line `<OutputType>Library</OutputType>`.
+- Executables, aka. applications or apps:
+  mostly found on layer 4, typically depend on libraries.
+  Within the `.csproj` file, one can find the line `<OutputType>Exe</OutputType>` and
+  The output of an "Exe" is an `.exe` file **and** a `.dll` library.
+  (Remark: since .NET 5, all project types are compiled into libraries first, 
+  and for executables a small launcher exe is created, which can be used to 
+  invoke the application. However, all functionality is contained in the dll.)
+
+In summary, the following kinds of files have to be considered:
+- C# source code files `.cs`
+- C# project files `.csproj`: these contain project settings as well 
+  as references to other projects and libraries on which this project depends on.
+- Solution files `.sln`: these are a collection of projects.
+  When working with Visual Studio, one should **always open the solution file**,
+  not the project file.
+
+### Compiling from command line
+
+
+
+
 Remark: in contrast to C or C++, where a compiler compiles each file individually,
 the C#-compiler compiles all files in a project "at once".
-Each 
+
+### Debug vs. Release configuration
 
 
 
-
-
-
-* (FK) Kurz und Knapp: dotnet compilation process. VS Solution file (`.sln`), `.csproj`, insbes. Referenzen
-
-
-Separate Dokumente:
-
-* (FK) Eigene App in Visual Studio kreieren? (Bestehenede App kopieren und Ausschlachten)
-* 
+## Finally, creating a new solver application
