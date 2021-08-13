@@ -15,7 +15,8 @@ A lightweight alternative is to use
 [Jupyter Notebooks and BoSSSpad](./Getting-Started/BoSSSpad#using-bossspad-with-jupyter-notebook).
 Example notebooks can be found in this Git repository.
 
-
+If one wants to do BoSSS development, one should read the respective
+[Getting started guide](./Getting-Started/Working-with-BoSSS-as-a-Developer).
 
 ## Note for publication
 If you are using BoSSS for one of your publications, we kindly ask you to cite one of our own publications, which corresponds most to your work. Look at
