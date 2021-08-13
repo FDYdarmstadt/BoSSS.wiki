@@ -48,7 +48,7 @@ BoSSSpad --Jupyterfile file.ipynb
 ```
 to create an otherwise empty notebook file with appropriate initialization code.
 
-
+For an overview of the functionality provided over BoSSS within Jupyter one can [refer to the tutorials](Getting-Started/End-User-Tutorials).
 
 
 ## Some Background Information
