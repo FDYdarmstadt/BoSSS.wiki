@@ -102,6 +102,7 @@ In summary, the following kinds of files have to be considered:
 - C# source code files `.cs`
 - C# project files `.csproj`: these contain project settings as well 
   as references to other projects and libraries on which this project depends on.
+  There is only a single project file per directory.
 - Solution files `.sln`: these are a collection of projects.
   When working with Visual Studio, one should **always open the solution file**,
   not the project file.
