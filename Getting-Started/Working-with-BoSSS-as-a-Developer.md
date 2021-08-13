@@ -128,5 +128,34 @@ Develop a full-featured solver ("BoSSS App") by deriving from the
 `BoSSS.Solution.Application{T}` class.
 
 
+## Brainstorming: what is missing
+
+This is a living document; feel free to contribute to the discussion what is missing.
+
+- (MR, JG) Unterschied Visual Studio vs. Jupyter
+- (MR, JG) App aus privatem Ordner starten (via Jupyter)
+  (BoSSSpad.dll enthält Referenz zu allen public-Projekten; 
+  zusätzlich Referenz mit `#r` laden)
+- (FK) Kurz und Knapp: dotnet compilation process.
+  VS Solution file (`.sln`), `.csproj`, insbes.
+  Referenzen
+- (FK) Repository structure
+
+
+
+- (FK) Eigene App in Visual Studio kreieren?
+  (Bestehenede App kopieren und Ausschlachten)
+- Basiskonzepte von BoSSS (siehe tutorials):
+  Spatial Operator, Grids,
+- (FK) Quadratur (Quad Schemes, etc.) (als eigene Developer Note)
+- (LB, BD) Debugging Strategies? (speziell mit MPI)
+
+- (JW) Postprocessing, (`InSituPostProcessingModule`: 
+  Sachen die teuer sind, welche in BoSSSpad zu langsam sind)
+
+
+
+
+
 
 
