@@ -11,7 +11,7 @@ There are basically two ways to accomplish this.
 
 In case you created some additional Project not referenced in the BoSSSpad project and want to use this in Jupyter, it is as simple as building this Project, using one of the two procedures described above and then referencing it in Jupyter.
 ```
-#r ../path/to/Project.dll
+#r "../path/to/Project.dll"
 ``` 
 Additionally you need to load the project using the appropriate `using` statement.
 
