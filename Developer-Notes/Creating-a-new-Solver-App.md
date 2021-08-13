@@ -30,11 +30,34 @@ The structure of the internal repository is as follows:
         Master.sln
 ```
 The public repository consists only of the `public` subdirectory above.
-The naming of directories is (hopefully) self-explanatory.
+The naming of directories such as `doc`, `libs`, `src` is (hopefully) self-explanatory.
+Within the source directory `src`, the code is organized into several layers, 
+which build upon each other, e.g. code within `L3-solution` builds upon all lower layers
+(`ilPSP`, `L1-platform`, `L2-foundation`).
 
+The role of the layers is roughly the following:
+- `ilPSP`: Bindings to third-party-libraries, e.g. [MPI](), [BLAS], [LAPACK], etc.;
+  Sparse Matrix solvers on matrix level, i.e. without especial consideration for 
+  discontinuous Galerkin.
+  (Rem: ilPSP is an abbreviation for "Intermediate Language Parallel Scientific Platform",
+  once considered as a standalone project independent of BoSSS).
+- `L1-platform`: Additional basic functionality, e.g. for Sparse Matrices.
+   Might be merged with `ilPSP` in future.
+- `L2-foundation`
+   grid/mesh handling, 
+   spatial discretization for DG and XDG,
+   [BoSSS database](/Getting-Started/Core-concepts#databases)
 
+Of special importance are the so-called **solution files** 
+`Public.sln` and `Master.sln`.
+These are main entry points to compile the entire code (similar to Unix makefiles).
+`Public.sln` compiles only code within the `public` subdirectory,
+while `Master.sln` compiles both, code in `public` **and** `internal`.
 
 ## understanding the dotnet compilation process
+
+
+
 
 
 
