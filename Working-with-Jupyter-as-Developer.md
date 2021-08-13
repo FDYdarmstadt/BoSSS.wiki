@@ -5,11 +5,15 @@
 When developing BoSSS one might want to try his code version inside a Jupyter notebook.
 There are basically two ways to accomplish this. 
 1. The first way is to compile the BoSSSpad project, [as described here](Developer-Notes/Creating-a-new-Solver-App), and reference it in your notebook using the [`#r` command](Getting-Started/BoSSSpad). Using the path to the Visual Studio build folder.
-2. [Publish](https://docs.microsoft.com/de-de/dotnet/core/tutorials/publishing-with-visual-studio) the BoSSSpad project to some custom folder and then procede by providing that path to the `#r` command. This has the advantage, that running a lengthier notebook does not block your build directory and you can continue developing.
+2. [Publish](https://docs.microsoft.com/de-de/dotnet/core/tutorials/publishing-with-visual-studio) the BoSSSpad project to some custom folder and then procede by providing that path to the `#r` command. This has the advantage, that running a lengthier notebook does not block your build directory and you can continue developing and compiling new versions of your code.
 
 ### Loading private Projects
 
-In case you created some additional Project not referenced in the BoSSSpad project and want to use this in Jupyter, it is as simple as building this Project, using one of the two procedures described above and then referencing it in Jupyter `#r ../path/to/Project.dll`. Additionally you need to load the project using the appropriate `using` statement.
+In case you created some additional Project not referenced in the BoSSSpad project and want to use this in Jupyter, it is as simple as building this Project, using one of the two procedures described above and then referencing it in Jupyter.
+```
+#r ../path/to/Project.dll
+``` 
+Additionally you need to load the project using the appropriate `using` statement.
 
 ### Debugging with Jupyter
 
