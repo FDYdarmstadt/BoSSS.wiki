@@ -132,10 +132,42 @@ dotnet build Public.sln --configuration=Release
 ```
 in _Release mode_ (runs faster, less tests, designated for production runs).
 
-
+One can also compile a single project by supplying the respective solution file,
+e.g. 
+```code
+dotnet build someproject.csproj --configuration=Release 
+```
+In any case, this will also recursively trigger the compilation of all projects 
+which are referenced from `someproject.csproj`. As already mentioned, in BoSSS projects
+are organized inlayers and the referencing goes only from higher to lower layers (e.g. from L2 to L1) and also within a layer.
 
 
 ### Debug vs. Release configuration
+BoSSS, and even more, any C#-code can be compiled into two different **configurations**:
+- Debug configuration: The binaries are found in the sub-directory 
+  `project_folder/bin/Debug/net5.0`.
+  In Debug configuration, the binary file contains Debug information 
+  which allows to execute the application line-by-line, i.e. the 
+  compiled code can be correlated to the original source code.
+  Therefore, the Debug-executable cannot be optimized (for execution speed).
+  It also includes many additional run-time-checks which slow down execution even further.
+- Release configuration: The binaries are found in the sub-directory 
+  `project_folder/bin/Release/net5.0`.
+  In contrast to Debug configuration, this runs about 10 times faster and should 
+  therefore always be used for production runs.
+
+In Visual Studio, one can switch between Debug and Release configuration via a dropdown menu
+in the toolbar (Look for "Debug" or "Release").
+For command line compilation one can pick the configuration by the 
+argument `--configuration=...` as discussed above.
+
+If one has no experience with professional debugging tools,
+it is strongly recommended to consult the respective documentation 
+on [C# debugging with Visual Studio](https://docs.microsoft.com/en-us/dotnet/core/tutorials/debugging-with-visual-studio).
+
+It doesn't need to be mentioned, but of course Google is your friend when looking for instructions on how to use the debugger in particular and Visual Studio in general. 
+
+### Running from command line
 
 
 
