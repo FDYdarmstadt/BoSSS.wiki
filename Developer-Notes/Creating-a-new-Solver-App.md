@@ -171,7 +171,7 @@ It doesn't need to be mentioned, but of course Google is your friend when lookin
 Most solvers in BoSSS require input arguments in order 
 to start up and actually compute
 something. Alternatively, solvers can also be launched 
-directly from [Jupyter/BoSSSpad](/Getting-Started/BoSSSpad)
+directly from [Jupyter/BoSSSpad](/Getting-Started/BoSSSpad).
 
 If one has never worked with a command line (e.g. bash) before,
 it is strongly recommended to familiarize with the basis
@@ -186,6 +186,23 @@ As an example, we use the `ipPoisson`-solver
    dotnet ipPoisson.dll --help
 ```
 for information on command line arguments.
+Executing without any arguments will result in an error message.
+Most arguments are optional, with the exception of the `--control` argument.
+The control argument actually tells the solver what to do at startup,
+i.e. which mesh to use, what the boundary conditions are, 
+which linear solver should be used, etc.
+
+There are three options for the control argument.
+1. Using a "hard-coded" example that is build into the solver binary,
+   which requires no additional file.
+   For `ipPoisson`, the command line would e.g. look as 
+   ```
+     dotnet ipPoisson.dll --control cs:BoSSS.Application.SipPoisson.SipHardcodedControl.Square(xRes:5,yRes:7,deg:2)
+   ```
+   in order to solve the Poisson equation in 2D, on a mesh with 5x7 cells,
+   with DG polynomial degree 2.
+2. 
+3.
 
 
 
