@@ -11,7 +11,7 @@ Under Solution configurations switch from “Release“ to “Debug“. Launch t
 
 Debugging a MPI-application is different from debugging a serial application. Visual Studio provides the possibility to start the debugger within the code. Enter
 
-\`\`\`System.Diagnostics.Debugger.Launch()\`\`\`
+```System.Diagnostics.Debugger.Launch()```
 
 close to the code where you expect the error.
 
