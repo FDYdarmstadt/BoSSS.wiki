@@ -201,10 +201,23 @@ There are three options for the control argument.
    ```
    in order to solve the Poisson equation in 2D, on a mesh with 5x7 cells,
    with DG polynomial degree 2.
-
+   Here, the string `BoSSS.Application.SipPoisson.SipHardcodedControl.Square`
+   is the full name (namespace and class-name) of a static function which returns some
+   object derived from `BoSSS.Solution.AppControl`. 
    The prefix `cs:` indicates that the control argument is C#-code which should be interpreted,
    instead of a file path.
-2. 
+   The respective static function is executed on startup on order to obtain a control object.
+   As shown in this example, it is possible to parameterize certain aspects,
+   such as the resolution; However, most changes require a re-compilation of the code.
+   Hard-coded control functions are therefore mostly used during development.
+2. Using a C#-script: A C#-code in order to produce a control object
+   can also be places into a script file.
+   The same interpreter, which is used to execute the single-line command 
+   following the `cs:`-prefix is then used to interpret the entire file,
+   line-by-line. 
+   A command can be spawned across multiple lines by terminating it with the `\`-character.
+   The final statement in the control script must result in a control object.
+   (Example file: `src/L4-application/CNS/ControlExample.cs`)
 3.
 
 
