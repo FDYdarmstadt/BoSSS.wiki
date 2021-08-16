@@ -49,4 +49,4 @@ Right click on a variable in break-mode. Click „Add to watch“. Now you can o
 
 #### MPI related command in if-statement
 
-Most MPI-commands require that all processes reach the command. If a condition prevents a process from reaching a certain command, your application might get out of sync.
+Most MPI-commands require that all processes reach the command. If a condition prevents a process from reaching a certain command, your application might get out of sync. Hence, avoid MPI related commands within code blocks, which might not be reached by all processes, e.g. if-statements.
