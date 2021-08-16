@@ -192,7 +192,16 @@ The control argument actually tells the solver what to do at startup,
 i.e. which mesh to use, what the boundary conditions are, 
 which linear solver should be used, etc.
 
-There are three options for the control argument.
+The `--control`-argument instructs the solver how to obtain the 
+control object: 
+This is an instance of some class derived from `BoSSS.Solution.AppControl`;
+Each solver has its own custom control object class,
+e.g., `SipControl` for the `ipPoisson` solver, 
+`CNSControl` for the `CNS`-Solver, etc.
+A developer can identify the control object class for a specific solver 
+by searching for some class with an ancestor `BoSSS.Solution.AppControl`.
+
+There are three options for the control argument:
 1. Using a "hard-coded" example that is build into the solver binary,
    which requires no additional file.
    For `ipPoisson`, the command line would e.g. look as 
@@ -202,15 +211,20 @@ There are three options for the control argument.
    in order to solve the Poisson equation in 2D, on a mesh with 5x7 cells,
    with DG polynomial degree 2.
    Here, the string `BoSSS.Application.SipPoisson.SipHardcodedControl.Square`
-   is the full name (namespace and class-name) of a static function which returns some
-   object derived from `BoSSS.Solution.AppControl`. 
+   is the full name (namespace and class-name) of a static function which returns 
+   the control object. 
    The prefix `cs:` indicates that the control argument is C#-code which should be interpreted,
    instead of a file path.
    The respective static function is executed on startup on order to obtain a control object.
    As shown in this example, it is possible to parameterize certain aspects,
    such as the resolution; However, most changes require a re-compilation of the code.
    Hard-coded control functions are therefore mostly used during development.
-2. Using a C#-script: A C#-code in order to produce a control object
+2. Using a control object: Here, the control object is typically instantiated in 
+   Jupyter and then used to submit a compute job to a batch system.
+   Alternatively, one can also use the `Serialize()` method to 
+   convert the control object into a string which can then be stored in a text file.
+   This text file can then be used as an input for the `--control`-argument.
+3. Using a C#-script: A C#-code in order to produce a control object
    can also be places into a script file.
    The same interpreter, which is used to execute the single-line command 
    following the `cs:`-prefix is then used to interpret the entire file,
@@ -218,8 +232,6 @@ There are three options for the control argument.
    A command can be spawned across multiple lines by terminating it with the `\`-character.
    The final statement in the control script must result in a control object.
    (Example file: `src/L4-application/CNS/ControlExample.cs`)
-3.
-
-
 
 ## Finally, creating a new solver application
+
