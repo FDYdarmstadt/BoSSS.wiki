@@ -235,3 +235,19 @@ There are three options for the control argument:
 
 ## Finally, creating a new solver application
 
+A decent starting point for the creation of a new solver app is to 
+take a copy of an existing app (e.g., copy the entire 
+directory `src/L4-application/ipPoisson`) 
+and rename all files as well as the classes and namespaces.
+
+
+A minimal solver consists of 
+1. A Main application class, i.e. a class derived from
+   `BoSSS.Solution.Application<T>` or one of its decedents.
+2. A control object class , i.e. a class derived from 
+   `BoSSS.Solution.AppControl` or one of its decedents.
+   (One can also create applications without control objects, which is not discussed here.)
+ 
+
+
+
