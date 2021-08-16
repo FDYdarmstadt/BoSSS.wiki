@@ -167,7 +167,25 @@ on [C# debugging with Visual Studio](https://docs.microsoft.com/en-us/dotnet/cor
 
 It doesn't need to be mentioned, but of course Google is your friend when looking for instructions on how to use the debugger in particular and Visual Studio in general. 
 
-### Running from command line
+### Running a solver from the command line and Visual Studio
+Most solvers in BoSSS require input arguments in order 
+to start up and actually compute
+something. Alternatively, solvers can also be launched 
+directly from [Jupyter/BoSSSpad](/Getting-Started/BoSSSpad)
+
+If one has never worked with a command line (e.g. bash) before,
+it is strongly recommended to familiarize with the basis
+(navigate through directories, executing applications, passing arguments)
+before further reading. Google is your friend - search e.g. for "bash introduction".
+
+As an example, we use the `ipPoisson`-solver 
+(an example for solving a Poisson equation, can be found under 
+`src/L4-application/ipPoisson`). One should navigate to the binary folder
+(`src/L4-application/ipPoisson`/bin/Release/net5.0`) and call
+```
+   dotnet ipPoisson.dll --help
+```
+for information on command line arguments.
 
 
 
