@@ -107,13 +107,33 @@ In summary, the following kinds of files have to be considered:
   When working with Visual Studio, one should **always open the solution file**,
   not the project file.
 
+`.csproj` and `.sln` files are normally **not edited manually**,
+although this is completely possible.
+One should either use an Integrated Development Environment (IDE) 
+to work on projects - or - use the `dotnet` command line tool
+(try `dotnet -?` for basic help, see also at the 
+[official documentation](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet)).
+
 ### Compiling from command line
 
-
-
-
 Remark: in contrast to C or C++, where a compiler compiles each file individually,
-the C#-compiler compiles all files in a project "at once".
+the C#-compiler compiles all files in a project "at once". There is no Linker involved,
+reps. compiling and linking are integrated into one tool.
+
+The compilation of BoSSS is involved using the 
+ build tool `dotnet build`. 
+The main solution file of BoSSS could be compiled e.g. by
+```code
+dotnet build Public.sln --configuration=Debug 
+```
+in _Debug mode_ (runs slower, more tests, for development and debugging) and by
+```code
+dotnet build Public.sln --configuration=Release 
+```
+in _Release mode_ (runs faster, less tests, designated for production runs).
+
+
+
 
 ### Debug vs. Release configuration
 
