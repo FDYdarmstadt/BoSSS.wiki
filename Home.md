@@ -13,7 +13,7 @@ it could also be helpful to read about [.NET 5](./Getting-Started/NET5-Upgrade).
 On can run BoSSS from command line;
 A lightweight alternative is to use 
 [Jupyter Notebooks and BoSSSpad](./Getting-Started/BoSSSpad#using-bossspad-with-jupyter-notebook).
-Example notebooks can be found in this Git repository.
+Example notebooks can be found in this Git repository (look for files matching `*.ipynb`).
 
 If one wants to do BoSSS development, one should read the respective
 [Getting started guide](./Getting-Started/Working-with-BoSSS-as-a-Developer).
