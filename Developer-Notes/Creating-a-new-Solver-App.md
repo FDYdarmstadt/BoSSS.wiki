@@ -201,6 +201,9 @@ There are three options for the control argument.
    ```
    in order to solve the Poisson equation in 2D, on a mesh with 5x7 cells,
    with DG polynomial degree 2.
+
+   The prefix `cs:` indicates that the control argument is C#-code which should be interpreted,
+   instead of a file path.
 2. 
 3.
 
