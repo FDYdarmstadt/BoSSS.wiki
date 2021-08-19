@@ -411,15 +411,9 @@ There are three options for the control argument:
    in the same way as for the command line.
 
 
-## Brainstorming: what is missing
+## Brainstorming: what is missing in this document?
 
 This is a living document; feel free to contribute to the discussion what is missing.
-
-- (MR, JG) Unterschied Visual Studio vs. Jupyter
-- (MR, JG) App aus privatem Ordner starten (via Jupyter)
-  (BoSSSpad.dll enthält Referenz zu allen public-Projekten; 
-  zusätzlich Referenz mit `#r` laden)
-
 
 Separate Dokumente:
 
