@@ -4,7 +4,7 @@
 ## Prerequisits
 
 ### Required knowledge
-- working with [Git](https://git-scm.com/): You need to understand what a Git repositors is,
+- working with [Git](https://git-scm.com/): You need to understand what a Git repository is,
   and how to work with it (clone a repo, create a branch, create a commit, 
   fetch changes, merge other branches, pull to an online repo).
 - basic C#-Programming, which is also briefly sketched in our C#-Tutorial (todo: link)
