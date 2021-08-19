@@ -387,7 +387,7 @@ There are three options for the control argument:
    convert the control object into a string which can then be stored in a text file.
    This text file can then be used as an input for the `--control`-argument.
 3. Using a C#-script: A C#-code in order to produce a control object
-   can also be places into a script file.
+   can also be placed into a script file.
    The same interpreter, which is used to execute the single-line command 
    following the `cs:`-prefix is then used to interpret the entire file,
    line-by-line. 
