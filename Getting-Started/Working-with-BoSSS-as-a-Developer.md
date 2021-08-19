@@ -5,7 +5,7 @@
 
 ### Required knowledge
 - working with [Git](https://git-scm.com/): You need to understand what a Git repositors is,
-  and how to work with it (clone a repo, crwate a branch, create a commit, 
+  and how to work with it (clone a repo, create a branch, create a commit, 
   fetch changes, merge other branches, pull to an online repo).
 - basic C#-Programming, which is also briefly sketched in our C#-Tutorial (todo: link)
 - howto work with a `bash` shell, e.g. the system bash on Linux and Mac OS or the 
@@ -13,15 +13,17 @@
   
 
 ### First installation
-1. **Install Binary**
-   **Even if you want to compile BoSSS yourself, we _strictly recommend_ that you _install the 
-   binary distribution first_.
+1. **Install Binary:**
+   Even if you want to compile BoSSS yourself, 
+   **we strictly recommend that you 
+   install the 
+   binary distribution first**.
    You will need a working installation if you want to run the executables
    which you compiled from the C# sources.
    This is because BoSSS requires a set of prerequisites 
    (e.g. Microsoft .NET or Mono, MPI, certain non-C# based _native libraries_) 
    on a machine, which are set up by the installation
-   procedure outlined below.**
+   procedure outlined below.
    This procedure is outlined in [Installation and Testing](./Installation-and-Testing).
 2. **Clone the source code from a Git repository**
    
@@ -117,12 +119,17 @@ verified that the installation was successful
 the pre-compiled solvers shipped with BoSSS can be used 
 to solve e.g. compressible or  incompressible flow problems. 
 
-- Using [Jupyter/BoSSSpad](./BoSSSpad) to perform small computations.
-
-### BoSSS applications
-
-Develop a full-featured solver ("BoSSS App") by deriving from the 
-`BoSSS.Solution.Application{T}` class.
+There are two options for development in BoSSS:
+- Using [Jupyter/BoSSSpad](./BoSSSpad), which is the 
+  _leightweight_ option: since one can access every part of BoSSS
+  from Jupyter, there is no theoretical limit for 
+  programming in Jupyter; there is however a practical limit,
+  since the Jupyter notebook might be unhandy 
+  for several thousand code lines.
+- Working with the source code and the appropriate tools 
+  to modify existing BoSSS code or 
+  e.g. develop a new, full-featured solver ("BoSSS App") by deriving from the 
+   `BoSSS.Solution.Application{T}` class.
 
 ## Repository structure
 
@@ -337,15 +344,25 @@ The control argument actually tells the solver what to do at startup,
 i.e. which mesh to use, what the boundary conditions are, 
 which linear solver should be used, etc.
 
-The `--control`-argument instructs the solver how to obtain the 
-control object: 
-This is an instance of some class derived from `BoSSS.Solution.AppControl`;
+### What is a control object?
 Each solver has its own custom control object class,
 e.g., `SipControl` for the `ipPoisson` solver, 
 `CNSControl` for the `CNS`-Solver, etc.
 A developer can identify the control object class for a specific solver 
 by searching for some class with an ancestor `BoSSS.Solution.AppControl`.
+The control object class of some solver has to be identified first,
+before the solver can be launched.
 
+Strictly speaking, a control object is an instance of some 
+control object class.
+This object tells the solver what to do; it it is missing, almost
+all solvers in BoSSS exit with an exception.
+
+
+### Howto specify the control object?
+Whenever a solver is launched, 
+the `--control`-argument instructs the solver how to obtain the 
+control object.
 There are three options for the control argument:
 1. Using a "hard-coded" example that is build into the solver binary,
    which requires no additional file.
@@ -378,9 +395,20 @@ There are three options for the control argument:
    The final statement in the control script must result in a control object.
    (Example file: `src/L4-application/CNS/ControlExample.cs`)
 
-
-
-
+### Launching from Visual Studio
+1. Open the Solution `Master.sln` or `Public.sln`
+2. Select the "Startup Project", which is the one 
+   (out of many solvers in the Master or Public solution) that 
+   Visual Studio is supposed to launch.
+   This can be done via the "Solution Explorer":
+   Navigate to the C#-project that represents the desired solver,
+   right-click the project and click "Set as Startup Project".
+3. The `--control`-Argument for the solver has to be set:
+   Again, right-click the respective project in the 
+   "Solution Explorer" and select "Project Properties".
+   Under the panel "Debug", specify under "Application Arguments"
+   the  `--control`-Argument
+   in the same way as for the command line.
 
 
 ## Brainstorming: what is missing
@@ -391,16 +419,10 @@ This is a living document; feel free to contribute to the discussion what is mis
 - (MR, JG) App aus privatem Ordner starten (via Jupyter)
   (BoSSSpad.dll enthält Referenz zu allen public-Projekten; 
   zusätzlich Referenz mit `#r` laden)
-- (FK) Kurz und Knapp: dotnet compilation process.
-  VS Solution file (`.sln`), `.csproj`, insbes.
-  Referenzen
-- (FK) Repository structure
 
 
 Separate Dokumente:
 
-- (FK) Eigene App in Visual Studio kreieren?
-  (Bestehenede App kopieren und Ausschlachten)
 - Basiskonzepte von BoSSS (siehe tutorials):
   Spatial Operator, Grids,
 - (FK) Quadratur (Quad Schemes, etc.) (als eigene Developer Note)
