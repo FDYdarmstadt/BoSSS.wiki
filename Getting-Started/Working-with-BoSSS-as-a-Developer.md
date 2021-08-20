@@ -377,7 +377,7 @@ There are three options for the control argument:
    the control object. 
    The prefix `cs:` indicates that the control argument is C#-code which should be interpreted,
    instead of a file path.
-   The respective static function is executed on startup on order to obtain a control object.
+   The respective static function is executed on startup in order to obtain a control object.
    As shown in this example, it is possible to parameterize certain aspects,
    such as the resolution; However, most changes require a re-compilation of the code.
    Hard-coded control functions are therefore mostly used during development.
