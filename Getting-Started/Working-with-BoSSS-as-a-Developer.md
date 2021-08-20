@@ -143,7 +143,7 @@ There are two repositories one can clone from:
   any other BoSSS source code, by referencing libraries from the 
   binary end-user distribution. This is not recommended and not discussed here.)
 
-In case of the public repository, the code can __cloned__ using the 
+In case of the public repository, the code can be __cloned__ using the 
 following Git command
 ```
   git clone git@github.com:FDYdarmstadt/BoSSS.git ./myBoSSScopy
