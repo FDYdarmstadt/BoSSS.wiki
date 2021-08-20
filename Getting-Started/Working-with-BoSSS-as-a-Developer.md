@@ -355,7 +355,7 @@ before the solver can be launched.
 
 Strictly speaking, a control object is an instance of some 
 control object class.
-This object tells the solver what to do; it it is missing, almost
+This object tells the solver what to do; if it is missing, almost
 all solvers in BoSSS exit with an exception.
 
 
