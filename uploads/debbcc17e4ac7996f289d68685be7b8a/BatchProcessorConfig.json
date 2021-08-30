@@ -1,9 +1,0 @@
-{
-  "AllQueues": [
-    {
-      "$type": "BoSSS.Application.BoSSSpad.MiniBatchProcessorClient, BoSSSpad",
-      "DeploymentBaseDirectory": "C:\\Users\\flori\\AppData\\Local\\BoSSS-LocalJobs",
-      "DeployRuntime": false
-    }
-  ]
-}

@@ -1,6 +1,0 @@
-{
-  "MaxProcessors": 4,
-  "ServerPollingInSeconds": 15,
-  "BackFilling": false,
-  "BatchInstructionDir": "C:\\Users\\flori\\.BoSSS\\batch"
-}
